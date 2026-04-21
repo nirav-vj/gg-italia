@@ -1,0 +1,96 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "bgimage": false,
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "left"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "custom_collection_mTkf8X": {
+      "type": "custom-collection",
+      "blocks": {
+        "collection_wPAgbV": {
+          "type": "collection",
+          "settings": {
+            "collection": "amalfi",
+            "custom_title": "",
+            "subtitle": ""
+          }
+        },
+        "collection_JRpCyc": {
+          "type": "collection",
+          "settings": {
+            "collection": "sienna",
+            "custom_title": "",
+            "subtitle": ""
+          }
+        },
+        "collection_BWcWd6": {
+          "type": "collection",
+          "settings": {
+            "collection": "baoli",
+            "custom_title": "",
+            "subtitle": ""
+          }
+        },
+        "collection_dew87J": {
+          "type": "collection",
+          "settings": {
+            "collection": "baoli",
+            "custom_title": "",
+            "subtitle": "Explore the collection"
+          }
+        },
+        "collection_c7JenA": {
+          "type": "collection",
+          "settings": {
+            "collection": "harp",
+            "custom_title": "",
+            "subtitle": "Explore the collection"
+          }
+        }
+      },
+      "block_order": [
+        "collection_wPAgbV",
+        "collection_JRpCyc",
+        "collection_BWcWd6",
+        "collection_dew87J",
+        "collection_c7JenA"
+      ],
+      "name": "Collection Grid",
+      "settings": {
+        "heading": "Our Collections",
+        "enable_card_style": false
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "custom_collection_mTkf8X"
+  ]
+}

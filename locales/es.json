@@ -1,0 +1,329 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "cart": {
+    "general": {
+      "title": "Envío gratuito en pedidos",
+      "close": "Cerca",
+      "remove": "Eliminar",
+      "note": "Instrucciones especiales para el vendedor",
+      "added_to_cart": "Añadida con éxito a su carrito.",
+      "price": "Precio:",
+      "quantity": "Cantidad:",
+      "product_total": "Total:",
+      "cart_total": "Total del carrito:",
+      "subtotal": "Total parcial:",
+      "taxes_and_shipping_at_checkout": "Impuestos y envío calculados al finalizar la compra",
+      "taxes_included_but_shipping_at_checkout": "Impuestos incluidos y envío calculado al finalizar la compra.",
+      "viewcart": "Ver carrito",
+      "update": "Actualizar carrito",
+      "checkout": "Verificar",
+      "empty": "Su carrito actualmente está vacío.",
+      "close_cart": "Cerrar carrito",
+      "reduce_quantity": "Reducir la cantidad de artículos en uno",
+      "increase_quantity": "Aumentar la cantidad de artículos en uno",
+      "cookies_required": "Habilitar cookies para utilizar el carrito de compras",
+      "button_note": "Añadir nota",
+      "button_discount": "Cupón",
+      "placeholder_discount": "Código de cupón",
+      "placeholder_note": "¿Cómo podemos ayudarle?",
+      "button_shiping": "Envío",
+      "discount_code": "* El descuento se calculará y aplicará al momento del pago.",
+      "close_button": "Cerca",
+      "save_button": "Ahorrar",
+      "edit_variant": "Editar este elemento",
+      "free_shipping": "¡Felicitaciones, tienes envío gratis!",
+      "button_gift_wrap": "Añadir un envoltorio de regalo"
+    },
+    "label": {
+      "product": "Producto",
+      "quantity": "Cantidad",
+      "total": "Total"
+    },
+    "calculator": {
+      "country": "País",
+      "province": "Provincia",
+      "zip": "Código postal",
+      "placeholder_zip": "Código postal"
+    }
+  },
+  "collection_template": {
+    "empty": "No se encontraron productos",
+    "title": "Recopilación"
+  },
+  "collections": {
+    "general": {
+      "catalog_title": "Catálogo",
+      "btn_collections": "Ver todo",
+      "all_of_collection": "Todo",
+      "no_matches": "Lo sentimos, no hay productos en esta colección.",
+      "grid_view": "Vista de cuadrícula",
+      "list_view": "Vista de lista",
+      "load_more": "Cargar más",
+      "view_more": "Ver más",
+      "view_less": "Ver menos",
+      "show": "Mostrar",
+      "hide": "Ocultar"
+    },
+    "sidebar": {
+      "clear": "Borrar",
+      "clear_all": "Borrar todo",
+      "filter": "Filtrar",
+      "close": "Cerrar"
+    },
+    "sorting": {
+      "title": "Ordenar por",
+      "title_tags": "Filtrar por"
+    }
+  },
+  "compare": {
+    "compare": "Comparar",
+    "name": "Producto",
+    "variants": "Variantes",
+    "availability": "Disponibilidad",
+    "price": "Precio",
+    "button": "Botón"
+  },
+  "contact": {
+    "form": {
+      "name": "Nombre",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "message": "Mensaje",
+      "your_name": "Tu nombre",
+      "your_email": "Tu correo electrónico",
+      "phone_number": "Número de teléfono",
+      "your_message": "Tu mensaje...",
+      "send": "Enviar mensaje",
+      "post_success": "Gracias por contactarnos. Nos pondremos en contacto contigo lo antes posible."
+    }
+  },
+  "general": {
+    "404": {
+      "title": "¡Ups! No se puede encontrar esa página."
+    },
+    "accessibility": {
+      "refresh_page": "Al seleccionar una opción se actualiza toda la página.",
+      "selection_help": "Press the space key then arrow keys to make a selection.",
+      "unit_price_separator": "por"
+    },
+    "pagination": {
+      "previous": "Previa",
+      "next": "Próxima"
+    },
+    "password_page": {
+      "login_form_heading": "Ingresar a la tienda usando contraseña:",
+      "login_form_password_label": "Contraseña",
+      "login_form_password_placeholder": "Tu contraseña",
+      "login_form_submit": "Ingresar",
+      "signup_form_email_label": "Correo electrónico",
+      "signup_form_success": "¡Te enviaremos un correo electrónico justo antes de abrir!",
+      "password_link": "Entrar usando contraseña"
+    },
+    "social": {
+      "share_on_facebook": "Compartir",
+      "share_on_twitter": "Piar",
+      "share_on_pinterest": "Póngalo en un pin",
+      "alt_text": {
+        "share_on_facebook": "Compartir en Facebook",
+        "share_on_twitter": "Twittear en Twitter",
+        "share_on_pinterest": "Pin en Pinterest"
+      }
+    },
+    "newsletter_form": {
+      "newsletter_email": "Suscríbete a nuestra lista de correo",
+      "newsletter_placeholder": "Dirección de correo electrónico...",
+      "newsletter_confirmation": "Gracias por suscribirse",
+      "submit": "Suscribirse"
+    },
+    "search": {
+      "all": "Toda",
+      "article": "Blog",
+      "article_title": "Blogs",
+      "page": "Página",
+      "page_title": "Páginas",
+      "product": "Producto",
+      "product_title": "Productos",
+      "title": "Buscar",
+      "placeholder": "Busca en nuestra tienda",
+      "placeholder_blog": "Buscar en el blog",
+      "submit": "Buscar",
+      "close_search": "Cerca",
+      "title_search": "¿qué estás buscando?"
+    },
+    "payment": {
+      "method": "Métodos de pago"
+    },
+    "currency": {
+      "dropdown_label": "Divisa"
+    },
+    "language": {
+      "dropdown_label": "Idioma"
+    },
+    "lookbook": {
+      "view_details": "Ver detalles"
+    },
+    "countdown": {
+      "days": "Días",
+      "hours": "Horas",
+      "minutes": "Minutos",
+      "seconds": "Segundas",
+      "finish": "¡Esta oferta ha expirado!"
+    },
+    "breadcrumbs": {
+      "home_link_title": "Hogar",
+      "all_products_title": "Productos"
+    }
+  },
+  "gift_cards": {
+    "issued": {
+      "subtext": "¡Aquí está tu tarjeta de regalo!",
+      "disabled": "Desactivada",
+      "redeem": "Utilice este código al finalizar la compra para canjear su tarjeta de regalo.",
+      "shop_link": "Empezar a comprar",
+      "print": "Imprimir",
+      "add_to_apple_wallet": "Agregar a Apple Wallet"
+    }
+  },
+  "home_page": {
+    "onboarding": {
+      "product_vendor": "Proveedor de productos",
+      "product_title": "Ejemplo de título de producto",
+      "collection_title": "Ejemplo de título de colección",
+      "blog_title": "Título de tu publicación",
+      "blog_excerpt": "Tu tienda aún no ha publicado ninguna entrada de blog. Puedes usar un blog para hablar sobre lanzamientos de nuevos productos, consejos u otras noticias que quieras compartir con tus clientes. Puedes consultar el blog de comercio electrónico de Shopify para inspirarte y obtener consejos para tu propia tienda y blog.",
+      "no_content": "Esta sección no tiene contenido actualmente. Añada contenido a esta sección usando la barra lateral."
+    },
+    "map": {
+      "address_error": "Error al buscar esa dirección",
+      "address_no_results": "No hay resultados para esa dirección",
+      "auth_error_html": "Hubo un problema al autenticar su cuenta de Google Maps."
+    }
+  },
+  "layout": {
+    "header": {
+      "login": "Iniciar sesión",
+      "logout": "desconectar",
+      "register": "Inscribirse",
+      "cart_title": "Carro",
+      "cart_items_count": {
+        "zero": "artículo",
+        "one": "artículo",
+        "other": "elementos"
+      },
+      "home": "Hogar",
+      "shop": "Comercio",
+      "wishlist": "Lista de deseos",
+      "search": "Buscar",
+      "account": "Cuenta"
+    },
+    "customer": {
+      "account": "Cuenta",
+      "log_out": "Finalizar la sesión",
+      "log_in": "Acceso",
+      "create_account": "Crear una cuenta"
+    }
+  },
+  "products": {
+    "product_card": {
+      "add_to_bag": "Añadir a la bolsa"
+    },
+    "general": {
+      "save_html": "apagada",
+      "sale_price": "Precio de venta",
+      "regular_price": "Precio regular",
+      "include_taxes": "Impuesto incluido.",
+      "unit_price": "Precio unitario"
+    },
+    "product": {
+      "sold_out": "Agotado",
+      "sold_out_html": "Agotado",
+      "size_guide": "Guía de tallas",
+      "availability": "Disponibilidad",
+      "unavailable": "Indisponible",
+      "in_stock": "En stock",
+      "out_stock": "Agotado",
+      "quantity": "Cantidad",
+      "add_to_cart": "añadir a la cesta",
+      "view_group": "Ver producto del grupo",
+      "replace_item": "Reemplazar artículo",
+      "add_all_to_cart": "Agregar elementos seleccionados",
+      "total_price": "Precio total:",
+      "this_product": "Este producto:",
+      "buy_product": "Comprar producto",
+      "select_options": "Seleccionar opciones",
+      "type": "Tipo de producto:",
+      "vendor": "Por",
+      "sku": "Código:",
+      "add_discount": "AGREGAR",
+      "full_details": "Detalles completos",
+      "view_in_space": "Ver en tu espacio",
+      "view_in_space_label": "Ver en su espacio, carga el elemento en la ventana de realidad aumentada",
+      "quickview": "Vista rápida",
+      "wishlist": "Lista de deseos",
+      "empty_wishlist": "No hay productos en la lista de deseos",
+      "remove_wishlist": "Eliminar lista de deseos",
+      "compare": "Comparar",
+      "share_copy": "Copiar enlace",
+      "remove_compare": "Eliminar Comparar",
+      "buy_it_with": "Cómpralo con",
+      "view_product": "Ver producto",
+      "pre_order": "Hacer un pedido",
+      "sidebar": "Barra lateral"
+    },
+    "zoom": {
+      "next": "Siguiente (tecla de flecha derecha)",
+      "prev": "Anterior (tecla de flecha izquierda)",
+      "close": "Cerrar (Esc)"
+    },
+    "facets": {
+      "apply": "Aplicar",
+      "clear": "Clara",
+      "clear_all": "Borrar todo el filtro",
+      "from": "De",
+      "filter_and_sort": "Filtrar y ordenar",
+      "filter_by_label": "Filtrar:",
+      "filter_button": "Filtrar",
+      "reset": "Reiniciar",
+      "sort_button": "Clasificar",
+      "sort_by_label": "Ordenar por:",
+      "price": "Precio",
+      "clear_filter": "Limpiar filtro"
+    },
+    "pickup_availability": {
+      "view_store_info": "Ver información de la tienda",
+      "check_other_stores": "Consultar disponibilidad en otras tiendas",
+      "pick_up_available": "Recogida disponible",
+      "unavailable": "No se pudo cargar la disponibilidad de recogida",
+      "map": "Mira esto en google map",
+      "refresh": "Refrescar"
+    }
+  },
+  "sections": {
+    "collection_filter": {
+      "collection_label": "Recopilación",
+      "all_type": "Todos los tipos",
+            "discover_text":"DESCUBRE NUESTRA GAMA DE MUEBLES DE EXTERIOR",
+
+    },
+    "header":{
+      "download_our_catalogue":"Descarga nuestro catálogo",
+    },
+  },
+  "templates": {
+    "search": {
+      "page": "Página",
+      "products": "Productos",
+      "journal": "Diario",
+      "title": "Resultados de la búsqueda",
+      "more_for": "Ver todo"
+    }
+  }
+}

@@ -1,0 +1,993 @@
+<section class="why-choose-us" id="section-{{ section.id }}">
+  <div class="container">
+    <div class="section-header text-center">
+      {%- assign heading_tag = section.settings.heading_tag | default: 'h2' -%}
+      <{{ heading_tag }} class="section-title">{{ section.settings.section_title }}</{{ heading_tag }}>
+      <p class="section-subtitle">{{ section.settings.section_subtitle }}</p>
+    </div>
+    
+    <div class="features-grid">
+      {% for block in section.blocks %}
+        <div class="feature-item">
+          <div class="feature-content">
+            <div class="feature-checkbox">
+              <span class="checkmark">✓</span>
+            </div>
+            <div class="feature-text">
+              <h3 class="feature-title">{{ block.settings.feature_title }}</h3>
+              <p class="feature-description">{{ block.settings.feature_description }}</p>
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<style>
+#section-{{ section.id }}.why-choose-us {
+  padding: {{ section.settings.section_padding_top }}px {{ section.settings.section_padding_right }}px {{ section.settings.section_padding_bottom }}px {{ section.settings.section_padding_left }}px;
+  background-color: {{ section.settings.section_background_color }};
+  font-family: 'Montserrat', sans-serif;
+}
+
+#section-{{ section.id }} .container {
+  max-width: {{ section.settings.container_max_width }}px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+#section-{{ section.id }} .section-header {
+  margin-bottom: {{ section.settings.header_margin_bottom }}px;
+}
+
+#section-{{ section.id }} .section-title {
+  color: {{ section.settings.heading_color }};
+  font-size: {{ section.settings.heading_font_size }}px;
+  font-weight: {{ section.settings.heading_font_weight }};
+  margin-bottom: {{ section.settings.heading_margin_bottom }}px;
+  line-height: {{ section.settings.heading_line_height }};
+  text-transform: {{ section.settings.heading_text_transform }};
+  text-align: center;
+  font-family:'Montserrat', sans-serif;
+}
+
+#section-{{ section.id }} .section-subtitle {
+  color: {{ section.settings.subtitle_color }};
+  font-size: {{ section.settings.subtitle_font_size }}px;
+  font-weight: {{ section.settings.subtitle_font_weight }};
+  line-height: {{ section.settings.subtitle_line_height }};
+  text-transform: {{ section.settings.subtitle_text_transform }};
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#section-{{ section.id }} .features-grid {
+  display: grid;
+  grid-template-columns: repeat({{ section.settings.columns_desktop }}, 1fr);
+  gap: {{ section.settings.grid_gap }}px;
+  max-width: {{ section.settings.grid_max_width }}px;
+  margin: 0 auto;
+}
+
+#section-{{ section.id }} .feature-item {
+  background: {{ section.settings.card_background_color }};
+  border-radius: {{ section.settings.card_border_radius }}px;
+  padding: {{ section.settings.card_padding }}px;
+  border: {{ section.settings.card_border_width }}px solid {{ section.settings.card_border_color }};
+  box-shadow: {{ section.settings.card_box_shadow }};
+  transition: all {{ section.settings.card_hover_duration }}s ease;
+}
+
+#section-{{ section.id }} .feature-item:hover {
+  transform: translateY(-{{ section.settings.card_hover_lift }}px);
+  box-shadow: {{ section.settings.card_hover_shadow }};
+  background: {{ section.settings.card_hover_background }};
+}
+
+#section-{{ section.id }} .feature-content {
+  display: flex;
+  align-items: flex-start;
+  gap: {{ section.settings.content_gap }}px;
+}
+
+#section-{{ section.id }} .feature-checkbox {
+  flex-shrink: 0;
+  width: {{ section.settings.checkbox_size }}px;
+  height: {{ section.settings.checkbox_size }}px;
+  border: {{ section.settings.checkbox_border_width }}px solid {{ section.settings.checkbox_color }};
+  border-radius: {{ section.settings.checkbox_border_radius }}px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: {{ section.settings.checkbox_background }};
+  margin-top: {{ section.settings.checkbox_margin_top }}px;
+}
+
+#section-{{ section.id }} .checkmark {
+  color: {{ section.settings.checkmark_color }};
+  font-size: {{ section.settings.checkmark_size }}px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+#section-{{ section.id }} .feature-text {
+  flex: 1;
+}
+
+#section-{{ section.id }} .feature-title {
+  color: {{ section.settings.feature_title_color }};
+  font-size: {{ section.settings.feature_title_font_size }}px;
+  font-weight: {{ section.settings.feature_title_font_weight }};
+  margin-bottom: {{ section.settings.feature_title_margin_bottom }}px;
+  line-height: {{ section.settings.feature_title_line_height }};
+  text-transform: {{ section.settings.feature_title_text_transform }};
+  font-family:'Montserrat', sans-serif;
+}
+
+#section-{{ section.id }} .feature-description {
+  color: {{ section.settings.feature_text_color }};
+  font-size: {{ section.settings.feature_text_font_size }}px;
+  font-weight: {{ section.settings.feature_text_font_weight }};
+  line-height: {{ section.settings.feature_text_line_height }};
+  margin: 0;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  #section-{{ section.id }} .features-grid {
+    grid-template-columns: repeat({{ section.settings.columns_tablet }}, 1fr);
+    gap: {{ section.settings.grid_gap_tablet }}px;
+  }
+  
+  #section-{{ section.id }} .section-title {
+    font-size: {{ section.settings.heading_font_size_tablet }}px;
+  }
+  
+  #section-{{ section.id }} .section-subtitle {
+    font-size: {{ section.settings.subtitle_font_size_tablet }}px;
+  }
+}
+
+@media (max-width: 768px) {
+  #section-{{ section.id }}.why-choose-us {
+    padding: {{ section.settings.section_padding_top_mobile }}px {{ section.settings.section_padding_right_mobile }}px {{ section.settings.section_padding_bottom_mobile }}px {{ section.settings.section_padding_left_mobile }}px;
+  }
+  
+  #section-{{ section.id }} .features-grid {
+    grid-template-columns: 1fr;
+    gap: {{ section.settings.grid_gap_mobile }}px;
+  }
+  
+  #section-{{ section.id }} .section-title {
+    font-size: {{ section.settings.heading_font_size_mobile }}px;
+  }
+  
+  #section-{{ section.id }} .section-subtitle {
+    font-size: {{ section.settings.subtitle_font_size_mobile }}px;
+  }
+  
+  #section-{{ section.id }} .feature-title {
+    font-size: {{ section.settings.feature_title_font_size_mobile }}px;
+  }
+  
+  #section-{{ section.id }} .feature-description {
+    font-size: {{ section.settings.feature_text_font_size_mobile }}px;
+  }
+  
+  #section-{{ section.id }} .feature-content {
+    gap: {{ section.settings.content_gap_mobile }}px;
+  }
+}
+</style>
+
+{% schema %}
+{
+  "name": "Why Choose Us Section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Section Content"
+    },
+    {
+      "type": "text",
+      "id": "section_title",
+      "label": "Section Title",
+      "default": "Why Choose G&G Italia?"
+    },
+    {
+      "type": "select",
+      "id": "heading_tag",
+      "label": "Heading Tag",
+      "default": "h2",
+      "options": [
+        { "value": "h1", "label": "h1" },
+        { "value": "h2", "label": "h2" },
+        { "value": "h3", "label": "h3" },
+        { "value": "h4", "label": "h4" },
+        { "value": "h5", "label": "h5" },
+        { "value": "h6", "label": "h6" },
+        { "value": "p", "label": "p" },
+        { "value": "span", "label": "span" }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "section_subtitle",
+      "label": "Section Subtitle",
+      "default": "Experience the difference of true Italian craftsmanship"
+    },
+    {
+      "type": "header",
+      "content": "Section Layout"
+    },
+    {
+      "type": "range",
+      "id": "container_max_width",
+      "label": "Container Max Width",
+      "min": 800,
+      "max": 1600,
+      "step": 10,
+      "default": 1200,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "grid_max_width",
+      "label": "Grid Max Width",
+      "min": 800,
+      "max": 1600,
+      "step": 10,
+      "default": 1200,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "label": "Columns - Desktop",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 2
+    },
+    {
+      "type": "range",
+      "id": "columns_tablet",
+      "label": "Columns - Tablet",
+      "min": 1,
+      "max": 3,
+      "step": 1,
+      "default": 2
+    },
+    {
+      "type": "range",
+      "id": "grid_gap",
+      "label": "Grid Gap - Desktop",
+      "min": 10,
+      "max": 60,
+      "step": 5,
+      "default": 30,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "grid_gap_tablet",
+      "label": "Grid Gap - Tablet",
+      "min": 10,
+      "max": 40,
+      "step": 5,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "grid_gap_mobile",
+      "label": "Grid Gap - Mobile",
+      "min": 10,
+      "max": 30,
+      "step": 5,
+      "default": 15,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Section Background & Padding"
+    },
+    {
+      "type": "color",
+      "id": "section_background_color",
+      "label": "Section Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "section_padding_top",
+      "label": "Section Padding Top - Desktop",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "section_padding_right",
+      "label": "Section Padding Right - Desktop",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "default": 0,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "section_padding_bottom",
+      "label": "Section Padding Bottom - Desktop",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "section_padding_left",
+      "label": "Section Padding Left - Desktop",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "default": 0,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "section_padding_top_mobile",
+      "label": "Section Padding Top - Mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 60,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "section_padding_right_mobile",
+      "label": "Section Padding Right - Mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "section_padding_bottom_mobile",
+      "label": "Section Padding Bottom - Mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 60,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "section_padding_left_mobile",
+      "label": "Section Padding Left - Mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Heading Styling"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#2d5b46"
+    },
+    {
+      "type": "range",
+      "id": "heading_font_size",
+      "label": "Heading Font Size - Desktop",
+      "min": 20,
+      "max": 60,
+      "step": 1,
+      "default": 36,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_font_size_tablet",
+      "label": "Heading Font Size - Tablet",
+      "min": 20,
+      "max": 48,
+      "step": 1,
+      "default": 28,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_font_size_mobile",
+      "label": "Heading Font Size - Mobile",
+      "min": 18,
+      "max": 36,
+      "step": 1,
+      "default": 24,
+      "unit": "px"
+    },
+    {
+      "type": "select",
+      "id": "heading_font_weight",
+      "label": "Heading Font Weight",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light"
+        },
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        },
+        {
+          "value": "600",
+          "label": "Semi Bold"
+        },
+        {
+          "value": "700",
+          "label": "Bold"
+        }
+      ],
+      "default": "600"
+    },
+    {
+      "type": "range",
+      "id": "heading_margin_bottom",
+      "label": "Heading Margin Bottom",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 15,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_line_height",
+      "label": "Heading Line Height",
+      "min": 1,
+      "max": 2,
+      "step": 0.1,
+      "default": 1.2,
+      "unit": "em"
+    },
+    {
+      "type": "select",
+      "id": "heading_text_transform",
+      "label": "Heading Text Transform",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "uppercase",
+          "label": "Uppercase"
+        },
+        {
+          "value": "lowercase",
+          "label": "Lowercase"
+        },
+        {
+          "value": "capitalize",
+          "label": "Capitalize"
+        }
+      ],
+      "default": "none"
+    },
+    {
+      "type": "header",
+      "content": "Subtitle Styling"
+    },
+    {
+      "type": "color",
+      "id": "subtitle_color",
+      "label": "Subtitle Color",
+      "default": "#666666"
+    },
+    {
+      "type": "range",
+      "id": "subtitle_font_size",
+      "label": "Subtitle Font Size - Desktop",
+      "min": 14,
+      "max": 24,
+      "step": 1,
+      "default": 18,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "subtitle_font_size_tablet",
+      "label": "Subtitle Font Size - Tablet",
+      "min": 14,
+      "max": 20,
+      "step": 1,
+      "default": 16,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "subtitle_font_size_mobile",
+      "label": "Subtitle Font Size - Mobile",
+      "min": 14,
+      "max": 18,
+      "step": 1,
+      "default": 16,
+      "unit": "px"
+    },
+    {
+      "type": "select",
+      "id": "subtitle_font_weight",
+      "label": "Subtitle Font Weight",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light"
+        },
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "range",
+      "id": "subtitle_line_height",
+      "label": "Subtitle Line Height",
+      "min": 1,
+      "max": 2,
+      "step": 0.1,
+      "default": 1.5,
+      "unit": "em"
+    },
+    {
+      "type": "select",
+      "id": "subtitle_text_transform",
+      "label": "Subtitle Text Transform",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "uppercase",
+          "label": "Uppercase"
+        },
+        {
+          "value": "lowercase",
+          "label": "Lowercase"
+        },
+        {
+          "value": "capitalize",
+          "label": "Capitalize"
+        }
+      ],
+      "default": "none"
+    },
+    {
+      "type": "range",
+      "id": "header_margin_bottom",
+      "label": "Header Margin Bottom",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "default": 50,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Feature Cards Styling"
+    },
+    {
+      "type": "color",
+      "id": "card_background_color",
+      "label": "Card Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "card_hover_background",
+      "label": "Card Hover Background Color",
+      "default": "#f8f8f8"
+    },
+    {
+      "type": "color",
+      "id": "card_border_color",
+      "label": "Card Border Color",
+      "default": "#e0e0e0"
+    },
+    {
+      "type": "range",
+      "id": "card_border_width",
+      "label": "Card Border Width",
+      "min": 0,
+      "max": 5,
+      "step": 1,
+      "default": 1,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "card_border_radius",
+      "label": "Card Border Radius",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "default": 8,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "card_padding",
+      "label": "Card Padding",
+      "min": 10,
+      "max": 50,
+      "step": 5,
+      "default": 25,
+      "unit": "px"
+    },
+    {
+      "type": "text",
+      "id": "card_box_shadow",
+      "label": "Card Box Shadow",
+      "default": "0 2px 10px rgba(0,0,0,0.05)"
+    },
+    {
+      "type": "text",
+      "id": "card_hover_shadow",
+      "label": "Card Hover Box Shadow",
+      "default": "0 5px 20px rgba(0,0,0,0.1)"
+    },
+    {
+      "type": "range",
+      "id": "card_hover_lift",
+      "label": "Card Hover Lift",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "default": 3,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "card_hover_duration",
+      "label": "Card Hover Duration",
+      "min": 0.1,
+      "max": 1,
+      "step": 0.1,
+      "default": 0.3,
+      "unit": "s"
+    },
+    {
+      "type": "header",
+      "content": "Checkbox Styling"
+    },
+    {
+      "type": "color",
+      "id": "checkbox_color",
+      "label": "Checkbox Border Color",
+      "default": "#2d5b46"
+    },
+    {
+      "type": "color",
+      "id": "checkbox_background",
+      "label": "Checkbox Background Color",
+      "default": "#2d5b46"
+    },
+    {
+      "type": "color",
+      "id": "checkmark_color",
+      "label": "Checkmark Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "checkbox_size",
+      "label": "Checkbox Size",
+      "min": 16,
+      "max": 32,
+      "step": 2,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "checkbox_border_width",
+      "label": "Checkbox Border Width",
+      "min": 1,
+      "max": 5,
+      "step": 1,
+      "default": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "checkbox_border_radius",
+      "label": "Checkbox Border Radius",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "default": 4,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "checkmark_size",
+      "label": "Checkmark Size",
+      "min": 10,
+      "max": 20,
+      "step": 1,
+      "default": 14,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "checkbox_margin_top",
+      "label": "Checkbox Top Margin",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "default": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Feature Text Styling"
+    },
+    {
+      "type": "color",
+      "id": "feature_title_color",
+      "label": "Feature Title Color",
+      "default": "#2d5b46"
+    },
+    {
+      "type": "range",
+      "id": "feature_title_font_size",
+      "label": "Feature Title Font Size - Desktop",
+      "min": 16,
+      "max": 24,
+      "step": 1,
+      "default": 18,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "feature_title_font_size_mobile",
+      "label": "Feature Title Font Size - Mobile",
+      "min": 16,
+      "max": 20,
+      "step": 1,
+      "default": 17,
+      "unit": "px"
+    },
+    {
+      "type": "select",
+      "id": "feature_title_font_weight",
+      "label": "Feature Title Font Weight",
+      "options": [
+        {
+          "value": "500",
+          "label": "Medium"
+        },
+        {
+          "value": "600",
+          "label": "Semi Bold"
+        },
+        {
+          "value": "700",
+          "label": "Bold"
+        }
+      ],
+      "default": "600"
+    },
+    {
+      "type": "range",
+      "id": "feature_title_margin_bottom",
+      "label": "Feature Title Margin Bottom",
+      "min": 5,
+      "max": 20,
+      "step": 1,
+      "default": 8,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "feature_title_line_height",
+      "label": "Feature Title Line Height",
+      "min": 1,
+      "max": 2,
+      "step": 0.1,
+      "default": 1.3,
+      "unit": "em"
+    },
+    {
+      "type": "select",
+      "id": "feature_title_text_transform",
+      "label": "Feature Title Text Transform",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "uppercase",
+          "label": "Uppercase"
+        },
+        {
+          "value": "capitalize",
+          "label": "Capitalize"
+        }
+      ],
+      "default": "none"
+    },
+    {
+      "type": "color",
+      "id": "feature_text_color",
+      "label": "Feature Text Color",
+      "default": "#666666"
+    },
+    {
+      "type": "range",
+      "id": "feature_text_font_size",
+      "label": "Feature Text Font Size - Desktop",
+      "min": 14,
+      "max": 18,
+      "step": 1,
+      "default": 15,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "feature_text_font_size_mobile",
+      "label": "Feature Text Font Size - Mobile",
+      "min": 14,
+      "max": 16,
+      "step": 1,
+      "default": 14,
+      "unit": "px"
+    },
+    {
+      "type": "select",
+      "id": "feature_text_font_weight",
+      "label": "Feature Text Font Weight",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light"
+        },
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "range",
+      "id": "feature_text_line_height",
+      "label": "Feature Text Line Height",
+      "min": 1.3,
+      "max": 2,
+      "step": 0.1,
+      "default": 1.6,
+      "unit": "em"
+    },
+    {
+      "type": "range",
+      "id": "content_gap",
+      "label": "Content Gap - Desktop",
+      "min": 10,
+      "max": 30,
+      "step": 2,
+      "default": 14,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_gap_mobile",
+      "label": "Content Gap - Mobile",
+      "min": 8,
+      "max": 20,
+      "step": 2,
+      "default": 12,
+      "unit": "px"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "Feature",
+      "settings": [
+        {
+          "type": "text",
+          "id": "feature_title",
+          "label": "Feature Title",
+          "default": "Timeless Italian Design"
+        },
+        {
+          "type": "textarea",
+          "id": "feature_description",
+          "label": "Feature Description",
+          "default": "Elegant, sophisticated collections inspired by Italy's rich design heritage."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Why Choose Us Section",
+      "category": "Custom",
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "feature_title": "Timeless Italian Design",
+            "feature_description": "Elegant, sophisticated collections inspired by Italy's rich design heritage."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "feature_title": "Bespoke Creations",
+            "feature_description": "Tailored designs and configurations to suit your unique space and style."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "feature_title": "Sustainable Choice",
+            "feature_description": "A commitment to responsible manufacturing and product longevity."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "feature_title": "Superior Materials",
+            "feature_description": "Crafted to resist corrosion, fading, and moisture for long-lasting appeal."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "feature_title": "Global Presence",
+            "feature_description": "Personalized service from our bases in Spain, USA, Mexico, and the Caribbean."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "feature_title": "Handcrafted Excellence",
+            "feature_description": "Each piece meticulously crafted by skilled artisans with attention to detail."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

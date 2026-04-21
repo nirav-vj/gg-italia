@@ -1,0 +1,265 @@
+{% comment %}
+    Section: All Collection
+{% endcomment %}
+
+<section class="new-collections-section-{{ section.id }}"
+         style="--desktop-cols: {{ section.settings.desktop_columns }};
+                 --tablet-cols: {{ section.settings.tablet_columns }};
+                 --mobile-cols: {{ section.settings.mobile_columns }};
+                 margin: {{ section.settings.container_margin }}"
+>
+    <div class="container">
+        <div class="collections-grid">
+            {%- for block in section.blocks -%}
+                {%- assign collection = collections[block.settings.collection] -%}
+
+                {%- if collection != empty -%}
+                    <a href="{{ collection.url }}" class="collection-card">
+                        <div class="image-container">
+                            {%- if block.settings.image != blank -%}
+                                <img
+                                    src="{{ block.settings.image | img_url: '800x' }}"
+                                    alt="{{ collection.title | escape }}"
+                                    loading="lazy"
+                                    width="800"
+                                    height="800"
+                                >
+                            {%- elsif collection.featured_image -%}
+                                <img
+                                    src="{{ collection.featured_image | img_url: '800x' }}"
+                                    alt="{{ collection.title | escape }}"
+                                    loading="lazy"
+                                    width="800"
+                                    height="800"
+                                >
+                            {%- else -%}
+                                <div class="placeholder-image" style="background: {{ section.settings.card_image_bg }};">
+                                    {{ 'collection-1' | placeholder_svg_tag: 'placeholder-svg' }}
+                                </div>
+                            {%- endif -%}
+
+
+                        </div>
+                        <div class="collection-title {% if section.settings.stack_titles %}stacked-titles{% endif %}">
+                            {% if section.settings.stack_titles %}
+                                {{ collection.title | capitalize }}
+                            {% else %}
+                                {{ collection.title | upcase }}
+                            {% endif %}
+                            <span class="collection-text">Collection</span>
+                        </div>
+                    </a>
+                {%- endif -%}
+            {%- endfor -%}
+        </div>
+    </div>
+</section>
+
+<style>
+    .new-collections-section-{{ section.id }} .collections-grid {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+        gap: 20px;
+    }
+
+    .new-collections-section-{{ section.id }} .collection-card {
+        display: block;
+        border-radius: 10px;
+        overflow: hidden;
+        background: transparent;
+        text-decoration: none;
+        transition: transform 0.3s ease;
+    }
+    .new-collections-section-{{ section.id }} .image-container {
+        position: relative;
+        width: 100%;
+        aspect-ratio: {{ section.settings.image_aspect_ratio | default: '1/1' }};
+        overflow: hidden;
+        border-radius: 10px;
+    }
+
+    .new-collections-section-{{ section.id }} .collection-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: opacity 0.3s ease;
+    }
+
+    .new-collections-section-{{ section.id }} .collection-text {
+        font-weight: 600;
+        font-size: 16px;
+        color: #848990;
+        font-family: 'Montserrat', sans-serif;
+        line-height:19px
+    }
+    .new-collections-section-{{ section.id }} .collection-title {
+    padding: 12px 0;
+        font-weight: 600;
+        font-size: 16px;
+        color: #35383A;
+        text-align: start;
+        transition: color 0.3s ease;
+        text-transform: uppercase;
+        letter-spacing: normal;
+        line-height:19px
+    }
+
+    .new-collections-section-{{ section.id }} .collection-card:hover .collection-title {
+        color: #000000;
+    }
+.new-collections-section-{{ section.id }} .collection-card img {
+    transition: transform 0.4s ease;
+}
+
+.new-collections-section-{{ section.id }} .collection-card:hover img {
+    transform: scale(1.08);
+}
+
+    .new-collections-section-{{ section.id }} .placeholder-image {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: {{ section.settings.card_image_bg }};
+    }
+
+    .new-collections-section-{{ section.id }} .placeholder-svg {
+        width: 60%;
+        height: 60%;
+        fill: #cccccc;
+    }
+
+    /* Responsive grid calculations */
+    @media (min-width: 1025px) {
+        .new-collections-section-{{ section.id }} .collection-card {
+            flex: 1 1 calc((100% - ((var(--desktop-cols) - 1) * 20px)) / var(--desktop-cols));
+            max-width: calc((100% - ((var(--desktop-cols) - 1) * 20px)) / var(--desktop-cols));
+        }
+    }
+
+    @media (max-width: 1024px) and (min-width: 769px) {
+        .new-collections-section-{{ section.id }} .collection-card {
+            flex: 1 1 calc((100% - ((var(--tablet-cols) - 1) * 20px)) / var(--tablet-cols));
+            max-width: calc((100% - ((var(--tablet-cols) - 1) * 20px)) / var(--tablet-cols));
+        }
+    }
+
+    @media (max-width: 768px) {
+        .new-collections-section-{{ section.id }} .collection-card {
+            flex: 1 1 calc((100% - ((var(--mobile-cols) - 1) * 20px)) / var(--mobile-cols));
+            max-width: calc((100% - ((var(--mobile-cols) - 1) * 20px)) / var(--mobile-cols));
+        }
+
+        .new-collections-section-{{ section.id }} .collection-title {
+            text-align: center;
+        }
+    }
+        .new-collections-section-{{ section.id }} .collection-title.stacked-titles {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 0px !important;
+    }
+    .new-collections-section-{{ section.id }} .collection-title.stacked-titles .collection-text {
+        display: block !important;
+        padding-top: 0 !important;
+        text-transform: capitalize !important;
+    }
+</style>
+
+{% schema %}
+{
+    "name": "All Collection",
+    "settings": [
+        {
+            "type": "range",
+            "id": "desktop_columns",
+            "label": "Desktop Columns",
+            "min": 1,
+            "max": 6,
+            "step": 1,
+            "default": 3
+        },
+        {
+            "type": "range",
+            "id": "tablet_columns",
+            "label": "Tablet Columns",
+            "min": 1,
+            "max": 4,
+            "step": 1,
+            "default": 2
+        },
+        {
+            "type": "range",
+            "id": "mobile_columns",
+            "label": "Mobile Columns",
+            "min": 1,
+            "max": 4,
+            "step": 1,
+            "default": 1
+        },
+        {
+            "type": "color",
+            "id": "card_image_bg",
+            "label": "Background color (Image)",
+            "default": "#ffffff"
+        },
+        {
+            "type": "text",
+            "id": "container_margin",
+            "label": "Background color (Image)",
+            "default": "50px 0"
+        },
+        {
+          "type": "text",
+          "id": "image_aspect_ratio",
+          "label": "Image Aspect Ratio",
+          "default": "1 / 1"        
+        },
+        {
+            "type": "checkbox",
+            "id": "stack_titles",
+            "label": "Stack Titles & Capitalize",
+            "default": true
+        }
+    ],
+    "blocks": [
+        {
+            "type": "collection",
+            "name": "Collection",
+            "settings": [
+                {
+                    "type": "collection",
+                    "id": "collection",
+                    "label": "Select Collection"
+                },
+                {
+                    "type": "image_picker",
+                    "id": "image",
+                    "label": "Image"
+                }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "All Collection",
+            "category": "Custom Sections",
+            "blocks": [
+                {
+                    "type": "collection"
+                },
+                {
+                    "type": "collection"
+                },
+                {
+                    "type": "collection"
+                }
+            ]
+        }
+    ]
+}
+{% endschema %}

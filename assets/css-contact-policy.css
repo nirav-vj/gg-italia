@@ -1,0 +1,61 @@
+/*============= SECTION POLICY =============*/
+.bwp-contact-policy .row--banners {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+.bwp-contact-policy .featured-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bwp-contact-policy .title-banner {
+    margin: 0 0 4px;
+    font-weight: var(--heading-font-weight-bold);
+    color: #36383A !important;
+}
+.bwp-contact-policy .bwp-image-description {
+    margin: 0;
+    font-weight: var(--body-font-weight-defauld);
+}
+.bwp-contact-policy .bwp-image-description a{
+    color: var(--text-color);
+}
+.bwp-contact-policy .bwp-image-description a:hover{
+    color: var(--theme-color);
+}
+.bwp-contact-policy .content-image:hover {
+    animation-name: bwp-effect-wobble-horizontal;
+    animation-duration: 1s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 1;
+}
+.bwp-contact-policy .bwp-image {
+    width: 100%;
+}
+.bwp-contact-policy .bwp-image svg {
+    fill: var(--color-svg);
+}
+.bwp-contact-policy .pos-align-center .featured-banner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.bwp-contact-policy .pos-align-right .featured-banner {
+    text-align: right;
+}
+.bwp-contact-policy .pos-align-right .bwp-image {
+    order: 2;
+}
+.bwp-contact-policy .pos-align-right .banner-wrapper-infor {
+    order: 1;
+}
+@media (max-width: 767px){
+    .bwp-contact-policy .featured-banner {
+        display: block;
+        text-align: center !important;
+    }
+    .bwp-contact-policy .featured-banner .bwp-image {
+        margin: auto;
+    }
+}

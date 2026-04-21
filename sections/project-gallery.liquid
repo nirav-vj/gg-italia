@@ -1,0 +1,264 @@
+{%- assign has_images = false -%}
+
+{%- if page.metafields.custom.project_gallery.value
+ and page.metafields.custom.project_gallery.value.size > 0 -%}
+  {%- assign has_images = true -%}
+{%- else -%}
+  {%- for block in section.blocks -%}
+    {%- if block.settings.project_image != blank -%}
+      {%- assign has_images = true -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+
+{%- if section.settings.hide_if_no_image and has_images == false -%}
+{%- comment -%} Section hidden because no images exist {%- endcomment -%}
+{%- else -%}
+  <section class="project-gallery-container">
+
+    <div class="title_container">
+      <h2 class="wpbingo-title text-center mb-5">
+        {{ section.settings.section_title }}
+      </h2>
+    </div>
+
+    {%- assign show_three_grid = page.metafields.custom.details.value.show_three_grid_image_gallary.value | default: false -%}
+    <media-zoom-gallery
+      trigger-selector=".image-container"
+      group-selector=".project-image-grid"
+      item-selector=".image-container"
+      pswp-selector=".pswp"
+      force-zoom="3">
+      <div class="project-image-grid {% if show_three_grid %}is-three-grid{% endif %}">
+        {% if page.metafields.custom.project_gallery.value %}
+          {% for image in page.metafields.custom.project_gallery.value %}
+            <div class="image-container">
+              <img
+                src="{{ image | image_url }}"
+                width="100%"
+                height="100%"
+                alt="Project Image">
+            </div>
+          {% endfor %}
+        {% else %}
+          {% for block in section.blocks %}
+            <div class="image-container">
+              {% if block.settings.project_image != blank %}
+                <img
+                  src="{{ block.settings.project_image | image_url }}"
+                  width="100%"
+                  height="100%"
+                  alt="Project Image">
+              {% else %}
+                {{ 'image' | placeholder_svg_tag: 'placeholder-image' }}
+              {% endif %}
+            </div>
+          {% endfor %}
+        {% endif %}
+      </div>
+
+      {%- assign gallery_size = page.metafields.custom.project_gallery.value.size | default: section.blocks.size -%}
+      {%- assign visible_count = 4 -%}
+      {%- if show_three_grid -%}
+        {%- assign visible_count = 6 -%}
+      {%- endif -%}
+
+      {% if gallery_size > visible_count %}
+        <div class="project-button-wrapper">
+          <button class="project-show-more-btn">SHOW MORE</button>
+        </div>
+      {% endif %}
+    </media-zoom-gallery>
+  </section>
+{% endif %}
+{% schema %}
+  {
+    "name": "Project Gallery",
+    "settings": [
+      {
+        "type": "text",
+        "id": "section_title",
+        "label": "Section Title",
+        "default": "Our Projects"
+      },
+      {
+        "type": "number",
+        "id": "projects_per_row",
+        "label": "Projects Per Row",
+        "default": 3
+      },
+      {
+        "type": "text",
+        "id": "container_width",
+        "label": "Container Width",
+        "default": "1440px"
+      },
+      {
+        "type": "checkbox",
+        "id": "hide_if_no_image",
+        "label": "Hide section if no Images",
+        "default": false,
+        "info": "When checked, the entire section will be hidden if there's no images."
+      }, {
+        "type": "text",
+        "id": "container_padding",
+        "label": "Container Padding",
+        "default": "15px"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "project",
+        "name": "Project Gallery Item",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "project_image",
+            "label": "Project Image"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Project Gallery"
+      }
+    ]
+  }
+{% endschema %}
+
+<style>
+  .project-gallery-container {
+    padding: {{ section.settings.container_padding }};
+    margin: 0 auto;
+    max-width: {{ section.settings.container_width }};
+  }
+
+  .gallery-container {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+  }
+
+  .project-gallery-container .title_container .wpbingo-title {
+    font-size: 25px;
+    line-height: 25px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    margin: 0;
+    color: #36383a;
+    text-align: center;
+    font-family: Montserrat
+    , sans-serif;
+  }
+
+  /* Grid */
+  .project-image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .project-image-grid.is-three-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .pswp--zoom-allowed .pswp__img {
+    object-fit: contain;
+  }
+
+  .project-image-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .project-image-grid .image-container {
+    display: none;
+    max-height: 470px;
+    cursor: pointer;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .project-image-grid .image-container:nth-child(-n + 4) {
+    display: block;
+  }
+  .project-image-grid.is-three-grid .image-container {
+    max-height: fit-content;
+  }
+
+  .project-image-grid.is-three-grid .image-container:nth-child(-n + 6) {
+    display: block;
+  }
+
+  /* Button */
+  .project-button-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+  }
+
+  .project-show-more-btn {
+    width: 458px;
+    height: 50px;
+    padding: 12px 36px;
+    border: 2px solid #222;
+    background: transparent;
+    color: #222;
+    font-size: 16px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .project-show-more-btn:hover {
+    background: #222;
+    color: #fff;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .project-image-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+    @media (max-width: 760px) {
+    .project-image-grid {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const button = document.querySelector('.project-show-more-btn');
+        if (!button) return;
+        
+        const grid = document.querySelector('.project-image-grid');
+        const images = grid.querySelectorAll('.image-container');
+        const isThreeGrid = grid.classList.contains('is-three-grid');
+        const visibleCount = isThreeGrid ? 6 : 4;
+  
+        let expanded = false;
+  
+        button.addEventListener('click', function () {
+            expanded = !expanded;
+  
+            images.forEach((img, index) => {
+                if (expanded) {
+                    img.style.display = 'block';
+                } else {
+                    img.style.display = index < visibleCount ? 'block' : 'none';
+                }
+            });
+  
+            button.textContent = expanded ? 'SHOW LESS' : 'SHOW MORE';
+        });
+    });
+</script>

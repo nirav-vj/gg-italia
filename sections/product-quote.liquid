@@ -1,0 +1,589 @@
+<style>
+  .catalogue-form-container .form-group {
+    margin-bottom: 0 !important;
+  }
+  .catalogue-form {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: inherit;
+  }
+
+  .form-title {
+    font-size: 25px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 48px;
+    text-align: left;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  .form-description {
+    font-family: 'Montserrat'
+    , sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 36px;
+    letter-spacing: 0;
+    color: #555;
+    margin-bottom: 48px;
+    text-align: left;
+  }
+
+  .quote-form-element {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    font-family:'Montserrat', sans-serif;
+  }
+
+  .form-row {
+    display: flex;
+    gap: 24px;
+  }
+
+  .form-row .form-group {
+    flex: 1;
+  }
+
+  .phone-row {
+    display: flex;
+    gap: 15px;
+  }
+
+  .country-code-group {
+    flex: 0 0 105px !important;
+  }
+  .country-code-group select {
+    padding-right: 30px !important;
+  }
+
+  .phone-number-group {
+    flex: 1 !important;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #999;
+    border-radius: 10px;
+    font-size: 15px;
+    color: #333;
+    background: #fff;
+    outline: none;
+    transition: all 0.3s ease;
+  }
+
+  .form-group select {
+    background-image: url("data:image/svg+xml, %3Csvg width='12' height='7' viewBox='0 0 12 7' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%2335383A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+    background-position: right 15px center !important;
+    background-repeat: no-repeat !important;
+  }
+  .form-group select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding-right: 20px;
+  }
+
+  .form-group select {
+    color: #848990;
+    padding-right: 30px;
+  }
+
+  .form-group input::placeholder,
+  .form-group textarea::placeholder {
+    color: #999;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: #333;
+    box-shadow: 0 0 0 1px #333;
+  }
+
+  .form-group input.error,
+  .form-group select.error,
+  .form-group textarea.error {
+    border-color: #e02b27;
+  }
+
+  .form-group textarea {
+    resize: vertical;
+    min-height: 150px;
+  }
+
+  .checkbox-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .checkbox-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .checkbox-item input[type="checkbox"] {
+    margin-top: 4px;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #000;
+  }
+
+  .checkbox-item label {
+    font-weight: 400;
+    font-size: 16px;
+    color: #555;
+    line-height: 24px;
+    cursor: pointer;
+    letter-spacing: 0;
+    font-family:'Montserrat', sans-serif;
+  }
+
+  .checkbox-item label a {
+    color: inherit;
+    text-decoration: underline;
+  }
+
+  .form-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+  }
+
+  .submit-btn {
+    background: #fff;
+    color: #36383A;
+    border: 2px solid #36383A;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 410px;
+    text-transform: uppercase;
+    height: 50px;
+  }
+
+  .submit-btn:hover {
+    background: #000;
+    color: #fff;
+  }
+
+  #form-message {
+    padding: 10px;
+    border-radius: 5px;
+    display: none;
+    margin-top: 20px;
+    font-size: 14px;
+  }
+
+  @media (max-width: 768px) {
+    .form-row {
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .form-title {
+      line-height: 25px;
+      font-family: 'Montserrat'
+      , sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0;
+    }
+
+    .form-description {
+      text-align: center;
+    }
+
+    .submit-btn {
+      width: 100%;
+    }
+
+    {% comment %} .country-code-group {
+      flex: 1 !important;
+    }
+  {% endcomment %}
+}
+</style>
+<section class="container my-5 catalogue-form-container">
+  <div class="catalogue-container">
+    <div class="catalogue-form">
+      <h2 class="form-title">{{ section.settings.title | upcase }}</h2>
+      {% if section.settings.description != blank %}
+        <div class="form-description">
+          {{ section.settings.description }}
+        </div>
+      {% endif %}
+      <!-- {%- form 'contact'        , id: 'quote-form'        , class: 'quote-form-element'        , style: 'gap:15px' -%} -->
+      <form
+        id="quote-form"
+        class="quote-form-element"
+        style="gap:15px">
+
+        {%- if form.posted_successfully? -%}
+          <div
+            class="form-status form-status-list form__message"
+            tabindex="-1"
+            autofocus
+            style="color: #28a745; margin-bottom: 20px;">
+            Thank you! Your request has been submitted successfully.
+          </div>
+        {%- elsif form.errors -%}
+          <div class="form__message" style="color: #e02b27; margin-bottom: 20px;">
+            {{ form.errors | default_errors }}
+          </div>
+        {%- endif -%}
+        <!-- First & Last Name -->
+        <input
+          type="hidden"
+          placeholder="First name"
+          name="contact[source_type]"
+          value="Product Quote"
+          required>
+        <div class="form-row">
+          <div class="form-group">
+            <input
+              type="text"
+              placeholder="First name *"
+              name="contact[first_name]"
+              required>
+          </div>
+
+          <div class="form-group">
+            <input
+              type="text"
+              placeholder="Last name *"
+              name="contact[last_name]"
+              required>
+          </div>
+        </div>
+
+        <!-- Email & Phone Row -->
+        <div class="form-row">
+          <div class="form-group">
+            <input
+              placeholder="Email address *"
+              type="email"
+              name="contact[email]"
+              required>
+          </div>
+          <div class="form-group phone-row">
+            <div class="country-code-group">
+              {% render 'country-code-select'
+                , id: 'country-code-select'
+                , name: 'country_code'
+                , default: '+34'
+                , height: '50px'
+                , border-color: '#999'
+              %}
+            </div>
+            <div class="phone-number-group">
+              <input
+                placeholder="Phone number *"
+                type="tel"
+                name="contact[phone]"
+                id="phone"
+                inputmode="numeric"
+                required>
+            </div>
+          </div>
+        </div>
+
+        <!-- Country & Profile Selects -->
+        <div class="form-row">
+          <div class="form-group">
+            <select name="contact[country]" required>
+              <option
+                value=""
+                disabled
+                selected>Select your country *</option>
+              {% assign countries = section.settings.country_options | split: ',' %}
+              {% for option in countries %}
+                <option value="{{ option | strip }}">{{ option | strip }}</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="form-group">
+            <select name="contact[industry]" required>
+              <option
+                value=""
+                disabled
+                selected>Select your profile *</option>
+              {% assign countries = section.settings.industry_options | split: ',' %}
+              {% for option in countries %}
+                <option value="{{ option | strip }}">{{ option | strip }}</option>
+              {% endfor %}
+            </select>
+          </div>
+        </div>
+
+        <!-- Comments -->
+        <div class="form-group">
+          <textarea
+            name="contact[comments]"
+            rows="6"
+            placeholder="Comments"></textarea>
+        </div>
+
+        <!-- Checkboxes -->
+        <div class="checkbox-container">
+          <div class="checkbox-item">
+            <input
+              type="checkbox"
+              id="privacy-policy"
+              name="contact[privacy_policy]"
+              required>
+            <label for="privacy-policy">I have read and accept the
+              <a href="/policies/privacy-policy" target="_blank">privacy policy</a>. *</label>
+          </div>
+          <div class="checkbox-item">
+            <input
+              type="checkbox"
+              id="join-us"
+              name="contact[newsletter]">
+            <label for="join-us">I want to subscribe to the newsletter and stay up to date with the latest news and updates.</label>
+          </div>
+        </div>
+
+        <div id="form-message" style="display:none; margin-top:15px; font-weight:600; text-align: center;"></div>
+
+        <div class="form-actions">
+          <button type="submit" class="submit-btn">SUBMIT FORM</button>
+        </div>
+      <!-- {% endform %} -->
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<script>
+  window.WEBHOOK_1 = "{{ section.settings.webhook_1 }}";
+  window.WEBHOOK_2 = "{{ section.settings.webhook_2 }}";
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const form = document.getElementById("quote-form");
+    if (!form) return;
+
+    const messageBox = document.getElementById("form-message");
+    const phoneInput = form.querySelector('#phone');
+
+    function showMessage(msg, type) {
+        if (!messageBox) return;
+        messageBox.style.display = "block";
+        messageBox.innerHTML = msg;
+        messageBox.style.color = type === "error" ? "#e02b27" : "#28a745";
+        setTimeout(() => {
+            messageBox.style.display = "none";
+        }, 5000);
+    }
+
+    if (phoneInput) {
+        phoneInput.addEventListener("input", function () {
+            this.value = this.value.replace(/\D/g, "");
+            this.classList.remove("error");
+        });
+    }
+
+    form.querySelectorAll("input, select, textarea").forEach(input => {
+        input.addEventListener("input", () => input.classList.remove("error"));
+        input.addEventListener("change", () => input.classList.remove("error"));
+    });
+
+    form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        let isValid = true;
+        let firstInvalid = null;
+
+        const requiredFields = form.querySelectorAll("[required]");
+        requiredFields.forEach(field => {
+            if (field.type === "checkbox") {
+                if (!field.checked) {
+                    isValid = false;
+                    field.classList.add("error");
+                    if (!firstInvalid) firstInvalid = field;
+                }
+            } else if (!field.value.trim() || field.value === "") {
+                isValid = false;
+                field.classList.add("error");
+                if (!firstInvalid) firstInvalid = field;
+            }
+        });
+
+        if (!isValid) {
+            showMessage("Please fill all required fields.", "error");
+            if (firstInvalid) firstInvalid.focus();
+            return;
+        }
+
+        const emailInput = form.querySelector('input[type="email"]');
+        if (emailInput) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(emailInput.value.trim())) {
+                emailInput.classList.add("error");
+                showMessage("Please enter a valid email address.", "error");
+                emailInput.focus();
+                return;
+            }
+        }
+
+        if (phoneInput) {
+            const phoneValue = phoneInput.value.trim();
+            if (phoneValue.length < 7 || phoneValue.length > 15) {
+                phoneInput.classList.add("error");
+                showMessage("Please enter a valid phone number.", "error");
+                phoneInput.focus();
+                return;
+            }
+        }
+
+        const submitBtn = form.querySelector(".submit-btn");
+        const originalBtnText = submitBtn.innerText;
+        submitBtn.innerText = "SENDING...";
+        submitBtn.disabled = true;
+
+        const formData = new FormData(form);
+
+        // Prepare data for Make.com Webhook (mapping formatted for the webhook)
+        const makeData = new FormData();
+        const firstName = formData.get("contact[first_name]") || "";
+        const lastName = formData.get("contact[last_name]") || "";
+        const fullName = (firstName + " " + lastName).trim();
+        const countryCode = formData.get("contact[country_code]") || "";
+        const phone = formData.get("contact[phone]") || "";
+
+        makeData.append("name", fullName);
+        makeData.append("first_name", firstName);
+        makeData.append("last_name", lastName);
+        makeData.append("email", formData.get("contact[email]"));
+        makeData.append('phone', `${countryCode}${phone}`);
+        makeData.append("country", formData.get("contact[country]"));
+        makeData.append("industry", formData.get("contact[industry]"));
+        makeData.append("comments", formData.get("contact[comments]"));
+        makeData.append("source_type", formData.get("contact[source_type]"));
+        makeData.append('form_type', 'Product Quote Page');
+        // 1. Post to Make.com Webhook
+        const webhook1 = window.WEBHOOK_1;
+        const webhook2 = window.WEBHOOK_2;
+
+        // Clone FormData (VERY IMPORTANT)
+        function cloneFormData(fd) {
+            const newFd = new FormData();
+            for (let [key, value] of fd.entries()) {
+                newFd.append(key, value);
+            }
+            return newFd;
+        }
+
+    const requests = [];
+
+    if (webhook1 && webhook1.trim() !== "") {
+      requests.push(
+          fetch(webhook1, {
+              method: "POST",
+              body: cloneFormData(makeData)
+          })
+      );
+    }
+
+    if (webhook2 && webhook2.trim() !== "") {
+      requests.push(
+          fetch(webhook2, {
+              method: "POST",
+              body: cloneFormData(makeData)
+          })
+      );
+    }
+
+    // Safety: if no webhook provided
+    if (requests.length === 0) {
+      showMessage("No webhook configured.", "#e02b27");
+      return;
+    }
+
+    Promise.all(requests)
+      .then(responses => {
+          const allSuccess = responses.every(res => res.ok);
+
+          if (allSuccess) {
+              showMessage("Thank you! Your request has been submitted successfully.", "#28a745");
+              form.reset();
+          } else {
+              throw new Error("One of the webhook submissions failed");
+          }
+      })
+      .catch(err => {
+          console.error("Submission Error:", err);
+          showMessage("Something went wrong. Please try again later.", "#e02b27");
+      })
+      .finally(() => {
+          if (submitBtn) {
+              submitBtn.innerText = originalBtnText;
+              submitBtn.disabled = false;
+          }
+      });
+    });
+  });
+</script>
+
+{% schema %}
+  {
+    "name": "Product Quote",
+    "settings": [
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Title",
+        "default": "LOOKING FOR A QUOTE?"
+      },
+      {
+        "type": "textarea",
+        "id": "description",
+        "label": "Description",
+        "default": "Whether you're furnishing a private home, hotel, or commercial space, our team will prepare a customised quote based on your requirements."
+      },
+      {
+        "type": "text",
+        "id": "country_options",
+        "label": "Country Options (comma separated)",
+        "default": "United States, United Kingdom, Italy, France, Germany, Spain, India, Canada"
+      },
+      {
+        "type": "text",
+        "id": "industry_options",
+        "label": "Profile Options (comma separated)",
+        "default": "Interior designer, Developer, Press, Architect, Store, Hotel Buyer, Private Home"
+      }, {
+        "type": "text",
+        "id": "webhook_1",
+        "label": "Webhook URL 1",
+        "default": "https://hook.eu2.make.com/84zz8rn7pheh7b8lq0tpi7bui41y959b"
+      }, {
+        "type": "text",
+        "id": "webhook_2",
+        "label": "Webhook URL 2",
+        "default": "https://hook.eu2.make.com/wa18s46fj7tyrpy8h3mx6rax9oba28hx"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Product Quote"
+      }
+    ]
+  }
+{% endschema %}

@@ -1,0 +1,38 @@
+.wpbingo-section--products-single .wpbingo-section__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0 -15px;
+} 
+.wpbingo-section--products-single .wpbingo-section__inner .content-info {
+    flex: 0 0 25%;
+    max-width: 25%;
+    padding: 0 15px;
+}
+.wpbingo-section--products-single .wpbingo-section__inner .wpbingo-section__content {
+    flex: 0 0 75%;
+    max-width: 75%;
+    padding: 0 15px;
+}
+@media (max-width: 991px) {
+    .wpbingo-section--products-single .wpbingo-section__inner .content-info {
+        flex: 0 0 30%;
+        max-width: 30%;
+    }
+    .wpbingo-section--products-single .wpbingo-section__inner .wpbingo-section__content {
+        flex: 0 0 70%;
+		max-width: 70%;
+    }
+}
+@media (max-width: 767px) {
+    .wpbingo-section--products-single .wpbingo-section__inner .content-info {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+    .wpbingo-section--products-single .wpbingo-section__inner .wpbingo-section__content {
+        flex: 0 0 100%;
+		max-width: 100%;
+    }
+}

@@ -1,0 +1,108 @@
+{% schema %}
+{
+  "name": "Dropdown Menu",
+  "settings": [
+    {
+      "type": "select",
+      "id": "alignment",
+      "label": "Menu alignment",
+      "default": "center",
+      "options": [
+        { "value": "left", "label": "Left" },
+        { "value": "center", "label": "Center" },
+        { "value": "right", "label": "Right" }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "menu_title",
+      "label": "Menu Title",
+      "default": "Dropdown Menu"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "menu_item",
+      "name": "Menu Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "menu_heading",
+          "label": "Item Label",
+          "default": "Menu Item"
+        },
+        {
+          "type": "text",
+          "id": "handle",
+          "label": "Add Handle"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "Dropdown Menu" }
+  ]
+}
+{% endschema %}
+
+<style>
+.dropdown-menu-center {
+  left: 50%;
+  transform: translateX(-50%);
+}
+.dropdown-menu-right {
+  right: 0;
+  left: auto;
+}
+.dropdown-section-{{section.id}}{
+    display:flex;
+    justify-content:{{ section.settings.alignment }}
+}
+.dropdown-btn-class{
+    border: 1px solid gray;
+}
+</style>
+
+<section>
+<div class="dropdown-section-{{ section.id }} dropdown text-{{ section.settings.alignment }}">
+  <button class="btn dropdown-toggle dropdown-btn-class" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+    {{ section.settings.menu_title }}
+  </button>
+
+  <div class="dropdown-menu
+    {% if section.settings.alignment == 'center' %}dropdown-menu-center
+    {% elsif section.settings.alignment == 'right' %}dropdown-menu-right{% endif %}"
+    aria-labelledby="dropdownMenuButton">
+
+    {% for block in section.blocks %}
+      <a class="dropdown-item" href="{{ block.settings.menu_url }}">{{ block.settings.menu_heading }}</a>
+    {% endfor %}
+  </div>
+</div>
+<div class="tab-content product-tabs__content">
+	{%- for block in section.blocks -%}
+        {%- assign collection_handle = block.settings.collection -%}
+        {{collections[collection_handle].products }}
+        {%- assign limit = block.settings.limit | plus: 0 -%}
+        <div class="tab-pane fade{% if forloop.first %} show active{% endif %}" id="product-tabs-{{ section.id }}{{ forloop.index }}">
+            <div class="row">
+                {%- if collection_handle == blank or collections[collection_handle] == empty or collections[collection_handle].products_count == 0 -%}
+                    {% include 'onboarding-featured-products' %}
+                {%- else -%}
+                    7878
+                    {%- for product in collections[collection_handle].products limit: limit -%}
+                        <div class="slick-carousel__item {{ col_gird }}">
+                            {% include 'product-grid-item' %}
+                        </div>
+                    {%- endfor -%}
+                {%- endif -%}
+            </div>
+        </div>
+    {%- endfor -%}
+			</div>
+</section>

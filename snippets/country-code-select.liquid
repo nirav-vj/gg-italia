@@ -1,0 +1,102 @@
+<!-- CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@18/build/css/intlTelInput.css" />
+
+<style>
+  .phone-input-wrapper {
+    display: flex;
+    gap: 12px;
+  }
+
+  /* Country box */
+  .iti {
+    width: 120px;
+  }
+
+  .iti__flag-container .iti__selected-flag{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 12px 20px;
+    min-height: {{ height | default: '60px' }};
+    font-size: 16px;
+    border: 1px solid {{ border-color | default: '#35383A' }};
+    border-radius: 10px;
+    background: transparent !important;
+    color: #848990;
+  }
+
+  .iti__flag-container .iti__selected-flag:focus-visible {
+    outline: none !important;
+  }
+
+  /* Remove default input inside intl */
+  .iti input {
+    display: none;
+  }
+
+  /* dropdown arrow spacing */
+  .iti__selected-flag {
+    padding: 0;
+  }
+  .iti--allow-dropdown .iti__flag-container,
+  .iti--separate-dial-code .iti__flag-container {
+    width: 100%;
+  }
+  .iti__arrow{
+    display: none;
+  }
+     .phone-input-wrapper{
+    background-image: url("data:image/svg+xml,%3Csvg width='12' height='7' viewBox='0 0 12 7' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%2335383A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+    background-position: right 15px center !important;
+    background-repeat: no-repeat !important;
+    min-height: 100%;
+    }
+    @media (max-width: 500px) {
+    .iti.iti--container.iti--fullscreen-popup{
+      width: 100%;
+    }
+  }
+</style>
+
+
+<div class="phone-input-wrapper">
+  <input
+    type="tel"
+    id="phone2"
+    name="phone2"
+    placeholder="Phone number *">
+  <input
+    type="hidden"
+    id="{{ id | default: 'country_code' }}" name="{{ name | default: 'country_code' }}">
+</div>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@18/build/js/intlTelInput.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@18/build/js/utils.js"></script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+
+  const phoneInput = document.querySelector("#phone2");
+  const countryCodeInput = document.querySelector("#country_code");
+
+  const iti = window.intlTelInput(phoneInput, {
+      separateDialCode: true,
+      initialCountry: "es",
+      preferredCountries: ["in","us","gb","ae"],
+      autoPlaceholder: "polite"
+  });
+
+  function updateCountryCode(){
+      const countryData = iti.getSelectedCountryData();
+      countryCodeInput.value = "+" + countryData.dialCode;
+  }
+
+  updateCountryCode();
+
+  phoneInput.addEventListener("countrychange", function(){
+      updateCountryCode();
+  });
+
+  });
+</script>

@@ -1,0 +1,186 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "bgimage": false,
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "left"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "slideshow_jjwBJX": {
+      "type": "slideshow",
+      "blocks": {
+        "image_yAzT9F": {
+          "type": "image",
+          "settings": {
+            "title": "slider_1",
+            "image": "shopify:\/\/shop_images\/banner.jpg",
+            "size_img": "cover",
+            "pos_img": "center_center",
+            "caption_width": "",
+            "vertical_align": "middle",
+            "horizontal_align": "left",
+            "align": "left",
+            "padding": "0% 0% 0% 0%",
+            "size_img_mobi": "cover",
+            "pos_img_mobi": "center_center",
+            "disable_absolute": true,
+            "vertical_align_mobi": "middle",
+            "horizontal_align_mobi": "left",
+            "align_mobi": "left",
+            "padding_mobi": "0% 0% 0% 0%"
+          }
+        },
+        "title_nVxEC7": {
+          "type": "title",
+          "settings": {
+            "slide_name": "",
+            "title": "",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 60,
+            "line_height": 70,
+            "letter_spacing": 0,
+            "font_weight": "300",
+            "margin": "0px 0px 0px 0px",
+            "effect": "leftright",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 30,
+            "line_height_mobi": 35,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "button_GCLTEb": {
+          "type": "button",
+          "settings": {
+            "slide_name": "",
+            "title": "",
+            "icon_title": "",
+            "font_icon": 14,
+            "pos_icon": 0,
+            "margin_icon": "0px 0px 0px 0px",
+            "button_link": "",
+            "border": false,
+            "border_radius": "0px 0px 0px 0px",
+            "border_width": 0,
+            "color": "#000000",
+            "background": "#ffffff",
+            "border_color": "#ffffff",
+            "color_hover": "#ffffff",
+            "background_hover": "#ed5d43",
+            "border_color_hover": "#ffffff",
+            "font_size": 15,
+            "line_height": 45,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "0px 0px 0px 0px",
+            "padding": "0px 0px 0px 0px",
+            "effect": "leftright",
+            "font_size_mobi": 15,
+            "line_height_mobi": 15,
+            "letter_spacing_mobi": 0,
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "border_mobi": false,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "color_mobi": "#000000",
+            "background_mobi": "#ffffff",
+            "border_color_mobi": "#ffffff",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#ed5d43",
+            "border_color_hover_mobi": "#ffffff",
+            "margin_mobi": "0px 0px 0px 0px",
+            "padding_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "image_yAzT9F",
+        "title_nVxEC7",
+        "button_GCLTEb"
+      ],
+      "name": "Slideshow",
+      "settings": {
+        "max_width": "",
+        "fullwidth": true,
+        "navigation": true,
+        "navigation_bg_transparent": false,
+        "pagination": true,
+        "fade": true,
+        "autoplay": true,
+        "caption_hide": true,
+        "autoplay_speed": "8000",
+        "min_height_slider": "",
+        "border_arrow": "0px 0px 0px 0px",
+        "border_radius_arrow": "0px 0px 0px 0px",
+        "bg_arrow": "#000000",
+        "border_color_arrow": "#000000",
+        "color_arrow": "#000000",
+        "bg_arrow_hover": "#000000",
+        "border_color_arrow_hover": "#000000",
+        "color_arrow_hover": "#000000",
+        "border_dots": "0px 0px 0px 0px",
+        "border_radius_dots": "0px 0px 0px 0px",
+        "bg_dots": "#000000",
+        "border_color_dots": "#000000",
+        "bg_dots_hover": "#000000",
+        "border_color_dots_hover": "#000000"
+      }
+    },
+    "all_product_filter_CHHYbr": {
+      "type": "all-product-filter",
+      "name": "Collection Filter",
+      "settings": {
+        "collections": [
+          "amalfi",
+          "outdoor-armchairs",
+          "baoli",
+          "outdoor-barstools",
+          "bellavista",
+          "outdoor-coffee-tables",
+          "como",
+          "outdoor-corner-units",
+          "outdoor-daybeds",
+          "outdoor-dining-chairs",
+          "outdoor-dining-tables",
+          "outdoor-footstools",
+          "harp",
+          "indah"
+        ],
+        "spacing": "1.5rem | 1rem",
+        "dropdown_alignment": "center"
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "slideshow_jjwBJX",
+    "all_product_filter_CHHYbr"
+  ]
+}

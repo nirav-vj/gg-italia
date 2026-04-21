@@ -1,0 +1,611 @@
+<style>
+  .contact-form-container {
+    margin: 5rem auto;
+  }
+  .form-check-label a {
+    color: #333;
+    text-decoration: underline;
+  }
+  /* Layout */
+  .catalogue-container {
+    display: grid;
+    grid-template-columns: 588px 486px;
+    gap: 133px;
+    align-items: stretch;
+    max-width: 1300px;
+    margin: auto;
+    justify-content: center;
+  }
+  .catalogue-form {
+    max-width: 588px;
+    width: 100%;
+  }
+  .catalogue-gallery-wrapper {
+    max-width: 486px;
+    width: 100%;
+  }
+
+  /* Gallery Styling */
+  .catalogue-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: auto;
+  }
+
+  .gallery-item-top img {
+    width: 486px;
+    height: 529px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+  }
+
+  .gallery-item-bottom img {
+    width: 486px;
+    height: 688px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+  }
+
+  .catalogue-container .catalogue-form .catalogue-description {
+    margin-bottom: 36px;
+    color: #35383A;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  .form-group,
+  .form-check-label {
+    position: relative;
+  }
+
+  .form-group.required::after,
+  .form-check-label.required::after {
+    content: "*";
+    color: #e02b27;
+    position: absolute;
+    top: 0;
+    right: -10px;
+    font-family: 'Montserrat';
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .gallery-item {
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Hover scale effect */
+  .gallery-item {
+    overflow: hidden;
+  }
+
+  .gallery-item img {
+    transition: transform 0.5s ease;
+  }
+
+  .gallery-item:hover img {
+    transform: scale(1.08);
+  }
+  .gallery-item img {
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform;
+  }
+  .custom-control-label {
+    cursor: pointer;
+  }
+
+  .gallery-item:hover img {
+    transform: scale(1.1);
+  }
+
+  /* Tablet */
+  @media (max-width: 1200px) {
+    .catalogue-container {
+      gap: 50px;
+      grid-template-columns: 450px 420px;
+    }
+  }
+
+  /* Mobile */
+  @media (max-width: 930px) {
+    .catalogue-container {
+      grid-template-columns: 1fr !important;
+    }
+    .catalogue-gallery {
+      grid-template-columns: 1fr;
+      display: none;
+    }
+
+    .catalogue-form {
+      padding: 0 10px;
+    }
+
+    .catalogue-form h2 {
+      font-size: 32px !important;
+    }
+
+    /* Show only first image */
+    .catalogue-gallery .gallery-item:not(:first-child) {
+      display: none;
+    }
+
+    .catalogue-gallery .gallery-item:first-child {
+      grid-column: 1 / -1;
+      /* span full width */
+      width: 100%;
+    }
+
+    .catalogue-form {
+      margin: auto;
+    }
+  }
+  .catalogue-form h2 {
+    margin-bottom: 24px;
+    font-weight: 700;
+    color: #36383A;
+    letter-spacing: normal;
+    line-height: normal;
+    font-size: 32px;
+  }
+
+  .form-group {
+    margin-bottom: 0;
+  }
+  .form-group label,
+  .form-check-label {
+    display: block;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+  }
+  .form-check-label {
+    color: #35383A;
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 12px 20px;
+    min-height: 60px;
+    font-size: 16px;
+    border: 1px solid #35383A;
+    border-radius: 10px;
+    background: #fff;
+    color: #848990;
+  }
+
+  .select-your-country select,
+  .select-your-profile select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding-right: 20px;
+  }
+
+  .select-your-country select,
+  .select-your-profile select {
+    background-image: url("data:image/svg+xml, %3Csvg width='12' height='7' viewBox='0 0 12 7' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%2335383A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+    background-position: right 15px center !important;
+    background-repeat: no-repeat !important;
+  }
+
+  /* Telephone inline */
+  .telephone-row {
+    display: flex;
+    gap: 8px;
+  }
+  .telephone-row select {
+    flex: 0 0 100px;
+    padding-right: 30px;
+  }
+  .telephone-row input {
+    flex: 1;
+  }
+
+  /* Checkboxes */
+  .form-check {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .form-check input {
+    margin-right: 8px;
+  }
+
+  /* Button */
+  .form-actions button {
+    cursor: pointer;
+    background: transparent !important;
+    color: #000000 !important;
+    font-size: 16px;
+    border: 2px solid #35383A;
+    padding: 10px 40px;
+    border-radius: 50px !important;
+    font-weight: 600;
+    text-transform: none;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 10px;
+    max-width: 384px;
+  }
+  .form-actions button:hover {
+    background: #000000 !important;
+    color: #ffffff !important;
+  }
+
+  .form-group select {
+    color: #848990;
+  }
+</style>
+
+<section class="container contact-form-container">
+  <div class="catalogue-container">
+
+    <!-- Right Side (Form Fields) -->
+    <div class="catalogue-form">
+      <h2>{{ section.settings.title }}</h2>
+      {% if section.settings.description != blank %}
+        <p class="catalogue-description">{{ section.settings.description }}</p>
+      {% endif %}
+      <!-- {%- form 'contact'        , id: 'catalogueForm'        , class: 'd-flex flex-column'        , style: 'gap:32px' -%} -->
+      <form
+        id="catalogueForm"
+        class="d-flex flex-column"
+        style="gap:32px">
+
+        {%- if form.posted_successfully? -%}
+          <div
+            class="form-status form-status-list form__message"
+            tabindex="-1"
+            autofocus
+            style="color: #28a745; margin-bottom: 20px;">
+            Thank you! Your request has been submitted successfully.
+          </div>
+        {%- elsif form.errors -%}
+          <div class="form__message" style="color: #e02b27; margin-bottom: 20px;">
+            {{ form.errors | default_errors }}
+          </div>
+        {%- endif -%}
+        <input
+          type="hidden"
+          placeholder="First name"
+          name="contact[source_type]"
+          value="Catalogue"
+          required>
+
+        <div class="form-group required">
+          <input
+            type="text"
+            placeholder="First name"
+            name="contact[first_name]"
+            required>
+        </div>
+
+        <div class="form-group required">
+          <input
+            placeholder="Last name"
+            type="text"
+            name="contact[last_name]"
+            required>
+        </div>
+
+        <div class="form-group required">
+          <input
+            placeholder="Email address"
+            type="email"
+            name="contact[email]"
+            required>
+        </div>
+
+        <div class="form-group required">
+          <div class="telephone-row">
+            {% render 'country-code-select'
+              , id: 'country-code-select'
+              , name: 'country_code'
+              , default: '+34'
+              , height: '60px'
+              , border-color: '#35383A'
+            %}
+            <input
+              placeholder="Phone number"
+              type="tel"
+              name="contact[phone]"
+              id="phone"
+              inputmode="numeric"
+              pattern="[0-9]{7,15}"
+              required>
+          </div>
+        </div>
+
+        <div class="form-group position-relative select-your-profile required">
+          <select name="contact[industry]">
+            <option value="">Select your profile</option>
+            {% assign industries = section.settings.industry_options | split: ',' %}
+            {% for option in industries %}
+              <option value="{{ option | strip }}">{{ option | strip }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="form-group position-relative select-your-country required">
+          <select name="contact[country]">
+            <option value="">Select your country</option>
+            {% assign countries = section.settings.country_options | split: ',' %}
+            {% for option in countries %}
+              <option value="{{ option | strip }}">{{ option | strip }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="form-group">
+          <textarea
+            name="contact[comments]"
+            rows="4"
+            placeholder="Write a comment..."></textarea>
+        </div>
+
+        <div>
+          <div class="custom-control custom-checkbox">
+            <input
+              type="checkbox"
+              class="custom-control-input"
+              aria-describedby="privacy-help"
+              id="privacy-policy"
+              required>
+            <label class="custom-control-label" for="privacy-policy">
+              <div class="form-check-label mb-1 required">I have read and accept the
+                <a href="/policies/privacy-policy">privacy policy</a>.</div>
+            </label>
+          </div>
+        </div>
+        <div>
+          <div class="custom-control custom-checkbox">
+            <input
+              type="checkbox"
+              class="custom-control-input"
+              id="join-us"
+              name="contact[accepts_marketing]">
+            <label class="custom-control-label" for="join-us">
+              <div class="form-check-label mb-1">I want to subscribe to the newsletter and stay up to date with the latest news and updates.</div>
+            </label>
+          </div>
+        </div>
+
+        {% comment %} <div class="g-recaptcha"
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            data-sitekey="6LdbLX4sAAAAAKcrvqn5euHpfZzzAv-z0LGzr4Ka"></div> {% endcomment %}
+
+        <div id="form-message" style="display:none; margin-top:10px;"></div>
+
+        <div class="form-actions">
+          <button type="submit">SUBMIT</button>
+        </div>
+      <!-- {% endform %} -->
+      </form>
+
+    </div>
+
+    <!-- Right Side (Gallery) -->
+    <div class="catalogue-gallery-wrapper">
+      <div class="catalogue-gallery">
+        {% if section.settings.image_1 != blank %}
+          <div class="gallery-item-top">
+            <img
+              src="{{ section.settings.image_1 | image_url: width: 800 }}"
+              alt="Catalogue Image 1"
+              width="486"
+              height="529"
+              loading="lazy">
+          </div>
+        {% endif %}
+        {% if section.settings.image_2 != blank %}
+          <div class="gallery-item-bottom">
+            <img
+              src="{{ section.settings.image_2 | image_url: width: 800 }}"
+              alt="Catalogue Image 2"
+              width="486"
+              height="688"
+              loading="lazy">
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+  {
+    "name": "Catalogue",
+    "settings": [
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Title",
+        "default": "REQUEST OUR CATALOGUE"
+      },
+      {
+        "type": "text",
+        "id": "webhook_1",
+        "label": "Webhook URL 1",
+        "default": "https://hook.eu2.make.com/742odwpszm49bt6fu3385pp5ab6fv8t4"
+      },
+      {
+        "type": "text",
+        "id": "webhook_2",
+        "label": "Webhook URL 2",
+        "default": "https://hook.eu2.make.com/wa18s46fj7tyrpy8h3mx6rax9oba28hx"
+      },
+      {
+        "type": "textarea",
+        "id": "description",
+        "label": "Subtitle",
+        "default": "Please complete the form to receive an email with a link to download our catalogue."
+      }, {
+        "type": "header",
+        "content": "Visual Assets"
+      }, {
+        "type": "image_picker",
+        "id": "image_1",
+        "label": "Top Image (486x529)"
+      }, {
+        "type": "image_picker",
+        "id": "image_2",
+        "label": "Bottom Image (486x688)"
+      }, {
+        "type": "header",
+        "content": "Form Options"
+      }, {
+        "type": "text",
+        "id": "industry_options",
+        "label": "Industry Options (comma separated)",
+        "default": "Technology,Retail,Healthcare,Education"
+      }, {
+        "type": "text",
+        "id": "country_options",
+        "label": "Country Options (comma separated)",
+        "default": "United States,United Kingdom,India,Canada"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Catalogue"
+      }
+    ]
+  }
+{% endschema %}
+
+<script>
+  window.WEBHOOK_1 = "{{ section.settings.webhook_1 }}";
+  window.WEBHOOK_2 = "{{ section.settings.webhook_2 }}";
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const form = document.getElementById("catalogueForm");
+    const messageBox = document.getElementById("form-message");
+    const phoneInput = document.getElementById("phone");
+
+    if (!form || !phoneInput) return;
+
+    // Allow only numbers while typing
+    phoneInput.addEventListener("input", function () {
+        this.value = this.value.replace(/\D/g, "");
+    });
+
+    function showMessage(msg, color) {
+        if (!messageBox) return;
+        messageBox.style.display = "block";
+        messageBox.innerHTML = msg;
+        messageBox.style.color = color;
+        setTimeout(() => {
+            messageBox.style.display = "none";
+        }, 8000);
+    }
+
+    form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        const phoneValue = phoneInput.value.trim();
+        // Phone validation
+        if (phoneValue.length < 7 || phoneValue.length > 15) {
+            showMessage("Please enter a valid phone number.", "#e02b27");
+            return;
+        }
+
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const originalBtnText = submitBtn ? submitBtn.innerText : 'Submit';
+        if (submitBtn) {
+            submitBtn.innerText = 'SENDING...';
+            submitBtn.disabled = true;
+        }
+
+        const formData = new FormData(form);
+
+        // Prepare data for Make.com Webhook
+        const makeData = new FormData();
+        const firstName = formData.get("contact[first_name]") || "";
+        const lastName = formData.get("contact[last_name]") || "";
+        const fullName = (firstName + " " + lastName).trim();
+        
+        makeData.append("name", fullName);
+        makeData.append("email", formData.get("contact[email]"));
+        // Merging country code and phone for Make.com
+        const countryCode = formData.get("country_code") || "";
+        makeData.append("phone", countryCode + phoneValue);
+        makeData.append('form_type', 'Catalogue page');
+        makeData.append("industry", formData.get("contact[industry]"));
+        makeData.append("country", formData.get("contact[country]"));
+        makeData.append("comments", formData.get("contact[comments]"));
+
+        // Post to Make.com Webhook only
+      const webhook1 = window.WEBHOOK_1;
+      const webhook2 = window.WEBHOOK_2;
+
+  // Clone FormData (VERY IMPORTANT)
+      function cloneFormData(fd) {
+          const newFd = new FormData();
+          for (let [key, value] of fd.entries()) {
+              newFd.append(key, value);
+          }
+          return newFd;
+      }
+
+      const requests = [];
+
+      if (webhook1 && webhook1.trim() !== "") {
+        requests.push(
+            fetch(webhook1, {
+                method: "POST",
+                body: cloneFormData(makeData)
+            })
+        );
+      }
+
+      if (webhook2 && webhook2.trim() !== "") {
+        requests.push(
+            fetch(webhook2, {
+                method: "POST",
+                body: cloneFormData(makeData)
+            })
+        );
+      }
+
+      // Safety: if no webhook provided
+      if (requests.length === 0) {
+        showMessage("No webhook configured.", "#e02b27");
+        return;
+      }
+
+      Promise.all(requests)
+        .then(responses => {
+            const allSuccess = responses.every(res => res.ok);
+
+            if (allSuccess) {
+                showMessage("Thank you! Your request has been submitted successfully.", "#28a745");
+                form.reset();
+            } else {
+                throw new Error("One of the webhook submissions failed");
+            }
+        })
+        .catch(err => {
+            console.error("Submission Error:", err);
+            showMessage("Something went wrong. Please try again later.", "#e02b27");
+        })
+        .finally(() => {
+            if (submitBtn) {
+                submitBtn.innerText = originalBtnText;
+                submitBtn.disabled = false;
+            }
+        });
+      });
+  });
+</script>

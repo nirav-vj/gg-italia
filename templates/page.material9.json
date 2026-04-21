@@ -1,0 +1,105 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "settings": {
+        "enable": true,
+        "bgimage": true,
+        "image": "shopify:\/\/shop_images\/bg-breadcrumb_2d6b0309-5c33-4c5e-b6ce-76160d129203.webp",
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "center"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "featured_image_with_text_Q6PFPk": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_TkVAVp": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "color_title": "#000000",
+            "font_size_title": 32,
+            "line_height_title": 40,
+            "letter_spacing_title": 0,
+            "font_weight_title": "200",
+            "margin_title": "0px 0px 40px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 24,
+            "margin_desc": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 30,
+            "line_height_title_mobi": 40,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 25,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_TkVAVp"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "content_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "right",
+        "padding": "",
+        "margin": "80px 0 |50px 0 |50px 0 | 30px 0",
+        "title": "Fabric Maintenance",
+        "desc": "<ol><li>Machine wash in lukewarm water (up to 40 ° C, 100 ° F) at a gentle setting (reduced agitation).<\/li><li>Any bleach when needed.<\/li><li>Ironing (Low 110 ° C, 230 ° F).<\/li><li>Do not dry-clean.<\/li><li>Tumble dry, low permanent press.<\/li><\/ol><p><\/p>",
+        "content_font_weight": "300",
+        "content_image": "shopify:\/\/shop_images\/washing.jpg",
+        "button": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/fabric-maintenance.jpg"
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "featured_image_with_text_Q6PFPk"
+  ]
+}

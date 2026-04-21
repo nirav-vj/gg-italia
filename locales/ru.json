@@ -1,0 +1,315 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "cart": {
+    "general": {
+      "title": "Бесплатная доставка заказов",
+      "close": "Закрывать",
+      "remove": "Удалять",
+      "note": "Специальные инструкции для продавца",
+      "added_to_cart": "Успешно добавлено в вашу корзину.",
+      "price": "Цена:",
+      "quantity": "Количество:",
+      "product_total": "Общий:",
+      "cart_total": "Итого в корзине:",
+      "subtotal": "Итого:",
+      "taxes_and_shipping_at_checkout": "Налоги и стоимость доставки рассчитываются при оформлении заказа",
+      "taxes_included_but_shipping_at_checkout": "Налог включен, стоимость доставки рассчитывается при оформлении заказа.",
+      "viewcart": "Просмотреть корзину",
+      "update": "Обновить корзину",
+      "checkout": "Проверить",
+      "empty": "Ваша корзина в данный момент пуста.",
+      "close_cart": "Закрыть корзину",
+      "reduce_quantity": "Уменьшить количество товаров на один",
+      "increase_quantity": "Увеличить количество предметов на один",
+      "cookies_required": "Включить файлы cookie для использования корзины покупок",
+      "button_note": "Добавить примечание",
+      "button_discount": "Купон",
+      "placeholder_discount": "Код купона",
+      "placeholder_note": "Чем мы можем вам помочь?",
+      "button_shiping": "Перевозки",
+      "discount_code": "* Скидка будет рассчитана и применена при оформлении заказа.",
+      "close_button": "Закрывать",
+      "save_button": "Сохранять",
+      "edit_variant": "Редактировать этот элемент",
+      "free_shipping": "Поздравляем, вам доступна бесплатная доставка!",
+      "button_gift_wrap": "Добавить подарочную упаковку"
+    },
+    "label": {
+      "product": "Продукт",
+      "quantity": "Количество",
+      "total": "Общий"
+    },
+    "calculator": {
+      "country": "Страна",
+      "province": "Провинция",
+      "zip": "Почтовый индекс",
+      "placeholder_zip": "Почтовый индекс"
+    }
+  },
+  "collection_template": {
+    "empty": "Товары не найдены",
+    "title": "Коллекция"
+  },
+  "collections": {
+    "general": {
+      "catalog_title": "Каталог",
+      "btn_collections": "Просмотреть все",
+      "all_of_collection": "Все",
+      "no_matches": "Извините, в этой коллекции нет товаров.",
+      "grid_view": "Вид сетки",
+      "list_view": "Вид списка",
+      "load_more": "Загрузить еще",
+      "view_more": "Посмотреть больше",
+      "view_less": "Свернуть",
+      "show": "Показывать",
+      "hide": "Скрывать"
+    },
+    "sidebar": {
+      "clear": "Прозрачный",
+      "clear_all": "Очистить все",
+      "filter": "Фильтр",
+      "close": "Закрывать"
+    },
+    "sorting": {
+      "title": "Сортировать по",
+      "title_tags": "Фильтровать по"
+    }
+  },
+  "compare": {
+    "compare": "Сравнить",
+    "name": "Товар",
+    "variants": "Варианты",
+    "availability": "Наличие",
+    "price": "Цена",
+    "button": "Кнопка"
+  },
+  "contact": {
+    "form": {
+      "name": "Имя",
+      "email": "Электронная почта",
+      "phone": "Телефон",
+      "message": "Сообщение",
+      "your_name": "Ваше имя",
+      "your_email": "Ваша электронная почта",
+      "phone_number": "Номер телефона",
+      "your_message": "Ваше сообщение...",
+      "send": "Отправить сообщение",
+      "post_success": "Спасибо, что обратились к нам. Мы свяжемся с вами как можно скорее."
+    }
+  },
+  "general": {
+    "404": {
+      "title": "Упс! Эта страница не найдена."
+    },
+    "accessibility": {
+      "refresh_page": "Выбор варианта приводит к полному обновлению страницы.",
+      "selection_help": "Нажмите клавишу пробела, а затем клавиши со стрелками, чтобы сделать выбор."
+    },
+    "pagination": {
+      "previous": "Предыдущий",
+      "next": "Следующий"
+    },
+    "password_page": {
+      "login_form_heading": "Войдите в магазин, используя пароль:",
+      "login_form_password_label": "Пароль",
+      "login_form_password_placeholder": "Ваш пароль",
+      "login_form_submit": "Входить",
+      "signup_form_email_label": "Электронная почта",
+      "signup_form_success": "Мы отправим вам электронное письмо прямо перед открытием!",
+      "password_link": "Войти, используя пароль"
+    },
+    "social": {
+      "share_on_facebook": "Делиться",
+      "share_on_twitter": "Твит",
+      "share_on_pinterest": "Закрепить это"
+    },
+    "newsletter_form": {
+      "newsletter_email": "Подпишитесь на нашу рассылку",
+      "newsletter_placeholder": "Адрес электронной почты...",
+      "newsletter_confirmation": "Спасибо за подписку",
+      "submit": "Подписаться"
+    },
+    "search": {
+      "all": "Все",
+      "article": "Блог",
+      "article_title": "Блоги",
+      "page": "Страница",
+      "page_title": "Страницы",
+      "product": "Продукт",
+      "title": "Поиск",
+      "placeholder": "Поиск в нашем магазине",
+      "placeholder_blog": "Поиск в блоге",
+      "submit": "Поиск",
+      "close_search": "Закрывать",
+      "title_search": "Что Вы ищете?"
+    },
+    "payment": {
+      "method": "Способы оплаты"
+    },
+    "currency": {
+      "dropdown_label": "Валюта"
+    },
+    "language": {
+      "dropdown_label": "Язык"
+    },
+    "lookbook": {
+      "view_details": "Посмотреть подробности"
+    },
+    "countdown": {
+      "days": "Дни",
+      "hours": "Часы",
+      "minutes": "Минс",
+      "seconds": "Секунды",
+      "finish": "Срок действия предложения истек!"
+    },
+    "breadcrumbs": {
+      "home_link_title": "Дом",
+      "all_products_title": "Продукты"
+    }
+  },
+  "gift_cards": {
+    "issued": {
+      "subtext": "Вот ваша подарочная карта!",
+      "disabled": "Неполноценный",
+      "redeem": "Используйте этот код при оформлении заказа, чтобы использовать подарочную карту.",
+      "shop_link": "Начать покупки",
+      "print": "Печать",
+      "add_to_apple_wallet": "Добавить в Apple Wallet"
+    }
+  },
+  "home_page": {
+    "onboarding": {
+      "product_vendor": "Поставщик продукта",
+      "product_title": "Пример названия продукта",
+      "collection_title": "Пример названия коллекции",
+      "blog_title": "Название вашего поста",
+      "blog_excerpt": "В вашем магазине ещё нет публикаций в блоге. Блог можно использовать для обсуждения новых продуктов, советов и других новостей, которыми вы хотите поделиться с клиентами. В блоге Shopify, посвящённом электронной коммерции, вы найдёте вдохновение и советы по развитию своего магазина и блога.",
+      "no_content": "В этом разделе пока нет контента. Добавьте контент в этот раздел с помощью боковой панели."
+    },
+    "map": {
+      "address_error": "Ошибка при поиске этого адреса",
+      "address_no_results": "По этому адресу результатов нет.",
+      "auth_error_html": "Возникла проблема с аутентификацией вашего аккаунта Google Maps."
+    }
+  },
+  "layout": {
+    "header": {
+      "login": "Войти",
+      "logout": "выход",
+      "register": "Зарегистрироваться",
+      "cart_title": "Корзина",
+      "cart_items_count": {
+        "zero": "элемент",
+        "one": "элемент",
+        "other": "предметы"
+      },
+      "home": "Дом",
+      "shop": "Магазин",
+      "wishlist": "Список желаний",
+      "search": "Поиск",
+      "account": "Счет"
+    },
+    "customer": {
+      "account": "Счет",
+      "log_out": "Выйти",
+      "log_in": "Авторизоваться",
+      "create_account": "Зарегистрироваться"
+    }
+  },
+  "products": {
+    "product_card": {
+      "add_to_bag": "Добавить в корзину"
+    },
+    "general": {
+      "save_html": "выключенный",
+      "sale_price": "Цена продажи",
+      "regular_price": "Обычная цена",
+      "include_taxes": "Налог включен.",
+      "unit_price": "Цена за единицу товара"
+    },
+    "product": {
+      "sold_out": "Распродано",
+      "sold_out_html": "Распродано",
+      "size_guide": "Руководство по размерам",
+      "availability": "Доступность",
+      "unavailable": "Недоступно",
+      "out_stock": "Распродано",
+      "quantity": "Количество",
+      "add_to_cart": "добавить в корзину",
+      "view_group": "Просмотреть групповой продукт",
+      "replace_item": "Заменить элемент",
+      "add_all_to_cart": "Добавить выбранные элементы",
+      "total_price": "Общая цена:",
+      "this_product": "Этот продукт:",
+      "buy_product": "Купить продукт",
+      "select_options": "Выберите параметры",
+      "type": "Тип продукта:",
+      "vendor": "К",
+      "sku": "Артикул:",
+      "add_discount": "ДОБАВЛЯТЬ",
+      "full_details": "Полная информация",
+      "view_in_space": "Посмотреть в вашем пространстве",
+      "view_in_space_label": "Просмотр в вашем пространстве, загрузка элемента в окне дополненной реальности",
+      "quickview": "Быстрый просмотр",
+      "wishlist": "Список желаний",
+      "empty_wishlist": "В списке желаний нет товаров.",
+      "remove_wishlist": "Удалить список желаний",
+      "compare": "Сравнивать",
+      "share_copy": "Копировать ссылку",
+      "remove_compare": "Удалить Сравнить",
+      "buy_it_with": "Купить с",
+      "view_product": "Просмотреть продукт",
+      "pre_order": "Предварительный заказ",
+      "sidebar": "Боковая панель"
+    },
+    "facets": {
+      "apply": "Применять",
+      "clear": "Прозрачный",
+      "clear_all": "Очистить все фильтры",
+      "from": "От",
+      "filter_and_sort": "Фильтровать и сортировать",
+      "filter_by_label": "Фильтр:",
+      "filter_button": "Фильтр",
+      "reset": "Перезагрузить",
+      "sort_button": "Сортировать",
+      "sort_by_label": "Сортировать по:",
+      "price": "Цена",
+      "clear_filter": "Очистить фильтр"
+    },
+    "pickup_availability": {
+      "view_store_info": "Посмотреть информацию о магазине",
+      "check_other_stores": "Проверить наличие в других магазинах",
+      "pick_up_available": "Возможен самовывоз",
+      "unavailable": "Не удалось загрузить информацию о наличии мест для самовывоза.",
+      "map": "Проверьте это на карте Google",
+      "refresh": "Обновить"
+    }
+  },
+  "sections": {
+    "collection_filter": {
+      "collection_label": "Коллекция",
+      "all_type": "Все типы",
+      "discover_text":"ОТКРОЙТЕ ДЛЯ СЕБЯ НАШ АССОРТИМЕНТ САДОВОЙ МЕБЕЛИ",
+    },
+    "header":{
+      "download_our_catalogue":"Загрузите наш каталог",
+    },
+  },
+  "templates": {
+    "search": {
+      "page": "Страница",
+      "products": "Продукты",
+      "journal": "Журнал",
+      "title": "Результаты поиска",
+      "more_for": "Просмотреть все"
+    }
+  }
+}

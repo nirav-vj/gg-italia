@@ -1,0 +1,274 @@
+<section class="container carousel-section-{{ section.id }} {{ section.settings.custom_class }}">
+    {% assign project_handle = section.settings.project_handle %}
+    {% assign project = shop.metaobjects.projects[project_handle] %}
+    {% assign images = project.swiper_carousel_images.value %}
+    <media-zoom-gallery
+            trigger-selector=".lookbook-card"
+            group-selector=".lookbook-instagram_content"
+            item-selector=".wpbingo-lookbook__item"
+            pswp-selector=".pswp"
+            force-zoom="3"
+    >
+        <div class="swiper mySwiper lookbook-instagram_content" id="mainSwiperWrapper">
+            <div class="swiper-wrapper" id="mainGalleryWrapper">
+                {% for media in images %}
+                    <div class="swiper-slide wpbingo-lookbook__item">
+                    {% if block.settings.link != blank %}
+                        <a href="{{ block.settings.link }}">
+                            {% endif %}
+                            <div class="lookbook-card" style="width:100%;height:100%;">
+                                <img src="{{ media | image_url: width: 800 }}"
+                                     alt="{{ media.alt | escape }}"
+                                     width="800"
+                                     height="600">
+                            </div>
+                            <div class="slide-content">
+                                {% if media.alt != blank %}
+                                    <h3 style="color: {{ section.settings.title_color | default: '#ffffff' }};">
+                                        {{ media.alt }}
+                                    </h3>
+                                {% endif %}
+                            </div>
+
+                            {% if block.settings.link != blank %}
+                        </a>
+                        {% endif %}
+                    </div>
+                {% endfor %}
+
+                {% comment %} Fallback to block images if no metaobject images {% endcomment %}
+                {% if images == blank or images.size == 0 %}
+                    {% for block in section.blocks %}
+                        {% if block.settings.image != blank %}
+                            <div class="swiper-slide" {{ block.shopify_attributes }}>
+                            {% if block.settings.link != blank %}
+                                <a href="{{ block.settings.link }}">
+                                    {% endif %}
+
+                                    <img src="{{ block.settings.image | img_url: 'master' }}"
+                                         alt="{{ block.settings.title | escape }}">
+
+                                    <div class="slide-content">
+                                        {% if block.settings.title != blank %}
+                                            <h3 style="color: {{ block.settings.title_color }};">{{ block.settings.title }}</h3>
+                                        {% endif %}
+                                        {% if block.settings.subtitle != blank %}
+                                            <p>{{ block.settings.subtitle }}</p>
+                                        {% endif %}
+                                    </div>
+
+                                    {% if block.settings.link != blank %}
+                                </a>
+                                {% endif %}
+                            </div>
+                        {% endif %}
+                    {% endfor %}
+                {% endif %}
+            </div>
+
+            <div class="swiper-pagination"></div>
+
+            {% if section.settings.show_arrows %}
+                <div class="swiper-button-prev swiper-btn">
+                    <!-- Left Arrow SVG -->
+                    <svg width="34" height="30" viewBox="0 0 34 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M32 17C33.1046 17 34 16.1046 34 15C34 13.8954 33.1046 13 32 13L32 17ZM0.585785 13.5858C-0.195263 14.3668 -0.195263 15.6332 0.585785 16.4142L13.3137 29.1421C14.0948 29.9232 15.3611 29.9232 16.1421 29.1421C16.9232 28.3611 16.9232 27.0948 16.1421 26.3137L4.82842 15L16.1421 3.68629C16.9232 2.90524 16.9232 1.63891 16.1421 0.857862C15.3611 0.0768127 14.0948 0.0768125 13.3137 0.857861L0.585785 13.5858ZM32 15L32 13L2 13L2 15L2 17L32 17L32 15Z" fill="white"/>
+                    </svg>
+                </div>
+                <div class="swiper-button-next swiper-btn">
+                    <!-- Right Arrow SVG -->
+                    <svg width="34" height="30" viewBox="0 0 34 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2 13C0.895431 13 9.65645e-08 13.8954 0 15C-9.65645e-08 16.1046 0.89543 17 2 17L2 13ZM33.4142 16.4142C34.1953 15.6332 34.1953 14.3668 33.4142 13.5858L20.6863 0.857866C19.9052 0.0768172 18.6389 0.0768171 17.8579 0.857866C17.0768 1.63891 17.0768 2.90524 17.8579 3.68629L29.1716 15L17.8579 26.3137C17.0768 27.0948 17.0768 28.3611 17.8579 29.1421C18.6389 29.9232 19.9052 29.9232 20.6863 29.1421L33.4142 16.4142ZM2 15L2 17L32 17L32 15L32 13L2 13L2 15Z" fill="white"/>
+                    </svg>
+                </div>
+            {% endif %}
+
+        </div>
+    </media-zoom-gallery>
+</section>
+
+
+{% schema %}
+{
+    "name": "Swiper Carousel",
+    "class": "carousel-img",
+    "settings": [
+        {
+            "type": "text",
+            "id": "custom_class",
+            "label": "Custom Class"
+        },
+        {
+            "type": "checkbox",
+            "id": "show_arrows",
+            "label": "Show Navigation Arrows",
+            "default": true
+        },
+        {
+            "type": "text",
+            "id": "project_handle",
+            "label": "Metaobject Project Handle",
+            "default": "project-1",
+            "info": "Enter the handle of the project metaobject you want to use."
+        },
+        {
+            "type": "select",
+            "id": "image_fit",
+            "label": "Image Fit Style",
+            "default": "cover",
+            "options": [
+                {
+                    "value": "cover",
+                    "label": "Fill (Cover - Crops edges)"
+                },
+                {
+                    "value": "contain",
+                    "label": "Fit (Contain - Shows full image)"
+                }
+            ]
+        },
+        {
+            "type": "range",
+            "id": "slide_height",
+            "label": "Slide Height (px)",
+            "min": 200,
+            "max": 1000,
+            "step": 50,
+            "default": 500
+        },
+        {
+            "type": "color",
+            "id": "slide_bg",
+            "label": "Slide Background Color",
+            "default": "#000000"
+        }
+    ],
+    "blocks": [
+        {
+            "type": "slide",
+            "name": "Slide",
+            "settings": [
+                {
+                    "type": "image_picker",
+                    "id": "image",
+                    "label": "Image"
+                },
+                {
+                    "type": "text",
+                    "id": "title",
+                    "label": "Slide Title",
+                    "default": "Product Name"
+                },
+                {
+                    "type": "text",
+                    "id": "subtitle",
+                    "label": "Subtitle / Description",
+                    "default": "Short description here"
+                },
+                {
+                    "type": "color",
+                    "id": "title_color",
+                    "label": "Title Color",
+                    "default": "#ffffff"
+                },
+                {
+                    "type": "url",
+                    "id": "link",
+                    "label": "Image Link"
+                }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "Swiper Carousel",
+            "category": "Image"
+        }
+    ]
+}
+{% endschema %}
+
+<style>
+    .swiper-btn{
+        color: white;
+        background: #35383A;
+    }
+    .swiper-btn {
+        width: 35px;
+        height: 35px;
+        background: rgba(0,0,0,0.5);
+        border-radius: 50%;
+    }
+
+    /* Resize the actual arrow icon inside */
+    .swiper-button-prev::after,
+    .swiper-button-next::after {
+        font-size: 16px; /* smaller arrow */
+    }
+
+    .swiper {
+        width: 100%;
+        height: 100%;
+    }
+
+    .swiper-slide {
+        width: 100%;
+        height: {{ section.settings.slide_height | default: 500 }}px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        background: {{ section.settings.slide_bg | default: '#000000' }};
+    }
+
+    .swiper-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: {{ section.settings.image_fit | default: 'cover' }};
+    }
+    .swiper-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background: rgba(0, 0, 0, 0.5);
+        border-radius: 50%;
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+
+    .swiper-btn:hover {
+        background: rgba(255, 255, 255, 0.2);
+    }
+
+    .swiper-button-prev svg,
+    .swiper-button-next svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .swiper-button-prev::after,
+    .swiper-button-next::after {
+        display: none; /* hides default Swiper arrows */
+    }
+
+</style>
+
+<script>
+    var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1.5,
+        spaceBetween: 30,
+        loop:true,
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+        {% if section.settings.show_arrows %}
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+        {% endif %}
+    });
+</script>

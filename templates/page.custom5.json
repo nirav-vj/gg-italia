@@ -1,0 +1,673 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "settings": {
+        "enable": false,
+        "bgimage": false,
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "left"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "enable": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "featured_background_image_4ABcDy": {
+      "type": "featured-background-image",
+      "blocks": {
+        "sub_title_QLHEbD": {
+          "type": "sub_title",
+          "settings": {
+            "title": "Exterior Projects",
+            "color": "#ffffff",
+            "font_size": 12,
+            "line_height": 20,
+            "letter_spacing": 10,
+            "font_weight": "600",
+            "margin": "0px 0px 50px 200px",
+            "align": "left",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 12,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 10,
+            "margin_mobi": "0px 0px 50px 0px",
+            "align_mobi": "left"
+          }
+        },
+        "title_JkEdhY": {
+          "type": "title",
+          "settings": {
+            "title": "{{ page.metafields.custom.details.value.title.value }}",
+            "color": "#ffffff",
+            "font_size": 63,
+            "line_height": 35,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "0px 0px 50px 200px",
+            "align": "left",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 39,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 50px 0px",
+            "align_mobi": "left"
+          }
+        },
+        "sub_title_JCKG4c": {
+          "type": "sub_title",
+          "settings": {
+            "title": "Located in Aloha, Marbella, Spain.",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "0px 0px 50px 200px",
+            "align": "left",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 16,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 50px 0px",
+            "align_mobi": "left"
+          }
+        },
+        "button_GaVTUi": {
+          "type": "button",
+          "settings": {
+            "title": "",
+            "button_link": "",
+            "border": false,
+            "border_radius": "0px 0px 0px 0px",
+            "border_width": 0,
+            "color": "#000000",
+            "background": "#ffffff",
+            "border_color": "#ffffff",
+            "color_hover": "#ffffff",
+            "background_hover": "#ed5d43",
+            "border_color_hover": "#ffffff",
+            "font_size": 15,
+            "line_height": 45,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "0px 0px 0px 200px",
+            "padding": "0px 0px 0px 0px",
+            "align": "left",
+            "font_size_mobi": 15,
+            "line_height_mobi": 15,
+            "letter_spacing_mobi": 0,
+            "border_mobi": false,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "color_mobi": "#000000",
+            "background_mobi": "#ffffff",
+            "border_color_mobi": "#ffffff",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#ed5d43",
+            "border_color_hover_mobi": "#ffffff",
+            "margin_mobi": "0px 0px 0px 0px",
+            "padding_mobi": "0px 0px 0px 0px",
+            "align_mobi": "left",
+            "bg_transparent": true,
+            "bg_hover": true,
+            "btn_icon": "shopify://shop_images/Untitled_design.png",
+            "icon_width": 35,
+            "icon_height": 35,
+            "icon_spacing": 8,
+            "icon_position": "right",
+            "icon_width_mobi": 35,
+            "icon_height_mobi": 35,
+            "icon_spacing_mobi": 6
+          }
+        }
+      },
+      "block_order": [
+        "sub_title_QLHEbD",
+        "title_JkEdhY",
+        "sub_title_JCKG4c",
+        "button_GaVTUi"
+      ],
+      "name": "Background Image",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "bg_color": "rgba(0,0,0,0)",
+        "padding": "300px 0",
+        "margin": "0 0 80px 0",
+        "bg_image": "shopify://shop_images/LA-ALBAIDA_Marbella_SOLVILLA_62.webp",
+        "width_bg": "full",
+        "border_radius": "0px 0px 0px 0px",
+        "padding_bg": "",
+        "background_fixed": false,
+        "background_size": "cover",
+        "background_pos": "center center",
+        "align_content": "left",
+        "show_overlay": true,
+        "overlay_color": "#000000",
+        "overlay_opacity": 35
+      }
+    },
+    "featured_instagram_shop_gird_TKCyek": {
+      "type": "featured-instagram-shop-gird",
+      "blocks": {
+        "image_zjyB9A": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/LA-ALBAIDA_Marbella_SOLVILLA_42.jpg",
+            "url_lookbook": "#",
+            "col_width": ""
+          }
+        },
+        "image_LD6LHb": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/LA-ALBAIDA_Marbella_SOLVILLA_65.jpg",
+            "url_lookbook": "#",
+            "col_width": ""
+          }
+        },
+        "image_J3x7rG": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/LA-ALBAIDA_Marbella_SOLVILLA_191.jpg",
+            "url_lookbook": "#",
+            "col_width": ""
+          }
+        },
+        "image_V8VFNF": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/LA-ALBAIDA_Marbella_SOLVILLA_61.jpg",
+            "url_lookbook": "#",
+            "col_width": ""
+          }
+        },
+        "image_iRF6GY": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/LA-ALBAIDA_Marbella_SOLVILLA_62_e2897efc-fd75-4f09-a76c-468465c243eb.jpg",
+            "url_lookbook": "#",
+            "col_width": ""
+          }
+        },
+        "image_VdbBiF": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/LA-ALBAIDA_Marbella_SOLVILLA_115.jpg",
+            "url_lookbook": "#",
+            "col_width": ""
+          }
+        },
+        "image_Mbr7Qf": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/LA-ALBAIDA_Marbella_SOLVILLA_192.jpg",
+            "url_lookbook": "#",
+            "col_width": ""
+          }
+        },
+        "image_6CzXR3": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/LA-ALBAIDA_Marbella_SOLVILLA_196.jpg",
+            "url_lookbook": "#",
+            "col_width": ""
+          }
+        },
+        "image_DLXjTm": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/IMG_3981.jpg",
+            "url_lookbook": "#",
+            "col_width": ""
+          }
+        },
+        "image_A6KymN": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/IMG_3980.jpg",
+            "url_lookbook": "#",
+            "col_width": ""
+          }
+        },
+        "image_LAVf6n": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/IMG_3977.jpg",
+            "url_lookbook": "#",
+            "col_width": ""
+          }
+        },
+        "image_RpAxxW": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/IMG_3975.jpg",
+            "url_lookbook": "#",
+            "col_width": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_zjyB9A",
+        "image_LD6LHb",
+        "image_J3x7rG",
+        "image_V8VFNF",
+        "image_iRF6GY",
+        "image_VdbBiF",
+        "image_Mbr7Qf",
+        "image_6CzXR3",
+        "image_DLXjTm",
+        "image_A6KymN",
+        "image_LAVf6n",
+        "image_RpAxxW"
+      ],
+      "name": "Instagram Shop Gird",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "zoom_media": true,
+        "padding": "",
+        "margin": "",
+        "margin_content": "0 -4px 0 -4px",
+        "padding_item": "0 4px 0 4px",
+        "margin_item": "0 0 8px 0",
+        "columns": 3,
+        "column1440": 3,
+        "column1": 3,
+        "column2": 3,
+        "column3": 1
+      }
+    },
+    "featured_title_RVMnGx": {
+      "type": "featured-title",
+      "blocks": {
+        "title_cKnmrF": {
+          "type": "title",
+          "settings": {
+            "title": "VILLA ALOHA - Aloha",
+            "font": "",
+            "color": "#000000",
+            "font_size": 51,
+            "line_height": 45,
+            "letter_spacing": 1,
+            "font_weight": "600",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 32,
+            "line_height_mobi": 40,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_cKnmrF"
+      ],
+      "name": "Title",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "50px 0 22px 0",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_title_3PKFVY": {
+      "type": "featured-title",
+      "blocks": {
+        "title_TtrAyg": {
+          "type": "title",
+          "settings": {
+            "title": "Exterior design with outdoor Furniture",
+            "font": "",
+            "color": "#8a8a8a",
+            "font_size": 16,
+            "line_height": 35,
+            "letter_spacing": 0.4,
+            "font_weight": "500",
+            "margin": "0px 0px 50px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 16,
+            "line_height_mobi": 35,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_TtrAyg"
+      ],
+      "name": "Title",
+      "settings": {
+        "max_width": "780px",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "16px 0 0 0",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "collections_used_8GgzPi": {
+      "type": "collections-used",
+      "blocks": {
+        "collection_w3wrjK": {
+          "type": "collection",
+          "settings": {
+            "collection": "zen",
+            "label": "Zen"
+          }
+        },
+        "collection_kJwx89": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "label": "Moon"
+          }
+        },
+        "collection_jLUwB6": {
+          "type": "collection",
+          "settings": {
+            "collection": "sienna",
+            "label": "Sienna "
+          }
+        },
+        "collection_wfJGUT": {
+          "type": "collection",
+          "settings": {
+            "collection": "sienna-canasta",
+            "label": "Canasta"
+          }
+        },
+        "collection_MemmBW": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "label": "kaoli"
+          }
+        }
+      },
+      "block_order": [
+        "collection_w3wrjK",
+        "collection_kJwx89",
+        "collection_jLUwB6",
+        "collection_wfJGUT",
+        "collection_MemmBW"
+      ],
+      "name": "Collections Used",
+      "settings": {
+        "heading": "Collections Used",
+        "heading_font_size": 20,
+        "heading_font_weight": "700",
+        "section_margin": "40px 0",
+        "section_padding": "20px 15px",
+        "image": "shopify://shop_images/LA-ALBAIDA_Marbella_SOLVILLA_115-qn0tqef0a07usq4ntdw7nb3ww0gjftclbhdlmoop62.jpg",
+        "image_margin": "0",
+        "image_padding": "0",
+        "image_width": 1000,
+        "image_height": 600,
+        "collection_font_size": 18,
+        "collection_font_weight": "500",
+        "collection_text_color": "#868787",
+        "collection_gap": 18
+      }
+    },
+    "featured_collections_image_LQJfDq": {
+      "type": "featured-collections-image",
+      "blocks": {
+        "collection_enHchM": {
+          "type": "collection",
+          "settings": {
+            "collection": "outdoor-dining-chairs",
+            "image": "shopify://shop_images/Kaoli-dining-chair_c97c18bd-5056-4c25-bb43-1b7dac3ed9c8.jpg"
+          }
+        },
+        "collection_9dTUhF": {
+          "type": "collection",
+          "settings": {
+            "collection": "outdoor-sofas",
+            "image": "shopify://shop_images/Zen-sofa-3-seat-beije_2_c46e753b-2ab8-43f9-93af-642244d1f3be.jpg"
+          }
+        },
+        "collection_6hCRUK": {
+          "type": "collection",
+          "settings": {
+            "collection": "outdoor-coffee-tables",
+            "image": "shopify://shop_images/Zen-coffee-table-150cm_2_8c119f03-364b-4a71-aff8-1c7425ca1bf4.jpg"
+          }
+        },
+        "collection_FCWdnh": {
+          "type": "collection",
+          "settings": {
+            "collection": "outdoor-daybeds",
+            "image": "shopify://shop_images/Sienna-daybed-3.jpg"
+          }
+        },
+        "collection_kAqMAh": {
+          "type": "collection",
+          "settings": {
+            "collection": "outdoor-armchairs",
+            "image": "shopify://shop_images/moon-dining-chair-1.jpg"
+          }
+        },
+        "collection_F9kq3m": {
+          "type": "collection",
+          "settings": {
+            "collection": "outdoor-sunbeds",
+            "image": "shopify://shop_images/sienna-canasta-sunbed.jpg"
+          }
+        },
+        "css_j79fQG": {
+          "type": "css",
+          "settings": {
+            "border_image": "50%",
+            "text_align": "center",
+            "color": "#8a8a8a",
+            "color_hover": "#000000",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 1,
+            "font_weight": "400",
+            "text_transform": "uppercase",
+            "color_mobi": "#8a8a8a",
+            "color_hover_mobi": "#000000",
+            "font_size_mobi": 16,
+            "line_height_mobi": 22,
+            "letter_spacing_mobi": 0,
+            "font_weight_mobi": "500"
+          }
+        }
+      },
+      "block_order": [
+        "collection_enHchM",
+        "collection_9dTUhF",
+        "collection_6hCRUK",
+        "collection_FCWdnh",
+        "collection_kAqMAh",
+        "collection_F9kq3m",
+        "css_j79fQG"
+      ],
+      "name": "Collection image",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "",
+        "navigation": true,
+        "infinite": true,
+        "autoplay": false,
+        "autoplay_speed": "10000",
+        "columns": 6,
+        "column1440": 6,
+        "column1": 5,
+        "column2": 3,
+        "column3": 1,
+        "column4": 1,
+        "effects": "none"
+      }
+    },
+    "featured_background_image_mnRWYY": {
+      "type": "featured-background-image",
+      "blocks": {
+        "title_LCTTG9": {
+          "type": "title",
+          "settings": {
+            "title": "Your Next Project",
+            "color": "#ffffff",
+            "font_size": 45,
+            "line_height": 35,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 25,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center"
+          }
+        },
+        "sub_title_4HdCPp": {
+          "type": "sub_title",
+          "settings": {
+            "title": "Our Project Team can deliver turn key projects includinginterior design, project management and supply of indoor and outdoor furniture, fixtures, fittings and accessories.",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "500",
+            "margin": "30px 200px",
+            "align": "center",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 16,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "25px 10px",
+            "align_mobi": "center"
+          }
+        },
+        "button_WNkN7A": {
+          "type": "button",
+          "settings": {
+            "title": "CONTACT US FOR YOUR NEXT PROJECT",
+            "button_link": "",
+            "border": false,
+            "border_radius": "0px 0px 0px 0px",
+            "border_width": 0,
+            "color": "#000000",
+            "background": "#ffffff",
+            "border_color": "#ffffff",
+            "color_hover": "#ffffff",
+            "background_hover": "#000000",
+            "border_color_hover": "#ffffff",
+            "font_size": 15,
+            "line_height": 45,
+            "letter_spacing": 1,
+            "font_weight": "600",
+            "margin": "0px 0px 0px 0px",
+            "padding": "0 50px",
+            "align": "center",
+            "font_size_mobi": 15,
+            "line_height_mobi": 15,
+            "letter_spacing_mobi": 0,
+            "border_mobi": false,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "color_mobi": "#000000",
+            "background_mobi": "#ffffff",
+            "border_color_mobi": "#ffffff",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#000000",
+            "border_color_hover_mobi": "#ffffff",
+            "margin_mobi": "0px 0px 0px 0px",
+            "padding_mobi": "10px 50px",
+            "align_mobi": "center",
+            "bg_transparent": false,
+            "bg_hover": false,
+            "icon_width": 20,
+            "icon_height": 20,
+            "icon_spacing": 8,
+            "icon_position": "right",
+            "icon_width_mobi": 16,
+            "icon_height_mobi": 16,
+            "icon_spacing_mobi": 6
+          }
+        }
+      },
+      "block_order": [
+        "title_LCTTG9",
+        "sub_title_4HdCPp",
+        "button_WNkN7A"
+      ],
+      "name": "Background Image",
+      "settings": {
+        "max_width": "",
+        "fullwidth": true,
+        "bg_color": "rgba(0,0,0,0)",
+        "padding": "300px 0",
+        "margin": "100px 0 0 0",
+        "bg_image": "shopify://shop_images/LA-ALBAIDA_Marbella_SOLVILLA_62.webp",
+        "width_bg": "full",
+        "border_radius": "0px 0px 0px 0px",
+        "padding_bg": "",
+        "background_fixed": false,
+        "background_size": "cover",
+        "background_pos": "center center",
+        "align_content": "center",
+        "show_overlay": true,
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "featured_background_image_4ABcDy",
+    "featured_instagram_shop_gird_TKCyek",
+    "featured_title_RVMnGx",
+    "featured_title_3PKFVY",
+    "collections_used_8GgzPi",
+    "featured_collections_image_LQJfDq",
+    "featured_background_image_mnRWYY"
+  ]
+}

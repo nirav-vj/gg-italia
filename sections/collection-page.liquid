@@ -1,0 +1,235 @@
+{%- assign sidebar_enable = settings.sidebar_enable -%}
+{%- assign layout_filter = settings.layout_filter -%}
+{%- assign shop_full = settings.shop_full -%}
+{%- assign sidebar_left_class = 'col-12' -%}
+{%- assign sidebar_right_class = 'col-12' -%}
+{%- if sidebar_enable and layout_filter contains 'sidebar' -%}
+    {%- assign sidebar_left_class = 'col-12 col-lg-12 col-xl-3' -%}
+    {%- assign sidebar_right_class = 'col-12 col-lg-12 col-xl-9' -%}
+{%- endif -%}
+
+<section class="js-page-collection page-collection {{ settings.style_view_items }} {{ layout_filter }}{% if shop_full %} shop_full{% endif %}"{% if settings.style_view_items == 'viewmore' %} data-list_number="{{ settings.count_items }}"{% endif %}>
+    <div class="container">
+        <div class="page-collection__inner">
+            <div class="row">
+                {%- if sidebar_enable and layout_filter contains 'sidebar' -%}
+                    <aside class="collection-sidebar {{ sidebar_left_class }}">
+                        <div class="collection-sidebar__overlay"></div>
+                        <div class="collection-sidebar__wapper">
+                            <button class="js-sidebar-toggle collection-sidebar__close" type="button">
+                                <span>{{ 'collections.sidebar.close' | t }}</span>
+                            </button>
+                            <div class="content-sidebar">
+                                {% render 'collection-sidebartop', section: section %}
+                                {% render 'collection-sidebarbottom', section: section %}
+                            </div>
+                        </div>
+                    </aside>
+                {%- elsif sidebar_enable and layout_filter == 'dropdown' -%}
+                    <aside class="collection-sidebar">
+                        <div class="collection-sidebar__overlay"></div>
+                    </aside>
+                {%- elsif sidebar_enable and layout_filter == 'on_top' -%}
+                    <aside class="collection-sidebar">
+                        <div class="collection-sidebar__overlay"></div>
+                    </aside>
+                {%- elsif sidebar_enable -%}
+                    <aside class="collection-sidebar">
+                        <div class="collection-sidebar__overlay"></div>
+                        <div class="collection-sidebar__wapper">
+                            <button class="js-sidebar-toggle collection-sidebar__close" type="button">
+                                <span>{{ 'collections.sidebar.close' | t }}</span>
+                            </button>
+                            <div class="content-sidebar">
+                                {% render 'collection-sidebartop', section: section %}
+                                {% render 'collection-sidebarbottom', section: section %}
+                            </div>
+                        </div>
+                    </aside>
+                {%- endif -%}
+                <div class="collection-content {{ sidebar_right_class }}">
+                    {% render 'collection-template', section: section %}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+{% schema %}
+{
+  "name": "collection-page",
+  "settings": [
+    {
+      "type": "header",
+      "content": "--------SliderTop-----------"
+    },
+    {
+      "type": "header",
+      "content": "Collection"
+    },
+    {
+      "type": "checkbox",
+      "id": "st_categories_enable",
+      "label": "Enable",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "st_categories_title",
+      "label": "Heading",
+      "default": "Collection"
+    },
+    {
+      "type": "link_list",
+      "id": "st_categories_menu",
+      "label": "Menu"
+    },
+    {
+      "type": "checkbox",
+      "id": "st_show_count",
+      "label": "Show Count",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Filter"
+    },
+    {
+      "type": "checkbox",
+      "id": "st_enable_filtering",
+      "label": "Enable"
+    },
+    {
+      "type": "header",
+      "content": "--------SliderBottom-----------"
+    },
+    {
+      "type": "header",
+      "content": "Sidebar Products"
+    },
+    {
+      "type": "checkbox",
+      "id": "products_enbale",
+      "label": "Enable",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "products_title",
+      "label": "Heading",
+      "default": "Products"
+    },
+    {
+      "type": "collection",
+      "id": "collection_handle",
+      "label": "Collection"
+    },
+    {
+      "type": "text",
+      "id": "products_limit",
+      "label": "Limit",
+      "default": "3"
+    },
+    {
+      "type": "header",
+      "content": "Sidebar Banner"
+    },
+    {
+      "type": "checkbox",
+      "id": "sidebar_banner_enable",
+      "label": "Enable",
+      "default": true
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Banner URL",
+      "default": "/"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Banner image"
+    },
+    {
+      "type": "header",
+      "content": "--------CollectionTemplate-----------"
+    },
+    {
+      "type": "header",
+      "content": "Collection"
+    },
+    {
+      "type": "checkbox",
+      "id": "categories_enable",
+      "label": "Enable",
+      "default": true,
+      "info":"only used for filter dropdown and on top"
+    },
+    {
+      "type": "text",
+      "id": "categories_title",
+      "label": "Heading",
+      "default": "Collection",
+      "info":"only used for filter dropdown and on top"
+    },
+    {
+      "type": "link_list",
+      "id": "categories_menu",
+      "label": "Menu",
+      "info":"only used for filter dropdown and on top"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_count",
+      "label": "Show Count",
+      "default": true,
+      "info":"only used for filter dropdown and on top"
+    },
+    {
+      "type": "header",
+      "content": "Layout shop"
+    },
+    {
+      "type": "select",
+      "id": "layput_shop",
+      "label": "Layout shop",
+      "options": [
+        {
+          "value": "simple",
+          "label": "Simple"
+        },
+        {
+          "value": "masonry",
+          "label": "Masonry"
+        }
+      ],
+      "default": "simple"
+    },
+    {
+      "type": "header",
+      "content": "Number products"
+    },
+    {
+      "type": "range",
+      "id": "page_item",
+      "label": "Number of products in a page",
+      "min": 1,
+      "max": 24,
+      "step": 1,
+      "default": 12
+    },
+    {
+      "type": "header",
+      "content": "Product Count"
+    },
+    {
+      "type": "checkbox",
+      "id": "numproduct_enable",
+      "label": "Enable",
+      "default": true
+    }
+  ]
+}
+{% endschema %}

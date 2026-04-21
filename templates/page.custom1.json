@@ -1,0 +1,1108 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "bgimage": false,
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "left"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "featured_video_BpGiqi": {
+      "type": "featured-video",
+      "disabled": true,
+      "name": "Video",
+      "settings": {
+        "max_width": "1245px",
+        "fullwidth": true,
+        "full_height": true,
+        "hide_if_no_video": true,
+        "padding": "",
+        "margin": "0 0 70px 0 | 0 0 70px 0| 0 0 70px 0 | 0 0 40px 0",
+        "image": "{{ page.metafields.custom.details.value.banner_video_image.value }}",
+        "enable_overlay": true,
+        "overlay_opacity": 30,
+        "video_url": "{{ page.metafields.custom.details.value.banner_video_link.value }}",
+        "title_button": "Play",
+        "play_icon": "shopify://shop_images/Group_857.svg",
+        "uploaded_video": "{{ page.metafields.custom.details.value.project_video.value }}"
+      }
+    },
+    "video_with_image_nthDdd": {
+      "type": "video-with-image",
+      "name": "Video / Image Section",
+      "settings": {
+        "video": "{{ page.metafields.custom.details.value.project_video.value }}",
+        "image": "{{ page.metafields.custom.details.value.banner.value }}",
+        "full_width": true,
+        "video_text": false,
+        "max_width": 1200,
+        "height_desktop": "93vh",
+        "height_laptop": "80vh",
+        "height_tablet": "60vh",
+        "height_mobile": "30vh",
+        "desktop_margin": "",
+        "mobile_margin": "14px 0 0 0",
+        "overlay_text": "{{ page.metafields.custom.details.value.title.value }}",
+        "overlay_opacity": 0,
+        "text_font_size": 64,
+        "text_font_size_mobile": 32,
+        "text_font_weight": "700",
+        "text_transform": "uppercase",
+        "text_line_height": 1.3,
+        "text_letter_spacing": 5,
+        "text_align": "center"
+      }
+    },
+    "featured_background_image_ib8YMD": {
+      "type": "featured-background-image",
+      "blocks": {
+        "title_3yhDqJ": {
+          "type": "title",
+          "settings": {
+            "title": "{{ page.metafields.custom.details.value.sub_title.value }}",
+            "color": "#ffffff",
+            "font_size": 33,
+            "line_height": 36,
+            "letter_spacing": 12,
+            "font_weight": "600",
+            "margin": "0px 0px 80px 0px",
+            "align": "center",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 17,
+            "line_height_mobi": 15,
+            "letter_spacing_mobi": 5,
+            "margin_mobi": "0px 0px 40px 0px",
+            "align_mobi": "center",
+            "horizontal_line": "5px | 110% | -10px | 0",
+            "is_horizontal_line": true
+          }
+        },
+        "sub_title_axahtq": {
+          "type": "sub_title",
+          "settings": {
+            "title": "{{ page.metafields.custom.details.value.title.value }}",
+            "color": "#ffffff",
+            "font_size": 70,
+            "line_height": 80,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 30,
+            "line_height_mobi": 30,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center"
+          }
+        }
+      },
+      "block_order": [
+        "title_3yhDqJ",
+        "sub_title_axahtq"
+      ],
+      "disabled": true,
+      "name": "Background Image",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "bg_color": "rgba(0,0,0,0)",
+        "padding": "300px 0",
+        "margin": "0px 0 20px 0",
+        "bg_image": "{{ page.metafields.custom.details.value.banner.value }}",
+        "width_bg": "full",
+        "border_radius": "0px 0px 0px 0px",
+        "padding_bg": "",
+        "background_fixed": false,
+        "background_size": "cover",
+        "background_pos": "center center",
+        "align_content": "center",
+        "show_overlay": true,
+        "overlay_color": "#000000",
+        "overlay_opacity": 40
+      }
+    },
+    "featured_title_YQBqe9": {
+      "type": "featured-title",
+      "blocks": {
+        "title_86A3r7": {
+          "type": "title",
+          "disabled": true,
+          "settings": {
+            "title": "OUTDOOR PROJECT",
+            "heading_tag": "h2",
+            "font": "Montserrat , sans-serif",
+            "color": "#36383a",
+            "font_size": 24,
+            "line_height": 25,
+            "letter_spacing": 2.4,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#36383a",
+            "font_size_mobi": 24,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 2.4,
+            "margin_mobi": "0px 0px 10px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_86A3r7"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "50px 0 40px | 50px 0 40px| 50px 0 40px | 20px 0 15px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_image_with_text_t4JFaD": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_yDPYyb": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "bg_radius": "0",
+            "bg_radius_mobile": "20px",
+            "container_bg_radius": "20px",
+            "container_bg_radius_mobile": "20px",
+            "color_title": "#36383a",
+            "font_size_title": 16,
+            "line_height_title": 22,
+            "letter_spacing_title": 0,
+            "font_weight_title": "500",
+            "margin_title": "0px 0px 0px 0px",
+            "color_desc": "#35383a",
+            "font_size_desc": 16,
+            "line_height_desc": 30,
+            "margin_desc": "0px 0px 0px 0px",
+            "margin_desc_laptop": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#36383a",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#36383a",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "border_2": false,
+            "border_width_2": 0,
+            "bg_button_2": "",
+            "color_button_2": "#36383a",
+            "border_color_button_2": "#dddddd",
+            "bg_hover_button_2": "",
+            "color_hover_button_2": "#36383a",
+            "border_color_hover_button_2": "#dddddd",
+            "border_radius_2": "0px 0px 0px 0px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 22,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "0px 0px 0px 0px",
+            "font_size_title_mobi": 16,
+            "line_height_title_mobi": 22,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 20,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px",
+            "border_radius_2_mobi": "0px 0px 0px 0px",
+            "border_width_2_mobi": 0,
+            "font_size_button_2_mobi": 16,
+            "line_height_button_2_mobi": 22,
+            "padding_button_2_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_yDPYyb"
+      ],
+      "custom_css": [
+        ".wpbingo-section__inner .image-text__img-bg {object-fit: cover; height: 100%; transition: transform 0.4s ease; transform: scale(1);}",
+        ".col-content {align-self: stretch; padding: 40px;}",
+        ".wpbingo-section__inner .image-text:hover .image-text__img-bg {transform: scale(1.08);}",
+        ".wpbingo-section__inner .col-image {height: auto; overflow: hidden; border-radius: 10px !important; align-self: stretch;}",
+        ".bwp-container {padding: 0;}",
+        "@media (min-width: 800px) {.col-content {margin-left: 0 !important; }}",
+        "@media (max-width: 700px) {.col-content {padding: 0; }}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1400px",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "left",
+        "vertical_alignment": "flex-start",
+        "image_position": "right",
+        "padding": "0 | 0 | 0 | 12px",
+        "margin": "",
+        "font_family": "",
+        "show_container_heading": true,
+        "container_heading": "{{ page.title }}",
+        "title": "",
+        "heading_tag": "h2",
+        "desc": "<p>{{ page.metafields.custom.details.value.richtextbox_description | metafield_tag }}</p>",
+        "content_font_weight": "300",
+        "button_margin": "0",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "",
+        "button_link": "",
+        "enable_video": true,
+        "video": "{{ page.metafields.custom.details.value.richtextbox_video.value }}",
+        "image": "{{ page.metafields.custom.details.value.richtextbox_image.value }}",
+        "button_2_check": false,
+        "button_2": "Learn more",
+        "button_2_link": "",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": false,
+        "download_catalogue_label": "DOWNLOAD CATALOGUE",
+        "download_catalogue_link": "",
+        "download_catalogue_desc": "<p>Explore our catalogue by clicking the download button below.</p>",
+        "download_catalogue_fullwidth": false
+      }
+    },
+    "video_with_image_xYTytx": {
+      "type": "video-with-image",
+      "disabled": true,
+      "name": "Video / Image Section",
+      "settings": {
+        "video": "{{ page.metafields.custom.details.value.project_detail_video.value }}",
+        "full_width": false,
+        "video_text": false,
+        "max_width": 800,
+        "height_desktop": "93vh",
+        "height_laptop": "80vh",
+        "height_tablet": "60vh",
+        "height_mobile": "30vh",
+        "desktop_margin": "50px 0 0",
+        "mobile_margin": "0 0 50px 0",
+        "overlay_text": "Your text here",
+        "overlay_opacity": 0,
+        "text_font_size": 36,
+        "text_font_size_mobile": 22,
+        "text_font_weight": "700",
+        "text_transform": "none",
+        "text_line_height": 1.3,
+        "text_letter_spacing": 0,
+        "text_align": "center"
+      }
+    },
+    "swper_carousel_J3xr9z": {
+      "type": "swper-carousel",
+      "blocks": {
+        "slide_CyEmjf": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/luxury-outdoor-furniture-villa-marbella.jpg",
+            "title": "",
+            "subtitle": "",
+            "title_color": "#ffffff",
+            "link": ""
+          }
+        },
+        "slide_Qi3cdY": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/luxury-outdoor-furniture-villa-marbella.jpg",
+            "title": "",
+            "subtitle": "",
+            "title_color": "#ffffff",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_CyEmjf",
+        "slide_Qi3cdY"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "section {margin-top: 20px;}",
+        ".swiper-pagination {display: none;}",
+        ".project_swiper_container.container {max-width: 1245px !important; padding: 0;}",
+        ".project_swiper_container .swiper-backface-hidden .swiper-slide {margin-right: 20px !important;}"
+      ],
+      "name": "Swiper Carousel",
+      "settings": {
+        "custom_class": "project_swiper_container",
+        "show_arrows": true,
+        "project_handle": "{{ page.metafields.custom.details.value.image_handle_text.value }}",
+        "image_fit": "cover",
+        "slide_height": 500,
+        "slide_bg": "#000000"
+      }
+    },
+    "video_with_image_DnnDfW": {
+      "type": "video-with-image",
+      "disabled": true,
+      "name": "Video / Image Section",
+      "settings": {
+        "video": "shopify://files/videos/AI Enhancer-Ultra HD-download-upscaled.mp4",
+        "full_width": true,
+        "video_text": false,
+        "max_width": 1200,
+        "height_desktop": "93vh",
+        "height_laptop": "80vh",
+        "height_tablet": "60vh",
+        "height_mobile": "30vh",
+        "desktop_margin": "70px 0 0 0",
+        "mobile_margin": "",
+        "overlay_text": "Your text here",
+        "overlay_opacity": 50,
+        "text_font_size": 36,
+        "text_font_size_mobile": 22,
+        "text_font_weight": "700",
+        "text_transform": "none",
+        "text_line_height": 1.3,
+        "text_letter_spacing": 0,
+        "text_align": "center"
+      }
+    },
+    "project_gallery_GtQiEd": {
+      "type": "project-gallery",
+      "blocks": {
+        "project_7En8fy": {
+          "type": "project",
+          "settings": {
+            "project_image": "shopify://shop_images/ChatGPT_Image_Jan_21_2026_07_06_41_PM.png"
+          }
+        },
+        "project_KyhgzE": {
+          "type": "project",
+          "settings": {
+            "project_image": "shopify://shop_images/ChatGPT_Image_Jan_21_2026_07_06_41_PM.png"
+          }
+        },
+        "project_NdFCAq": {
+          "type": "project",
+          "settings": {
+            "project_image": "shopify://shop_images/ChatGPT_Image_Jan_21_2026_07_06_41_PM.png"
+          }
+        },
+        "project_ijyKpn": {
+          "type": "project",
+          "settings": {
+            "project_image": "shopify://shop_images/ChatGPT_Image_Jan_21_2026_07_06_41_PM.png"
+          }
+        }
+      },
+      "block_order": [
+        "project_7En8fy",
+        "project_KyhgzE",
+        "project_NdFCAq",
+        "project_ijyKpn"
+      ],
+      "custom_css": [
+        "@media (max-width: 700px) {.project-gallery-container {padding-top: 0; }}"
+      ],
+      "name": "Project Gallery",
+      "settings": {
+        "section_title": "GALLERY",
+        "projects_per_row": 3,
+        "container_width": "1440px",
+        "hide_if_no_image": false,
+        "container_padding": "50px 15px 15px 15px"
+      }
+    },
+    "featured_video_BrzwnD": {
+      "type": "featured-video",
+      "name": "Video",
+      "settings": {
+        "max_width": "1440px",
+        "fullwidth": false,
+        "full_height": false,
+        "hide_if_no_video": false,
+        "padding": "",
+        "margin": "50px 0 0 | 50px 0 0 | 50px 0 0 | 25px 0 0",
+        "image": "{{ page.metafields.custom.details.value.banner_video_image.value }}",
+        "enable_overlay": true,
+        "overlay_opacity": 30,
+        "video_url": "{{ page.metafields.custom.details.value.banner_video_link.value }}",
+        "title_button": "Play",
+        "play_icon": "shopify://shop_images/Group_857.svg"
+      }
+    },
+    "custom_featured_products_ddAdX4": {
+      "type": "custom-featured-products",
+      "blocks": {
+        "section_9mMfTW": {
+          "type": "section",
+          "settings": {
+            "product": "{{ page.metafields.custom.project_product_1.value }}",
+            "image": "{{ page.metafields.custom.available_collection_image_1.value }}",
+            "product_name": "{{ page.metafields.custom.project_product_name_1.value }}",
+            "product_description": "{{ page.metafields.custom.project_product_description_1.value }}",
+            "link": ""
+          }
+        },
+        "section_DrW4H8": {
+          "type": "section",
+          "settings": {
+            "product": "{{ page.metafields.custom.project_product_2.value }}",
+            "image": "{{ page.metafields.custom.available_collection_image_2.value }}",
+            "product_name": "{{ page.metafields.custom.project_product_name_2.value }}",
+            "product_description": "{{ page.metafields.custom.project_product_description_2.value }}",
+            "link": ""
+          }
+        },
+        "section_hqcCfj": {
+          "type": "section",
+          "settings": {
+            "product": "{{ page.metafields.custom.project_product_3.value }}",
+            "image": "{{ page.metafields.custom.available_collection_image_3.value }}",
+            "product_name": "{{ page.metafields.custom.project_product_name_3.value }}",
+            "product_description": "{{ page.metafields.custom.project_product_description_3.value }}",
+            "link": ""
+          }
+        },
+        "section_QfzTKY": {
+          "type": "section",
+          "settings": {
+            "product": "{{ page.metafields.custom.project_product_4.value }}",
+            "image": "{{ page.metafields.custom.available_collection_image_4.value }}",
+            "product_name": "{{ page.metafields.custom.project_product_name_4.value }}",
+            "product_description": "{{ page.metafields.custom.project_product_description_4.value }}",
+            "link": ""
+          }
+        },
+        "section_htJiCa": {
+          "type": "section",
+          "settings": {
+            "product": "{{ page.metafields.custom.project_product_5.value }}",
+            "image": "{{ page.metafields.custom.available_collection_image_5.value }}",
+            "product_name": "{{ page.metafields.custom.project_product_name_5.value }}",
+            "product_description": "{{ page.metafields.custom.project_product_description_5.value }}",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "section_9mMfTW",
+        "section_DrW4H8",
+        "section_hqcCfj",
+        "section_QfzTKY",
+        "section_htJiCa"
+      ],
+      "disabled": true,
+      "name": "Custom Featured Products",
+      "settings": {
+        "title": "FEATURED PRODUCTS",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 0,
+        "image_aspect_ratio": "1 / 1",
+        "stack_titles": false
+      }
+    },
+    "custom_featured_meta_products_y6dCLt": {
+      "type": "custom-featured-meta-products",
+      "custom_css": [
+        "@media (max-width: 700px) {.custom-featured-products {padding-top: 46px; }}"
+      ],
+      "name": "Featured meta Products",
+      "settings": {
+        "title": "FEATURED PRODUCTS",
+        "bg_color": "#ffffff",
+        "padding_top": 60,
+        "padding_bottom": 0,
+        "apply_two_column_mobile": true,
+        "image_aspect_ratio": "3 / 2",
+        "stack_titles": true
+      }
+    },
+    "featured_title_7rJTUV": {
+      "type": "featured-title",
+      "blocks": {
+        "title_bpEB6M": {
+          "type": "title",
+          "settings": {
+            "title": "FEATURED PRODUCTS",
+            "heading_tag": "h2",
+            "font": "Montserrat , sans-serif",
+            "color": "#36383a",
+            "font_size": 24,
+            "line_height": 25,
+            "letter_spacing": 2.4,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#36383a",
+            "font_size_mobi": 24,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 2.4,
+            "margin_mobi": "0px 0px 10px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_bpEB6M"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "70px 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_collections_image_xK3qHc": {
+      "type": "featured-collections-image",
+      "blocks": {
+        "collection_MwMcd7": {
+          "type": "collection",
+          "settings": {
+            "collection": "{{ page.metafields.custom.available_collection_1.value }}",
+            "image": "{{ page.metafields.custom.available_collection_image_1.value }}",
+            "count": false,
+            "text_count": ""
+          }
+        },
+        "collection_cxwjVT": {
+          "type": "collection",
+          "settings": {
+            "collection": "{{ page.metafields.custom.available_collection_2.value }}",
+            "image": "{{ page.metafields.custom.available_collection_image_2.value }}",
+            "count": false,
+            "text_count": ""
+          }
+        },
+        "collection_CbcTeG": {
+          "type": "collection",
+          "settings": {
+            "collection": "{{ page.metafields.custom.available_collection_3.value }}",
+            "image": "{{ page.metafields.custom.available_collection_image_3.value }}",
+            "count": false,
+            "text_count": ""
+          }
+        },
+        "collection_Qqz6R8": {
+          "type": "collection",
+          "settings": {
+            "collection": "{{ page.metafields.custom.available_collection_4.value }}",
+            "image": "{{ page.metafields.custom.available_collection_image_4.value }}",
+            "count": false,
+            "text_count": ""
+          }
+        },
+        "collection_RV4VBh": {
+          "type": "collection",
+          "settings": {
+            "collection": "{{ page.metafields.custom.available_collection_5.value }}",
+            "image": "{{ page.metafields.custom.available_collection_image_5.value }}",
+            "count": false,
+            "text_count": ""
+          }
+        },
+        "collection_HMwKpA": {
+          "type": "collection",
+          "settings": {
+            "collection": "{{ page.metafields.custom.available_collection_6.value }}",
+            "image": "{{ page.metafields.custom.available_image_6.value }}",
+            "count": false,
+            "text_count": ""
+          }
+        },
+        "css_hNwXEG": {
+          "type": "css",
+          "settings": {
+            "border_image": "50%",
+            "text_align": "center",
+            "font": "",
+            "color": "#36383a",
+            "color_hover": "#000000",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 0,
+            "font_weight": "500",
+            "text_transform": "uppercase",
+            "font_count": "",
+            "color_count": "#000000",
+            "font_size_count": 16,
+            "line_height_count": 22,
+            "letter_spacing_count": 0,
+            "font_weight_count": "500",
+            "text_transform_count": "uppercase",
+            "margin_count": "0px 0px 0px 0px",
+            "color_mobi": "#36383a",
+            "color_hover_mobi": "#ed5d43",
+            "font_size_mobi": 16,
+            "line_height_mobi": 22,
+            "letter_spacing_mobi": 0,
+            "font_weight_mobi": "500",
+            "font_size_count_mobi": 16,
+            "line_height_count_mobi": 22,
+            "letter_spacing_count_mobi": 0,
+            "font_weight_count_mobi": "500"
+          }
+        }
+      },
+      "block_order": [
+        "collection_MwMcd7",
+        "collection_cxwjVT",
+        "collection_CbcTeG",
+        "collection_Qqz6R8",
+        "collection_RV4VBh",
+        "collection_HMwKpA",
+        "css_hNwXEG"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".wpbingo-section--collections-image .collection-item__title a {color: #848990;}"
+      ],
+      "name": "Collection image",
+      "settings": {
+        "max_width": "1440px",
+        "showSquare": true,
+        "fullwidth": false,
+        "animaiton_show": false,
+        "padding": "",
+        "margin": "30px 0 0|30px 0 0|30px 0 0|20px 0 0",
+        "navigation": true,
+        "infinite": true,
+        "autoplay": false,
+        "half_slider": true,
+        "autoplay_speed": "10000",
+        "columns": 5,
+        "column1440": 5,
+        "column1": 5,
+        "column2": 3,
+        "column3": 1,
+        "column4": 1,
+        "effects": "grow"
+      }
+    },
+    "featured_title_Y846Gr": {
+      "type": "featured-title",
+      "blocks": {
+        "title_cxtxPE": {
+          "type": "title",
+          "settings": {
+            "title": "VISIT OUR OTHER PROJECTS",
+            "heading_tag": "h2",
+            "font": "Montserrat , sans-serif",
+            "color": "#36383a",
+            "font_size": 25,
+            "line_height": 25,
+            "letter_spacing": 2.4,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#36383a",
+            "font_size_mobi": 24,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 2.4,
+            "margin_mobi": "0px 0px 10px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_cxtxPE"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "60px 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "project_grid_jQjp8N": {
+      "type": "project-grid",
+      "blocks": {
+        "project_DWXKNB": {
+          "type": "project",
+          "settings": {
+            "image": "{{ page.metafields.custom.details.value.project_card_image_1.value }}",
+            "image_width": 600,
+            "link": "{{ page.metafields.custom.details.value.project_card_link_1.value }}",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Marbella Club 3</p>",
+            "project_name": "{{ page.metafields.custom.details.value.project_card_name_1.value }}",
+            "project_location": "{{ page.metafields.custom.details.value.project_card_location_1.value }}"
+          }
+        },
+        "project_WwtXdA": {
+          "type": "project",
+          "settings": {
+            "image": "{{ page.metafields.custom.details.value.project_card_image_2.value }}",
+            "image_width": 600,
+            "link": "{{ page.metafields.custom.details.value.project_card_link_2.value }}",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Herrojo 21</p>",
+            "project_name": "{{ page.metafields.custom.details.value.project_card_name_2.value }}",
+            "project_location": "{{ page.metafields.custom.details.value.project_card_location_2.value }}"
+          }
+        },
+        "project_BpE4y8": {
+          "type": "project",
+          "settings": {
+            "image": "{{ page.metafields.custom.details.value.project_card_image_3.value }}",
+            "image_width": 600,
+            "link": "{{ page.metafields.custom.details.value.project_card_link_3.value }}",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Lunara</p>",
+            "project_name": "{{ page.metafields.custom.details.value.project_card_name_3.value }}",
+            "project_location": "{{ page.metafields.custom.details.value.project_card_location_3.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "project_DWXKNB",
+        "project_WwtXdA",
+        "project_BpE4y8"
+      ],
+      "custom_css": [
+        ".project-grid-text {width: 100%; text-align: start;}",
+        ".project-grid-text.not-available-text {padding: 20px 0 5px !important;}"
+      ],
+      "name": "Project Grid",
+      "settings": {
+        "max_width": "1440px",
+        "padding": "0 15px",
+        "full_width": false,
+        "effects": "none",
+        "show_project_name": true,
+        "aspect_ratio": "3/2",
+        "use_block_image_dimensions": false,
+        "use_grid": false,
+        "grid_columns": "3",
+        "stack_titles": true,
+        "text_position": "bottom",
+        "text_size": 16,
+        "text_weight": "normal",
+        "text_color": "#000000",
+        "text_margin": "10px 0",
+        "text_padding": "0"
+      }
+    },
+    "featured_title_HtQeyD": {
+      "type": "featured-title",
+      "blocks": {
+        "button_tLy3Vk": {
+          "type": "button",
+          "settings": {
+            "title": "CHECKOUT OUR OUTDOOR PROJECTS",
+            "icon_title": "",
+            "font_icon": 0,
+            "margin_icon": 0,
+            "button_link": "shopify://pages/project-page",
+            "link_target": "_self",
+            "border_radius": "50px",
+            "border": true,
+            "border_width": "2px",
+            "color": "#35383a",
+            "background": "rgba(0,0,0,0)",
+            "border_color": "#35383a",
+            "color_hover": "#000000",
+            "background_hover": "#ffffff",
+            "border_color_hover": "#000000",
+            "font_size": 16,
+            "line_height": 18,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "padding": "12px 80px",
+            "margin": "0",
+            "align": "center",
+            "width": 100,
+            "font_size_mobi": 14,
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "border_radius_mobi": "100px",
+            "border_mobi": true,
+            "border_width_mobi": "1px",
+            "color_mobi": "#36383a",
+            "background_mobi": "rgba(0,0,0,0)",
+            "border_color_mobi": "#36383a",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#000000",
+            "border_color_hover_mobi": "#000000",
+            "padding_mobi": "12px 20px",
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "button_tLy3Vk"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "40px 0 80px | 40px 0 80px | 30px 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_background_image_yENLz9": {
+      "type": "featured-background-image",
+      "blocks": {
+        "title_gAWT7R": {
+          "type": "title",
+          "settings": {
+            "title": "{{ page.metafields.custom.details.value.contact_title.value }}",
+            "color": "#ffffff",
+            "font_size": 25,
+            "line_height": 35,
+            "letter_spacing": 0,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 24,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "horizontal_line": "5px | 2px | 0 | 0",
+            "is_horizontal_line": false
+          }
+        },
+        "sub_title_WPiTz8": {
+          "type": "sub_title",
+          "settings": {
+            "title": "{{ page.metafields.custom.details.value.contact_description.value }}",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "500",
+            "margin": "30px 200px",
+            "align": "center",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 16,
+            "line_height_mobi": 24,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "25px 0",
+            "align_mobi": "center"
+          }
+        },
+        "button_G3XyfA": {
+          "type": "button",
+          "settings": {
+            "title": "{{ page.metafields.custom.details.value.contact_button_text.value }}",
+            "button_link": "shopify://pages/contact",
+            "border": true,
+            "border_radius": "50px",
+            "border_width": 1,
+            "color": "#36383a",
+            "background": "#ffffff",
+            "border_color": "#ffffff",
+            "color_hover": "#ffffff",
+            "background_hover": "#000000",
+            "border_color_hover": "#ffffff",
+            "font_size": 16,
+            "line_height": 45,
+            "letter_spacing": 1,
+            "font_weight": "600",
+            "margin": "0px 0px 0px 0px",
+            "padding": "0 100px",
+            "align": "center",
+            "font_size_mobi": 15,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 1,
+            "border_mobi": false,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "color_mobi": "#36383a",
+            "background_mobi": "#ffffff",
+            "border_color_mobi": "#ffffff",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#000000",
+            "border_color_hover_mobi": "#ffffff",
+            "margin_mobi": "0px 0px 0px 0px",
+            "padding_mobi": "10px 50px",
+            "align_mobi": "center",
+            "bg_transparent": false,
+            "bg_hover": false,
+            "icon_width": 20,
+            "icon_height": 20,
+            "icon_spacing": 8,
+            "icon_position": "right",
+            "icon_width_mobi": 16,
+            "icon_height_mobi": 16,
+            "icon_spacing_mobi": 6
+          }
+        }
+      },
+      "block_order": [
+        "title_gAWT7R",
+        "sub_title_WPiTz8",
+        "button_G3XyfA"
+      ],
+      "custom_css": [
+        ".wpbingo-title {text-transform: capitalize;}"
+      ],
+      "name": "Background Image",
+      "settings": {
+        "max_width": "",
+        "fullwidth": true,
+        "bg_color": "rgba(0,0,0,0)",
+        "padding": "150px 0",
+        "margin": "",
+        "bg_image": "{{ page.metafields.custom.details.value.contact_image.value }}",
+        "width_bg": "full",
+        "border_radius": "0px 0px 0px 0px",
+        "padding_bg": "",
+        "background_fixed": false,
+        "background_size": "cover",
+        "background_pos": "center center",
+        "align_content": "center",
+        "show_overlay": true,
+        "overlay_color": "#000000",
+        "overlay_opacity": 40
+      }
+    },
+    "project_gallery_z9DAKi": {
+      "type": "project-gallery",
+      "blocks": {
+        "project_kMRKVB": {
+          "type": "project",
+          "settings": {
+            "project_image": "shopify://shop_images/Product_Info_Page_-_Kaoli_-_Carousel_Image_2.jpg"
+          }
+        },
+        "project_dkjeeU": {
+          "type": "project",
+          "settings": {
+            "project_image": "shopify://shop_images/Product_Info_Page_-_Rhea_-_Carousel_Image_2.jpg"
+          }
+        },
+        "project_PreQt4": {
+          "type": "project",
+          "settings": {
+            "project_image": "shopify://shop_images/Product_Info_Page_-_Rhea_-_Carousel_Image_1_2.jpg"
+          }
+        },
+        "project_arq9bm": {
+          "type": "project",
+          "settings": {
+            "project_image": "shopify://shop_images/Product_Info_Page_-_Rhea_-_Carousel_Image_2.jpg"
+          }
+        },
+        "project_RqeXmF": {
+          "type": "project",
+          "settings": {
+            "project_image": "shopify://shop_images/Product_Info_Page_-_Rhea_-_Carousel_Image_4.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "project_kMRKVB",
+        "project_dkjeeU",
+        "project_PreQt4",
+        "project_arq9bm",
+        "project_RqeXmF"
+      ],
+      "disabled": true,
+      "name": "Project Gallery",
+      "settings": {
+        "section_title": "Our Projects",
+        "projects_per_row": 3,
+        "container_width": "1440px",
+        "hide_if_no_image": false,
+        "container_padding": "15px"
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "featured_video_BpGiqi",
+    "video_with_image_nthDdd",
+    "featured_background_image_ib8YMD",
+    "featured_title_YQBqe9",
+    "featured_image_with_text_t4JFaD",
+    "video_with_image_xYTytx",
+    "swper_carousel_J3xr9z",
+    "video_with_image_DnnDfW",
+    "project_gallery_GtQiEd",
+    "featured_video_BrzwnD",
+    "custom_featured_products_ddAdX4",
+    "custom_featured_meta_products_y6dCLt",
+    "featured_title_7rJTUV",
+    "featured_collections_image_xK3qHc",
+    "featured_title_Y846Gr",
+    "project_grid_jQjp8N",
+    "featured_title_HtQeyD",
+    "featured_background_image_yENLz9",
+    "project_gallery_z9DAKi"
+  ]
+}

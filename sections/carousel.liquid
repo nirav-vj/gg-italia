@@ -1,0 +1,234 @@
+<section class="carousel-section">
+    <div class="carousel-section-container">
+        <!-- Title -->
+        <h1>{{ section.settings.title }}</h1>
+
+        <div class="carousel-container">
+            <div class="carousel-track">
+                {% for block in section.blocks %}
+                    <div class="grid-item">
+                        <img
+                                src="{{ block.settings.image | img_url: 'medium' }}"
+                                alt="{{ block.settings.title }}"
+                        >
+
+                        <!-- Overlay -->
+                        <div class="title-overlay overlay-{{ section.settings.overlay_position | default: 'bottom-left' }}">
+                            {% if block.settings.title %}
+                                <h3 class="overlay-text-{{ block.id }}">{{ block.settings.title }}</h3>
+                            {% endif %}
+                            {% if block.settings.description %}
+                                <p class="overlay-description-{{ block.id }}">{{ block.settings.description }}</p>
+                            {% endif %}
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+
+            <!-- Navigation -->
+            <div class="carousel-nav">
+                <button class="nav-btn prev-btn" aria-label="Previous Slide">
+                    <svg width="24px" height="24px" viewBox="-5 0 25 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"> <title>left</title> <g id="icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"> <g id="ui-gambling-website-lined-icnos-casinoshunter" transform="translate(-1913.000000, -158.000000)" fill="#1C1C1F" fill-rule="nonzero"> <g id="1" transform="translate(1350.000000, 120.000000)"> <path d="M566.453517,38.569249 L577.302459,48.9938158 L577.39261,49.0748802 C577.75534,49.423454 577.968159,49.8870461 578,50.4382227 L577.998135,50.6228229 C577.968159,51.1129539 577.75534,51.576546 577.333675,51.9774469 L577.339095,51.9689832 L566.453517,62.430751 C565.663694,63.1897497 564.399001,63.1897497 563.609178,62.430751 C562.796941,61.650213 562.796941,60.3675924 563.609432,59.5868106 L573.012324,50.5572471 L563.609178,41.4129456 C562.796941,40.6324076 562.796941,39.349787 563.609178,38.569249 C564.399001,37.8102503 565.663694,37.8102503 566.453517,38.569249 Z" id="left" transform="translate(570.500000, 50.500000) scale(-1, 1) translate(-570.500000, -50.500000) "> </path> </g> </g> </g> </svg>
+                </button>
+                <button class="nav-btn next-btn" aria-label="Next Slide">
+                    <svg width="24px" height="24px" viewBox="-5 0 25 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"> <title>right</title> <g id="icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"> <g id="ui-gambling-website-lined-icnos-casinoshunter" transform="translate(-1783.000000, -158.000000)" fill="#1C1C1F" fill-rule="nonzero"> <g id="1" transform="translate(1350.000000, 120.000000)"> <path d="M436.453517,38.569249 L447.302459,48.9938158 L447.39261,49.0748802 C447.75534,49.423454 447.968159,49.8870461 448,50.4382227 L447.998135,50.6228229 C447.968159,51.1129539 447.75534,51.576546 447.333675,51.9774469 L447.339095,51.9689832 L436.453517,62.430751 C435.663694,63.1897497 434.399001,63.1897497 433.609178,62.430751 C432.796941,61.650213 432.796941,60.3675924 433.609432,59.5868106 L443.012324,50.5572471 L433.609178,41.4129456 C432.796941,40.6324076 432.796941,39.349787 433.609178,38.569249 C434.399001,37.8102503 435.663694,37.8102503 436.453517,38.569249 Z" id="right"></path> </g> </g> </g> </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Dots -->
+        <div class="carousel-dots" role="tablist" aria-label="Carousel pages"></div>
+    </div>
+</section>
+
+{% schema %}
+{
+    "name": "Carousel",
+    "settings": [
+        { "type": "text", "id": "title", "label": "Title", "default": "Carousel" },
+        {
+            "type": "select",
+            "id": "overlay_position",
+            "label": "Overlay Position",
+            "default": "bottom-left",
+            "options": [
+                { "value": "top-left", "label": "Top Left" },
+                { "value": "top-right", "label": "Top Right" },
+                { "value": "bottom-left", "label": "Bottom Left" },
+                { "value": "bottom-right", "label": "Bottom Right" },
+                { "value": "center", "label": "Center" }
+            ]
+        }
+    ],
+    "blocks": [
+        {
+            "type": "slide",
+            "name": "Slide",
+            "settings": [
+                { "type": "image_picker", "id": "image", "label": "Image" },
+                { "type": "text", "id": "title", "label": "Title" },
+                { "type": "color", "id": "slide_title", "label": "Title Color", "default": "#ffffff" },
+                { "type": "textarea", "id": "description", "label": "Description" },
+                { "type": "color", "id": "slide_description", "label": "Description Color", "default": "#ffffff" }
+            ]
+        }
+    ],
+    "presets": [{ "name": "Carousel", "category": "Custom" }]
+}
+{% endschema %}
+
+<style>
+    /* container */
+    .carousel-section-container { max-width: 1400px; margin: 0 auto; width: 100%; }
+
+    /* heading */
+    h1 {
+        font-family: Montserrat , sans-serif;
+        font-size: 3.5rem; font-weight:700; letter-spacing:3px; text-transform:uppercase;
+        color:#2a2a2a; margin-bottom:15px; position:relative; display:inline-block;
+    }
+    h1::after {
+        content:''; position:absolute; bottom:-15px; left:50%;
+        transform:translateX(-50%); width:80px; height:3px;
+        background:linear-gradient(90deg,#c9a66b,#aa8558);
+    }
+
+    /* carousel frame */
+    .carousel-container {
+        position:relative; width:100%; overflow:hidden;
+        border-radius:12px; box-shadow:0 8px 25px rgba(0,0,0,0.08);
+        background:#fff; padding:25px;
+    }
+    .carousel-track { display:flex; transition:transform 0.6s ease; }
+
+    /* item */
+    .grid-item {
+        /*min-width: 33.333%;*/
+        padding: 10px;
+        position: relative;
+        border-radius: 12px;
+        overflow: hidden;
+        aspect-ratio: 5/4;
+        box-sizing: border-box;
+    }
+    .grid-item img {
+        width:100%; height:100%; object-fit:cover; border-radius:12px;
+        transition: transform .6s ease, filter .6s ease;
+    }
+    .grid-item:hover img { transform: scale(1.05); filter: grayscale(100%) blur(2px); }
+
+    /* ---------- overlay ---------- */
+    .title-overlay {
+        position: absolute; padding: 20px; color: white;
+        opacity: 0; transition: opacity 0.5s ease, transform 0.5s ease;
+        display: flex; flex-direction: column; pointer-events: none;
+    }
+
+    /* bottom overlays */
+    .overlay-bottom-left,
+    .overlay-bottom-right {
+        bottom:0; width:100%;
+        background:linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
+        transform: translateY(100%);
+    }
+    .overlay-bottom-left { left:0; text-align:left; }
+    .overlay-bottom-right { right:0; text-align:right; }
+
+    /* top overlays */
+    .overlay-top-left,
+    .overlay-top-right {
+        top:0; width:100%;
+        background:linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, transparent 100%);
+        transform: translateY(-100%);
+    }
+    .overlay-top-left { left:0; text-align:left; }
+    .overlay-top-right { right:0; text-align:right; }
+
+    /* center */
+    .overlay-center {
+        top:50%; left:50%; transform:translate(-50%, -50%) scale(0.9);
+        background:rgba(0,0,0,0.55); border-radius:12px; padding:25px;
+        text-align:center; align-items:center; width:80%;
+    }
+
+    /* hover states */
+    .grid-item:hover .title-overlay { opacity:1; transform:translate(0,0) scale(1); pointer-events:auto; }
+    .grid-item:hover .overlay-center { transform:translate(-50%,-50%) scale(1); }
+
+    /* per-block text color */
+    {% for block in section.blocks %}
+    .overlay-text-{{ block.id }} { color: {{ block.settings.slide_title | default: '#ffffff' }}; }
+    .overlay-description-{{ block.id }} { color: {{ block.settings.slide_description | default: '#ffffff' }}; }
+    {% endfor %}
+
+    /* overlay text */
+    .title-overlay h3 { font-size:1.5rem; font-weight:600; margin:0 0 8px; font-family:Montserrat , sans-serif; }
+    .title-overlay p { font-size:.95rem; margin:0; opacity:0.9; }
+
+    /* nav */
+    .carousel-nav { position:absolute; top:50%; width:100%; display:flex; justify-content:space-between; transform:translateY(-50%); padding:0 10px; pointer-events:none; }
+    .nav-btn {
+        pointer-events:auto; display:flex; justify-content:center; align-items:center;
+        background: rgba(255,255,255,0.8); border:none; border-radius:50%;
+        width:50px; height:50px; cursor:pointer; transition:all .3s ease;
+        box-shadow:0 4px 15px rgba(0,0,0,0.15); font-size:1.8rem;
+    }
+    .nav-btn:hover { background:#c9a66b; color:#fff; transform:scale(1.1); }
+
+    /* dots */
+    .carousel-dots { margin-top:20px; display:flex; justify-content:center; gap:8px; }
+    .dot {
+        height:12px; width:12px; background:#bbb; border-radius:50%;
+        transition:background-color .3s ease; cursor:pointer; border:0;
+    }
+    .dot.active { background:#c9a66b; box-shadow:0 0 5px #c9a66b; }
+
+    /* responsive */
+    @media (max-width:1024px){ .grid-item { min-width:50%; } }
+    @media (max-width:768px){ h1{ font-size:2.5rem } .grid-item{ min-width:100%; } }
+    @media (max-width:480px){ h1{ font-size:2rem } }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const track = document.querySelector('.carousel-track');
+        const items = Array.from(document.querySelectorAll('.grid-item'));
+        const nextBtn = document.querySelector('.next-btn');
+        const prevBtn = document.querySelector('.prev-btn');
+        const dotsContainer = document.querySelector('.carousel-dots');
+
+        if (!track || !items.length) return;
+
+        let itemsToShow = 3, currentPage = 0;
+
+        const updateItemsToShow = () => {
+            const w = window.innerWidth;
+            itemsToShow = w < 768 ? 1 : w < 1024 ? 2 : 3;
+        };
+
+        const totalPages = () => Math.ceil(items.length / itemsToShow);
+
+        const renderDots = () => {
+            dotsContainer.innerHTML = '';
+            for (let i = 0; i < totalPages(); i++) {
+                const dot = document.createElement('button');
+                dot.className = 'dot' + (i === currentPage ? ' active' : '');
+                dot.setAttribute('aria-label', `Go to page ${i+1}`);
+                dot.onclick = () => { currentPage = i; updateCarousel(); };
+                dotsContainer.appendChild(dot);
+            }
+        };
+
+        const updateCarousel = () => {
+            const itemWidth = items[0].offsetWidth;
+            track.style.transform = `translateX(-${currentPage * itemsToShow * itemWidth}px)`;
+            dotsContainer.querySelectorAll('.dot').forEach((d,i) => d.classList.toggle('active', i === currentPage));
+        };
+
+        nextBtn.onclick = () => { currentPage = (currentPage+1) % totalPages(); updateCarousel(); };
+        prevBtn.onclick = () => { currentPage = (currentPage-1+totalPages()) % totalPages(); updateCarousel(); };
+        window.onresize = () => { updateItemsToShow(); renderDots(); updateCarousel(); };
+
+        updateItemsToShow(); renderDots(); updateCarousel();
+    });
+</script>

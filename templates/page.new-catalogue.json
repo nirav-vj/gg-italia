@@ -1,0 +1,61 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "settings": {
+        "enable": true,
+        "bgimage": false,
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "left"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "enable": true,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_wFzWUF": {
+      "type": "rich-text",
+      "name": "Rich Text Only",
+      "settings": {
+        "container_width": "1200px",
+        "container_padding": "20px",
+        "heading": "Your Custom Heading",
+        "heading_font_size": "32px",
+        "heading_font_weight": "700",
+        "heading_line_height": "1.2",
+        "heading_letter_spacing": "0px",
+        "heading_color": "#000000",
+        "heading_padding": "10px 0",
+        "heading_alignment": "left",
+        "content": "<p>Write your content here...<\/p>",
+        "content_font_size": "16px",
+        "content_font_weight": "400",
+        "content_line_height": "1.5",
+        "content_letter_spacing": "0px",
+        "content_color": "#333333",
+        "content_alignment": "left",
+        "content_padding": "10px 0"
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "rich_text_wFzWUF"
+  ]
+}

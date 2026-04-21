@@ -1,0 +1,352 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "blogs": {
+    "portfolio": {
+      "all": "Tutto",
+      "client": "Cliente",
+      "year": "Anno",
+      "tagged": "etichettata"
+    },
+    "article": {
+      "tags": "Etichette",
+      "read_more": "Per saperne di più",
+      "view_all": "Visualizza tutto",
+      "by": "Di",
+      "on": "SU"
+    },
+    "comments": {
+      "title": "Lascia un commento",
+      "name": "Nome",
+      "email": "E-mail",
+      "message": "Messaggio",
+      "post": "Pubblica commento",
+      "moderated": "Si prega di notare che i commenti devono essere approvati prima di essere pubblicati",
+      "success_moderated": "Il tuo commento è stato pubblicato con successo. Lo pubblicheremo tra poco, poiché il nostro blog è moderato.",
+      "success": "Il tuo commento è stato pubblicato con successo! Grazie!"
+    }
+  },
+  "customer": {
+    "account": {
+      "title": "Il mio conto",
+      "email": "E-mail",
+      "details": "Dettagli dell'account",
+      "view_addresses": "Visualizza indirizzi",
+      "return": "Torna ai dettagli dell'account",
+      "show_password": "Spettacolo",
+      "dashboard": "Pannello di controllo",
+      "log_out": "Disconnettersi",
+      "make_order": "Crea il tuo primo ordine",
+      "hide_password": "Nascondere"
+    },
+    "activate_account": {
+      "title": "Attiva account",
+      "subtext": "Crea la tua password per attivare il tuo account.",
+      "password_confirm": "Conferma password",
+      "submit": "Attiva account",
+      "cancel": "Rifiuta l'invito"
+    },
+    "addresses": {
+      "addresses": "Indirizzi",
+      "title": "I tuoi indirizzi",
+      "new": "Vuoi creare un nuovo indirizzo?",
+      "no_address": "Non ci sono indirizzi nella tua rubrica"
+    }
+  },
+  "collection_template": {
+    "empty": "Nessun prodotto trovato",
+    "title": "Collezione"
+  },
+  "collections": {
+    "general": {
+      "catalog_title": "Catalogare",
+      "btn_collections": "Visualizza tutto",
+      "all_of_collection": "Tutto",
+      "no_matches": "Spiacenti, non ci sono prodotti in questa collezione.",
+      "load_more": "Carica altro",
+      "view_more": "Visualizza altro",
+      "view_less": "Visualizza meno",
+      "show": "Spettacolo",
+      "hide": "Nascondere"
+    },
+    "sidebar": {
+      "clear": "Chiara",
+      "clear_all": "Cancella tutto",
+      "filter": "Filtro",
+      "close": "Vicina"
+    },
+    "sorting": {
+      "title": "Ordina per",
+      "title_tags": "Filtra per"
+    }
+  },
+  "cart": {
+    "general": {
+      "page_title": "Carrello della spesa",
+      "title": "Spedizione gratuita sugli ordini",
+      "close": "Vicina",
+      "remove": "Rimuovere",
+      "note": "Istruzioni speciali per il venditore",
+      "added_to_cart": "Aggiunto correttamente al carrello.",
+      "price": "Prezzo:",
+      "quantity": "Quantità:",
+      "product_total": "Totale:",
+      "cart_total": "Totale carrello:",
+      "subtotal": "Subtotale:",
+      "taxes_and_shipping_at_checkout": "Tasse e spedizione calcolate al momento del pagamento",
+      "taxes_included_but_shipping_at_checkout": "Tasse incluse e spedizione calcolata al momento del pagamento",
+      "viewcart": "Visualizza carrello",
+      "update": "Aggiorna carrello",
+      "checkout": "Guardare",
+      "empty": "Al momento il tuo carrello è vuoto."
+    },
+    "label": {
+      "product": "Prodotto",
+      "quantity": "Quantità",
+      "total": "Totale"
+    },
+    "calculator": {
+      "country": "Paese",
+      "province": "Provincia",
+      "zip": "Zip / Codice postale",
+      "placeholder_zip": "Cap"
+    }
+  },
+  "compare": {
+    "compare": "Confrontare",
+    "name": "Prodotto",
+    "variants": "Varianti",
+    "availability": "Disponibilità",
+    "price": "Prezzo",
+    "button": "Pulsante"
+  },
+  "contact": {
+    "form": {
+      "name": "Nome",
+      "email": "E-mail",
+      "phone": "Telefono",
+      "message": "Messaggio",
+      "your_name": "Il tuo nome",
+      "your_email": "La tua email",
+      "phone_number": "Numero di telefono",
+      "your_message": "Il tuo messaggio...",
+      "send": "Invia messaggio",
+      "post_success": "Grazie per averci contattato. Ti risponderemo il prima possibile."
+    }
+  },
+  "gift_cards": {
+    "issued": {
+      "subtext": "Ecco la tua carta regalo!",
+      "disabled": "Disabili",
+      "redeem": "Utilizza questo codice al momento del pagamento per riscattare la tua carta regalo",
+      "shop_link": "Inizia a fare acquisti",
+      "print": "Stampa",
+      "add_to_apple_wallet": "Aggiungi ad Apple Wallet"
+    }
+  },
+  "general": {
+    "404": {
+      "title": "Oops! Impossibile trovare la pagina."
+    },
+    "accessibility": {
+      "refresh_page": "Scegliendo una selezione si ottiene un aggiornamento completo della pagina.",
+      "selection_help": "Premere il tasto spazio e poi i tasti freccia per effettuare una selezione."
+    },
+    "pagination": {
+      "previous": "Precedente",
+      "next": "Prossima"
+    },
+    "password_page": {
+      "login_form_heading": "Accedi al negozio utilizzando la password:",
+      "login_form_password_placeholder": "La tua password",
+      "login_form_submit": "Entra",
+      "signup_form_email_label": "E-mail",
+      "signup_form_success": "Ti invieremo un'e-mail subito prima dell'apertura!",
+      "password_link": "Inserisci utilizzando la password"
+    },
+    "social": {
+      "share_on_facebook": "Condividere",
+      "share_on_twitter": "Cinguetta",
+      "share_on_pinterest": "Aggiungilo ai preferiti",
+      "alt_text": {
+        "share_on_facebook": "Condividi su Facebook",
+        "share_on_twitter": "Twitta su Twitter",
+        "share_on_pinterest": "Aggiungi su Pinterest"
+      }
+    },
+    "newsletter_form": {
+      "newsletter_email": "Iscriviti alla nostra mailing list",
+      "newsletter_placeholder": "Indirizzo e-mail...",
+      "newsletter_confirmation": "Grazie per l'iscrizione",
+      "submit": "Iscriviti"
+    },
+    "search": {
+      "all": "Tutto",
+      "page": "Pagina",
+      "page_title": "Pagine",
+      "product": "Prodotto",
+      "product_title": "Prodotti",
+      "title": "Ricerca",
+      "placeholder": "Cerca nel nostro negozio",
+      "placeholder_blog": "Cerca nel blog",
+      "submit": "Ricerca",
+      "close_search": "Vicina",
+      "title_search": "Che cosa sta cercando?"
+    },
+    "payment": {
+      "method": "Metodi di pagamento"
+    },
+    "currency": {
+      "dropdown_label": "Metodi di pagamento"
+    },
+    "language": {
+      "dropdown_label": "Lingua"
+    },
+    "lookbook": {
+      "view_details": "Visualizza i dettagli"
+    },
+    "countdown": {
+      "days": "Giorni",
+      "hours": "Ore",
+      "minutes": "Minuti",
+      "seconds": "Sec.",
+      "finish": "Questa offerta è scaduta!"
+    },
+    "breadcrumbs": {
+      "home_link_title": "Casa",
+      "all_products_title": "Prodotti"
+    }
+  },
+  "layout": {
+    "header": {
+      "login": "Registrazione",
+      "logout": "disconnessione",
+      "register": "Iscrizione",
+      "cart_title": "Carrello",
+      "cart_items_count": {
+        "zero": "articolo",
+        "one": "articolo",
+        "other": "elementi"
+      },
+      "home": "Casa",
+      "shop": "Negozio",
+      "wishlist": "Lista dei desideri",
+      "search": "Ricerca"
+    },
+    "customer": {
+      "log_out": "Disconnetti",
+      "log_in": "Login",
+      "create_account": "Creare un account"
+    }
+  },
+  "home_page": {
+    "onboarding": {
+      "product_vendor": "Fornitore del prodotto",
+      "product_title": "Esempio di titolo del prodotto",
+      "collection_title": "Esempio di titolo della raccolta",
+      "blog_title": "Il titolo del tuo post",
+      "blog_excerpt": "Il tuo negozio non ha ancora pubblicato alcun articolo sul blog. Un blog può essere utilizzato per parlare di lanci di nuovi prodotti, suggerimenti o altre novità che desideri condividere con i tuoi clienti. Puoi consultare il blog di e-commerce di Shopify per trovare ispirazione e consigli per il tuo negozio e il tuo blog.",
+      "no_content": "Questa sezione al momento non include alcun contenuto. Aggiungi contenuti a questa sezione utilizzando la barra laterale."
+    },
+    "map": {
+      "address_error": "Errore durante la ricerca di quell'indirizzo",
+      "address_no_results": "Nessun risultato per quell'indirizzo",
+      "auth_error_html": "Si è verificato un problema durante l'autenticazione del tuo account Google Maps."
+    }
+  },
+  "sections": {
+    "collection_filter": {
+      "collection_label": "Collezione",
+      "all_type": "Tutti i tipi",
+            "discover_text":"SCOPRI LA NOSTRA GAMMA DI MOBILI PER ESTERNI",
+    },
+    "header":{
+      "download_our_catalogue":"Scarica il nostro catalogo",
+    },
+  },
+  "products": {
+    "product_card": {
+      "add_to_bag": "Aggiungi al carrello"
+    },
+    "general": {
+      "save_html": "spenta",
+      "sale_price": "Prezzo di vendita",
+      "regular_price": "Prezzo normale",
+      "include_taxes": "Tasse incluse.",
+      "unit_price": "Prezzo unitario"
+    },
+    "product": {
+      "sold_out": "Esaurito",
+      "sold_out_html": "Esaurito",
+      "size_guide": "Guida alle taglie",
+      "availability": "Disponibilità",
+      "unavailable": "Non disponibile",
+      "in_stock": "In magazzino",
+      "out_stock": "Esaurito",
+      "quantity": "Quantità",
+      "add_to_cart": "Aggiungi al carrello",
+      "view_group": "Visualizza il prodotto del gruppo",
+      "replace_item": "Sostituisci l'articolo",
+      "total_price": "Prezzo totale:",
+      "this_product": "Questo prodotto:",
+      "buy_product": "Acquista il prodotto",
+      "select_options": "Seleziona le opzioni",
+      "type": "Tipo di prodotto:",
+      "vendor": "Di",
+      "sku": "Codice articolo:",
+      "add_discount": "AGGIUNGERE",
+      "full_details": "Dettagli completi",
+      "view_in_space": "Visualizza nel tuo spazio",
+      "view_in_space_label": "Visualizza nel tuo spazio, carica l'oggetto nella finestra di realtà aumentata",
+      "quickview": "Anteprima rapida",
+      "wishlist": "Lista dei desideri",
+      "empty_wishlist": "Non ci sono prodotti nella lista dei desideri",
+      "remove_wishlist": "Rimuovi dalla lista dei desideri",
+      "compare": "Confrontare",
+      "share_copy": "Copia il collegamento",
+      "remove_compare": "Rimuovi Confronta",
+      "buy_it_with": "Compralo con",
+      "view_product": "Visualizza prodotto",
+      "pre_order": "Ordine prestabilito",
+      "sidebar": "Barra laterale"
+    },
+    "facets": {
+      "apply": "Fare domanda a",
+      "clear": "Chiara",
+      "clear_all": "Cancella tutti i filtri",
+      "from": "Da",
+      "filter_and_sort": "Filtra e ordina",
+      "filter_by_label": "Filtro:",
+      "filter_button": "Filtro",
+      "reset": "Reset",
+      "sort_button": "Ordinare",
+      "sort_by_label": "Ordina per:",
+      "price": "Prezzo",
+      "clear_filter": "Cancella filtro"
+    },
+    "pickup_availability": {
+      "view_store_info": "Visualizza le informazioni del negozio",
+      "check_other_stores": "Verifica la disponibilità in altri negozi",
+      "pick_up_available": "Ritiro disponibile",
+      "unavailable": "Impossibile caricare la disponibilità del ritiro",
+      "map": "Controlla questo su Google Maps",
+      "refresh": "Aggiorna"
+    }
+  },
+  "templates": {
+    "search": {
+      "page": "Pagina",
+      "products": "Prodotti",
+      "journal": "Giornale",
+      "title": "Risultati della ricerca",
+      "more_for": "Visualizza tutto"
+    }
+  }
+}

@@ -1,0 +1,325 @@
+<section class="collections-used"
+         style="
+                 margin: {{ section.settings.section_margin }};
+                 padding: {{ section.settings.section_padding }};
+                 ">
+    <div class="collections-used__container">
+
+        <!-- Left side -->
+        <div class="collections-used__left">
+            <h3 class="collections-used__title"
+                style="
+                        font-size: {{ section.settings.heading_font_size }}px;
+                        font-weight: {{ section.settings.heading_font_weight }};
+                        ">
+                {{ section.settings.heading }}
+            </h3>
+            <ul style="gap: {{ section.settings.collection_gap }}px;display: flex; flex-direction: column;">
+                {% for block in section.blocks %}
+                    <li style="
+                            font-size: {{ section.settings.collection_font_size }}px;
+                            font-weight: {{ section.settings.collection_font_weight }};
+                            color: {{ section.settings.collection_text_color }};
+                            ">
+                        {% if block.settings.collection != blank %}
+                            <a href="{{ block.settings.collection.url }}"
+                               style="color: {{ section.settings.collection_text_color }};">
+                                {{ block.settings.label | default: block.settings.collection.title }}
+                            </a>
+                        {% else %}
+                            {{ block.settings.label }}
+                        {% endif %}
+                    </li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <!-- Right side -->
+        <div class="collections-used__right"
+             style="
+                     margin: {{ section.settings.image_margin }};
+                     padding: {{ section.settings.image_padding }};
+                     ">
+            {% if section.settings.image != blank %}
+                <img
+                        src="{{ section.settings.image | image_url: width: section.settings.image_width }}"
+                        alt="Collections Image"
+                        loading="lazy"
+                        style="
+                                width: {{ section.settings.image_width }}px;
+                                height: auto;
+                                object-fit: cover;
+                                ">
+            {% endif %}
+        </div>
+
+    </div>
+</section>
+
+{% schema %}
+    {
+        "name": "Collections Used",
+        "settings": [
+            {
+                "type": "text",
+                "id": "heading",
+                "label": "Heading",
+                "default": "Collections Used"
+            },
+            {
+                "type": "range",
+                "id": "heading_font_size",
+                "label": "Heading Font Size",
+                "min": 12,
+                "max": 48,
+                "step": 1,
+                "default": 14
+            },
+            {
+                "type": "select",
+                "id": "heading_font_weight",
+                "label": "Heading Font Weight",
+                "options": [
+                    { "value": "400", "label": "Normal" },
+                    { "value": "500", "label": "Medium" },
+                    { "value": "600", "label": "Semi-bold" },
+                    { "value": "700", "label": "Bold" }
+                ],
+                "default": "700"
+            },
+            {
+                "type": "text",
+                "id": "section_margin",
+                "label": "Section Margin",
+                "default": "40px 0"
+            },
+            {
+                "type": "text",
+                "id": "section_padding",
+                "label": "Section Padding",
+                "default": "20px 0"
+            },
+             {
+                "type": "image_picker",
+                "id": "image",
+                "label": "Image Collection"
+            },
+            {
+                "type": "text",
+                "id": "image_margin",
+                "label": "Image Margin",
+                "default": "0"
+            },
+            {
+                "type": "text",
+                "id": "image_padding",
+                "label": "Image Padding",
+                "default": "0"
+            },
+            {
+                "type": "range",
+                "id": "image_width",
+                "label": "Image Width (px)",
+                "min": 100,
+                "max": 2000,
+                "step": 50,
+                "default": 1000
+            },
+            {
+                "type": "range",
+                "id": "image_height",
+                "label": "Image Height (px)",
+                "min": 100,
+                "max": 1200,
+                "step": 50,
+                "default": 600
+            },
+             {
+                "type": "range",
+                "id": "collection_font_size",
+                "label": "Collection Font Size",
+                "min": 12,
+                "max": 32,
+                "step": 1,
+                "default": 16
+            },
+            {
+                "type": "select",
+                "id": "collection_font_weight",
+                "label": "Collection Font Weight",
+                "options": [
+                    { "value": "400", "label": "Normal" },
+                    { "value": "500", "label": "Medium" },
+                    { "value": "600", "label": "Semi-bold" },
+                    { "value": "700", "label": "Bold" }
+                ],
+                "default": "400"
+            },
+            {
+                "type": "color",
+                "id": "collection_text_color",
+                "label": "Collection Text Color",
+                "default": "#333333"
+            },
+            {
+                "type": "range",
+                "id": "collection_gap",
+                "label": "Gap Between Collection Items (px)",
+                "min": 0,
+                "max": 50,
+                "step": 2,
+                "default": 12
+            }
+        ],
+        "blocks": [
+            {
+                "type": "collection",
+                "name": "Collection",
+                "settings": [
+                    {
+                        "id": "collection",
+                        "type": "collection",
+                        "label": "Collection"
+                    },
+                    {
+                        "type": "text",
+                        "id": "label",
+                        "label": "Collection name"
+                    }
+                ]
+            }
+        ],
+        "presets": [
+            {
+                "name": "Collections Used"
+            }
+        ]
+    }
+{% endschema %}
+
+
+
+<style>
+    /* Container layout */
+    .collections-used__container {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    /* Left column */
+    .collections-used__left {
+        flex: 1;
+        max-width: 300px;
+    }
+
+    /* Title */
+    .collections-used__title {
+        text-transform: uppercase;
+         display: inline-block;
+        padding-bottom: 6px;
+        margin-bottom: 20px;
+        line-height: 1.3;
+        border-top: 2px solid #848990;
+        padding-top: 20px;
+    }
+
+    /* List */
+    .collections-used__left ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .collections-used__left a {
+        text-decoration: none;
+        color: #333;
+        transition: color 0.3s;
+    }
+
+    .collections-used__left a:hover {
+        color: #000;
+    }
+
+    /* Right column */
+    .collections-used__right {
+        flex: 2;
+    }
+
+    .collections-used__right img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 6px;
+        display: block;
+        object-fit: cover;
+    }
+
+    .collections-used__left a:hover{
+        color: #000000 !important;
+    }
+
+    /* ============================= */
+    /* RESPONSIVE STYLES */
+    /* ============================= */
+
+    /* Tablets */
+    @media (max-width: 992px) {
+        .collections-used__container {
+            gap: 20px;
+        }
+
+        .collections-used__left {
+            max-width: 250px;
+        }
+
+        .collections-used__title {
+            font-size: 13px;
+        }
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+        .collections-used__container {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .collections-used__left {
+            max-width: 100%;
+            text-align: left;
+        }
+
+        .collections-used__title {
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        .collections-used__left ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 20px;
+        }
+
+        .collections-used__right {
+            width: 100%;
+        }
+
+        .collections-used__right img {
+            width: 100%;
+            height: auto;
+        }
+    }
+
+    /* Small phones */
+    @media (max-width: 480px) {
+        .collections-used__title {
+            font-size: 14px;
+        }
+    }
+
+</style>

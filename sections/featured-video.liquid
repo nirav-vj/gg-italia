@@ -1,0 +1,845 @@
+{{ 'css-section-video.css' | asset_url | stylesheet_tag }}
+{%- if section.settings.fullwidth -%}
+	{%- assign container = 'container-full' -%}
+{%- elsif section.settings.max_width != blank -%}
+	{%- assign container = 'bwp-container' -%}
+{%- else -%}
+	{%- assign container = 'container' -%}
+{%- endif -%}
+
+{%- assign max_width = '' -%}
+{%- if section.settings.fullwidth == blank and section.settings.max_width != blank -%}
+	{%- assign width_container = section.settings.max_width | plus: 0 -%}
+	{%- capture max_width -%}style="max-width: {{ section.settings.max_width }};"{%- endcapture -%}
+{%- endif -%}
+
+{% assign margin 	= section.settings.margin | split: "|" %}
+{% assign padding 	= section.settings.padding | split: "|" %}
+{%- style -%}
+	{%- if margin[0] != blank or padding[0] != blank -%}
+		#shopify-section-{{ section.id }} .wpbingo-section--video{
+			{%- if margin[0] != blank -%}margin: {{ margin[0] }};{%- endif -%}
+			{%- if padding[0] != blank -%}padding:{{ padding[0] }};{%- endif -%}
+		}
+	{%- endif -%}
+	{%- if margin[1] != blank or padding[1] != blank -%}
+		@media (max-width:1200px){
+			#shopify-section-{{ section.id }} .wpbingo-section--video{
+				{%- if margin[1] != blank -%}margin: {{ margin[1] }};{%- endif -%}
+				{%- if padding[1] != blank -%}padding:{{ padding[1] }};{%- endif -%}
+			}
+		}
+	{%- endif -%}
+	{%- if margin[2] != blank or padding[2] != blank -%}
+		@media (max-width:991px){
+			#shopify-section-{{ section.id }} .wpbingo-section--video{
+				{%- if margin[2] != blank -%}margin: {{ margin[2] }};{%- endif -%}
+				{%- if padding[2] != blank -%}padding:{{ padding[2] }};{%- endif -%}
+			}
+		}
+	{%- endif -%}
+	{%- if margin[3] != blank or padding[3] != blank -%}
+		@media (max-width:767px){
+			#shopify-section-{{ section.id }} .wpbingo-section--video{
+				{%- if margin[3] != blank -%}margin: {{ margin[3] }};{%- endif -%}
+				{%- if padding[3] != blank -%}padding:{{ padding[3] }};{%- endif -%}
+			}
+		}
+	{%- endif -%}
+	{%- if section.blocks.size > 0 -%}
+		{%- for block in section.blocks -%}
+			{%- case block.type -%}
+				{%- when 'title' -%}
+					#shopify-section-{{ section.id }} .wpbingo-section--video .heading-{{forloop.index}}{
+						font-size:{{ block.settings.font_size }}px;
+						line-height:{{ block.settings.line_height }}px;
+						font-weight:{{ block.settings.font_weight }};
+						letter-spacing:{{ block.settings.letter_spacing }}px;
+						margin:{{ block.settings.margin }};
+						color:{{ block.settings.color }};
+						text-align:{{ block.settings.align }};
+						{%- if block.settings.font != blank -%}
+							font-family:{{ block.settings.font }};
+						{%- endif -%}
+					}
+				{%- when 'button' -%}
+						#shopify-section-{{ section.id }} .wpbingo-section--video .button-{{forloop.index}}{
+							margin:{{ block.settings.margin }};
+							text-align:{{ block.settings.align }};
+						}
+						#shopify-section-{{ section.id }} .wpbingo-section--video .button-{{forloop.index}} a{
+							font-size:{{ block.settings.font_size }}px;
+							line-height:{{ block.settings.line_height }}px;
+							font-weight:{{ block.settings.font_weight }};
+							letter-spacing:{{ block.settings.letter_spacing }}px;
+							color:{{ block.settings.color }};
+							background:{{ block.settings.background }};
+							padding:{{ block.settings.padding }};
+							overflow:hidden;
+							{%- if block.settings.border -%}
+								border:{{ block.settings.border_width }}px solid {{ block.settings.border_color }};
+								border-radius:{{ block.settings.border_radius }};
+							{%- endif -%}
+						}
+						#shopify-section-{{ section.id }} .wpbingo-section--video .button-{{forloop.index}} a:before{
+							background:{{ block.settings.background_hover }};
+						}
+						#shopify-section-{{ section.id }} .wpbingo-section--video .button-{{forloop.index}} a:hover{
+							color:{{ block.settings.color_hover }};
+							{%- if block.settings.border -%}
+								border-color:{{ block.settings.border_color_hover }};
+							{%- endif -%}
+						}
+			{%- endcase -%}
+		{%- endfor -%}
+		@media (max-width:767px){
+			{%- for block in section.blocks -%}
+				{%- case block.type -%}
+					{%- when 'title' -%}
+						#shopify-section-{{ section.id }} .wpbingo-section--video .heading-{{forloop.index}}{
+							font-size:{{ block.settings.font_size_mobi }}px;
+							line-height:{{ block.settings.line_height_mobi }}px;
+							letter-spacing:{{ block.settings.letter_spacing_mobi }}px;
+							margin:{{ block.settings.margin_mobi }};
+							color:{{ block.settings.color_mobi }};
+							text-align:{{ block.settings.align_mobi }};
+						}
+					{%- when 'button' -%}
+						#shopify-section-{{ section.id }} .wpbingo-section--video .button-{{forloop.index}}{
+							margin:{{ block.settings.margin_mobi }};
+							text-align:{{ block.settings.align_mobi }};
+						}
+						#shopify-section-{{ section.id }} .wpbingo-section--video .button-{{forloop.index}} a{
+							font-size:{{ block.settings.font_size_mobi }}px;
+							line-height:{{ block.settings.line_height_mobi }}px;
+							letter-spacing:{{ block.settings.letter_spacing_mobi }}px;
+							padding:{{ block.settings.padding_mobi }};
+							color:{{ block.settings.color_mobi }};
+							background:{{ block.settings.background_mobi }};
+							{%- if block.settings.border_mobi -%}
+								border:{{ block.settings.border_width_mobi }}px solid {{ block.settings.border_color_mobi }};
+								border-radius:{{ block.settings.border_radius_mobi }};
+							{%- endif -%}
+						}
+						#shopify-section-{{ section.id }} .wpbingo-section--video .button-{{forloop.index}} a:before{
+							background:{{ block.settings.background_hover_mobi }};
+						}
+						#shopify-section-{{ section.id }} .wpbingo-section--video .button-{{forloop.index}} a:hover{
+							color:{{ block.settings.color_hover_mobi }};
+							{%- if block.settings.border -%}
+								border-color:{{ block.settings.border_color_hover_mobi }};
+							{%- endif -%}
+						}
+				{%- endcase -%}
+			{%- endfor -%}
+		}
+	{%- endif -%}
+{%- endstyle -%}
+{%- if section.settings.hide_if_no_video and section.settings.uploaded_video == blank -%}
+    {%- comment -%}Hide entire section if checkbox is checked and no uploaded video{%- endcomment -%}
+{%- else -%}
+<section class="wpbingo-section wpbingo-section--video wpbingo-section--{{ section.id }} overflow-hidden{% if section.settings.full_height %} full-height{% endif %}">
+	<div class="{{ container }}" {{ max_width }}>
+	{%- assign image 		= 	section.settings.image -%}
+        {%- if image != blank or section.settings.video_url != blank or section.settings.uploaded_video != blank -%}
+		<div class="wpbingo-section__inner">
+			<div class="wpbingo-section__content">
+				<div class="section__content">
+					<div class="content">
+						{%- for block in section.blocks -%}
+							{%- case block.type -%}
+								{%- when 'title' -%}
+									{%- unless block.settings.title == blank -%}
+										<div class="wpbingo-title heading-{{forloop.index}}">
+											{{ block.settings.title }}
+										</div>
+									{%- endunless -%}
+								{%- when 'button' -%}
+									{%- unless block.settings.title == blank -%}
+										<div class="wpbingo-button  button-{{forloop.index}}" >
+											<a href="{{ block.settings.button_link }}">{{ block.settings.title }}</a>
+										</div>
+									{%- endunless -%}
+							{%- endcase -%}
+						{%- endfor -%}
+					</div>
+				</div>
+				<div class="section__video">
+					<div class="banner-video">
+						<div class="bwp-image" >
+                            {%- if section.settings.uploaded_video != blank -%}
+                                {{ section.settings.uploaded_video | video_tag:
+                                    autoplay: true,
+                                    loop: true,
+                                    muted: true,
+                                    controls: false,
+                                    playsinline: true,
+                                    class: "featured-banner__img js-featured-video"
+                                }}
+                                {%- if section.settings.enable_overlay -%}
+                                    <div class="video-overlay" style="background-color: #000; opacity: {{ section.settings.overlay_opacity | divided_by: 100.0 }};"></div>
+                                {%- endif -%}
+                            {%- else -%}
+                                {%- assign image = section.settings.image -%}
+                                {%- if image -%}
+                                    {% include 'img-global' with image: image, class: "featured-banner__img", effect: "fade-in" %}
+                                {%- else -%}
+                                    <img class="lazyload fade-in" src="https://placehold.jp/1920x720.png" width="1920" height="720" />
+                                {%- endif -%}
+                                {%- if section.settings.enable_overlay -%}
+                                    <div class="video-overlay" style="background-color: #000; opacity: {{ section.settings.overlay_opacity | divided_by: 100.0 }};"></div>
+                                {%- endif -%}
+                                <div class="button-video{% if section.settings.play_icon != blank %} has-icon{% endif %}">
+                                    {%- if section.settings.play_icon != blank -%}
+                                        <img src="{{ section.settings.play_icon | img_url: 'master' }}" alt="{{ section.settings.title_button }}" class="play-icon-image" />
+                                    {%- else -%}
+                                        {{ section.settings.title_button }}
+                                    {%- endif -%}
+                                </div>
+                            {%- endif -%}
+						</div>
+					</div>
+                    {%- comment -%} Only render video wrapper (modal) if we are NOT using uploaded_video (i.e. using external URL) {%- endcomment -%}
+                    {%- if section.settings.uploaded_video == blank -%}
+					<div class="video-wrapper">
+						<div class="close-video close-full"></div>
+						<div class="video-iframe">
+							<div class="close-video close-button"></div>
+							{% assign video_url = section.settings.video_url %}
+
+							{%- if video_url contains "youtu.be" -%}
+							{% assign video_id = video_url | split: '/' | last %}
+							{% assign embed_url = "https://www.youtube.com/embed/" | append: video_id %}
+							{%- elsif video_url contains "watch?v=" -%}
+							{% assign video_id = video_url | split: 'v=' | last | split: '&' | first %}
+							{% assign embed_url = "https://www.youtube.com/embed/" | append: video_id %}
+							{%- elsif video_url contains "vimeo.com" -%}
+							{% assign video_id = video_url | split: '/' | last %}
+							{% assign embed_url = "https://player.vimeo.com/video/" | append: video_id %}
+							{%- else -%}
+							{% assign embed_url = video_url %}
+							{%- endif -%}
+
+                            <iframe 
+                            src="{{ embed_url }}" 
+                            width="850" 
+                            height="480" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                            </iframe>
+						</div>
+					</div>
+                    {%- endif -%}
+				</div>
+			</div>
+		</div>
+        {%- endif -%}
+	</div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+	"name": "Video",
+	"class": "wpbingo-framework",
+	"settings": [
+		{
+			"type": "header",
+			"content": "Layout settings"
+		},
+		{
+			"type": "text",
+			"id": "max_width",
+			"label": "Width container",
+			"info": "Default: 1440px"
+		},
+		{
+			"type": "checkbox",
+			"id": "fullwidth",
+			"label": "Fullwidth"
+		},
+        {
+            "type": "checkbox",
+            "id": "full_height",
+            "label": "Full Screen Height",
+            "default": false
+        },
+        {
+            "type": "checkbox",
+            "id": "hide_if_no_video",
+            "label": "Hide section if no uploaded video",
+            "default": false,
+            "info": "When checked, the entire section will be hidden if there's no uploaded video file"
+        },
+		{
+			"type": "text",
+			"id": "padding",
+			"label": "Padding",
+			"placeholder": "0px 0px 0px 0px",
+			"info":"Screen: desktop | 1200px | 991px | 767px"
+		},
+		{
+			"type": "text",
+			"id": "margin",
+			"label": "Margin",
+			"placeholder": "0px 0px 0px 0px",
+			"info":"Screen: desktop | 1200px | 991px | 767px"
+		},
+		{
+			"type": "header",
+			"content": "General Settings"
+		},
+		{
+			"type": "image_picker",
+			"id": "image",
+			"label": "Banner video"
+		},
+        {
+            "type": "checkbox",
+            "id": "enable_overlay",
+            "label": "Enable Black Overlay",
+            "default": false
+        },
+        {
+            "type": "range",
+            "id": "overlay_opacity",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "%",
+            "label": "Overlay Opacity",
+            "default": 30
+        },
+		{
+			"type": "text",
+			"id": "video_url",
+			"label": "Video link"
+		},
+		{
+			"type": "textarea",
+			"id": "title_button",
+			"label": "Play Text",
+			"default": "Play"
+		},
+        {
+            "type": "image_picker",
+            "id": "play_icon",
+            "label": "Play Icon Image"
+        },
+		{
+			"type": "video",
+			"id": "uploaded_video",
+			"label": "Upload Video (MP4)"
+		}
+	],
+	"blocks": [
+		{
+			"type": "@app"
+		},
+		{
+			"type": "title",
+			"name": "Text",
+			"settings": [
+				{
+					"type": "textarea",
+					"id": "title",
+					"label": "Heading",
+					"default": "Heading"
+				},
+				{
+					"type": "text",
+					"id": "font",
+					"label": "Font family"
+				},
+				{
+					"type": "color",
+					"id": "color",
+					"label": "color",
+					"default": "#000"
+				},
+				{
+					"type": "number",
+					"id": "font_size",
+					"label": "Font size",
+					"default": 30,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "line_height",
+					"label": "Line height",
+					"default": 35,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "letter_spacing",
+					"label": "Letter spacing",
+					"default": 0,
+					"info": "px"
+				},
+				{
+					"type": "text",
+					"id": "font_weight",
+					"label": "Font Weight",
+					"default": "500"
+				},
+				{
+					"type": "text",
+					"id": "margin",
+					"label": "Margin",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "select",
+					"id": "align",
+					"label": "Text align",
+					"options": [
+						{
+							"value": "left",
+							"label": "Left"
+						},
+						{
+							"value": "right",
+							"label": "Right"
+						},
+						{
+							"value": "center",
+							"label": "Center"
+						}
+					],
+					"default": "left"
+				},
+				{
+					"type": "header",
+					"content": "===== Mobile =====",
+					"info": "screen < 767px"
+				},
+				{
+					"type": "color",
+					"id": "color_mobi",
+					"label": "color",
+					"default": "#000"
+				},
+				{
+					"type": "number",
+					"id": "font_size_mobi",
+					"label": "Font size",
+					"default": 20,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "line_height_mobi",
+					"label": "Line height",
+					"default": 20,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "letter_spacing_mobi",
+					"label": "Letter spacing",
+					"default": 0,
+					"info": "px"
+				},
+				{
+					"type": "text",
+					"id": "margin_mobi",
+					"label": "Margin",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "select",
+					"id": "align_mobi",
+					"label": "Text align",
+					"options": [
+						{
+							"value": "left",
+							"label": "Left"
+						},
+						{
+							"value": "right",
+							"label": "Right"
+						},
+						{
+							"value": "center",
+							"label": "Center"
+						}
+					],
+					"default": "left"
+				}
+			]
+		},
+		{
+			"type": "button",
+			"name": "Button",
+			"settings": [
+				{
+					"type": "text",
+					"id": "title",
+					"label": "Label",
+					"default": "Shop now"
+				},
+				{
+					"type": "url",
+					"id": "button_link",
+					"label": "Url button"
+				},
+				{
+					"type": "checkbox",
+					"id": "border",
+					"label": "Turn on border",
+					"default": false
+				},
+				{
+					"type": "text",
+					"id": "border_radius",
+					"label": "Border radius",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "number",
+					"id": "border_width",
+					"label": "Border width",
+					"default": 0
+				},
+				{
+					"type": "header",
+					"content": "Color Default"
+				},
+				{
+					"type": "color",
+					"id": "color",
+					"label": "color",
+					"default": "#fff"
+				},
+				{
+					"type": "color",
+					"id": "background",
+					"label": "Background",
+					"default": "#ed5d43"
+				},
+				{
+					"type": "color",
+					"id": "border_color",
+					"label": "Border color",
+					"default": "#fff"
+				},
+				{
+					"type": "header",
+					"content": "Color Hover"
+				},
+				{
+					"type": "color",
+					"id": "color_hover",
+					"label": "Color hover",
+					"default": "#fff"
+				},
+				{
+					"type": "color",
+					"id": "background_hover",
+					"label": "Background Hover",
+					"default": "#ed5d43"
+				},
+				{
+					"type": "color",
+					"id": "border_color_hover",
+					"label": "Border color hover",
+					"default": "#fff"
+				},
+				{
+					"type": "number",
+					"id": "font_size",
+					"label": "Font size",
+					"default": 14,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "line_height",
+					"label": "Line height",
+					"default": 20,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "letter_spacing",
+					"label": "Letter spacing",
+					"default": 0,
+					"info": "px"
+				},
+				{
+					"type": "text",
+					"id": "font_weight",
+					"label": "Font Weight",
+					"default": "500"
+				},
+				{
+					"type": "text",
+					"id": "padding",
+					"label": "Padding",
+					"default": "10px 20px 10px 20px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "text",
+					"id": "margin",
+					"label": "Margin",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "select",
+					"id": "align",
+					"label": "Text align",
+					"options": [
+						{
+							"value": "left",
+							"label": "Left"
+						},
+						{
+							"value": "right",
+							"label": "Right"
+						},
+						{
+							"value": "center",
+							"label": "Center"
+						}
+					],
+					"default": "left"
+				},
+				{
+					"type": "header",
+					"content": "==== Mobile ====",
+					"info": "screen < 767px"
+				},
+				{
+					"type": "number",
+					"id": "font_size_mobi",
+					"label": "Font size",
+					"default": 14,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "line_height_mobi",
+					"label": "Line height",
+					"default": 20,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "letter_spacing_mobi",
+					"label": "Letter spacing",
+					"default": 0,
+					"info": "px"
+				},
+				{
+					"type": "checkbox",
+					"id": "border_mobi",
+					"label": "Turn on border",
+					"default": false
+				},
+				{
+					"type": "text",
+					"id": "border_radius_mobi",
+					"label": "Border radius",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "number",
+					"id": "border_width_mobi",
+					"label": "Border width",
+					"default": 0
+				},
+				{
+					"type": "header",
+					"content": "Color Default"
+				},
+				{
+					"type": "color",
+					"id": "color_mobi",
+					"label": "color",
+					"default": "#fff"
+				},
+				{
+					"type": "color",
+					"id": "background_mobi",
+					"label": "Background",
+					"default": "#ed5d43"
+				},
+				{
+					"type": "color",
+					"id": "border_color_mobi",
+					"label": "Border color",
+					"default": "#fff"
+				},
+				{
+					"type": "header",
+					"content": "Color Hover"
+				},
+				{
+					"type": "color",
+					"id": "color_hover_mobi",
+					"label": "Color hover",
+					"default": "#fff"
+				},
+				{
+					"type": "color",
+					"id": "background_hover_mobi",
+					"label": "Background Hover",
+					"default": "#ed5d43"
+				},
+				{
+					"type": "color",
+					"id": "border_color_hover_mobi",
+					"label": "Border color hover",
+					"default": "#fff"
+				},
+				{
+					"type": "text",
+					"id": "padding_mobi",
+					"label": "Padding",
+					"default": "10px 20px 10px 20px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "text",
+					"id": "margin_mobi",
+					"label": "Margin",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "select",
+					"id": "align_mobi",
+					"label": "Text align",
+					"options": [
+						{
+							"value": "left",
+							"label": "Left"
+						},
+						{
+							"value": "right",
+							"label": "Right"
+						},
+						{
+							"value": "center",
+							"label": "Center"
+						}
+					],
+					"default": "left"
+				}
+			]
+		}
+	],
+	"presets": [
+		{
+			"name": "Video",
+			"category": "7. Video"
+		}
+	]
+}
+{% endschema %}
+
+<style>
+    .section__video .featured-banner__img{
+        width: 100%;
+        height: auto;
+    }
+    .wpbingo-section--video.full-height .featured-banner__img {
+        height: 100vh;
+        object-fit: cover;
+    }
+    .wpbingo-section--video.full-height .wpbingo-section__inner,
+    .wpbingo-section--video.full-height .wpbingo-section__content,
+    .wpbingo-section--video.full-height .section__video,
+    .wpbingo-section--video.full-height .banner-video,
+    .wpbingo-section--video.full-height .bwp-image {
+        height: 100%;
+    }
+    .wpbingo-section--video .bwp-image {
+        position: relative;
+    }
+    .wpbingo-section--video .video-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        pointer-events: none;
+    }
+    .wpbingo-section--video .play-icon-image {
+        max-width: 100px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+    .wpbingo-section--video .button-video {
+        z-index: 2;
+    }
+	/* Uploaded video styling */
+.video-iframe video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Full height support */
+.wpbingo-section--video.full-height .video-iframe video {
+  height: 100vh;
+}
+
+@media (max-width: 700px){
+.wpbingo-section--video .play-icon-image {
+        width:100%
+    }
+	 .wpbingo-section--video.full-height .featured-banner__img {
+        height: 70vh;
+    }
+}
+</style>
+
+<style>
+/* Add this to your CSS */
+.wpbingo-section--video .video-control-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    color: #fff;
+    cursor: pointer;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.wpbingo-section--video video.paused ~ .video-control-btn .icon-play,
+.wpbingo-section--video video[data-paused="true"] ~ .video-control-btn .icon-play {
+    display: block;
+}
+
+.wpbingo-section--video .video-control-btn svg {
+    width: 100px;
+    height: 100px;
+}
+
+.wpbingo-section--video .banner-video:hover .video-control-btn {
+    opacity: 1;
+}
+
+.wpbingo-section--video .video-overlay {
+    pointer-events: none; 
+    z-index: 2;
+}
+
+.wpbingo-section--video .video-control-btn {
+    z-index: 3;
+}
+</style>

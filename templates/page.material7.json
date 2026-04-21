@@ -1,0 +1,398 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "settings": {
+        "enable": true,
+        "bgimage": true,
+        "image": "shopify:\/\/shop_images\/bg-breadcrumb_2d6b0309-5c33-4c5e-b6ce-76160d129203.webp",
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "center"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "enable": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_text_section_W7B99G": {
+      "type": "image-text-section",
+      "name": "Image and Text Section",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/GG-ITALIA-CARE-guides.jpg",
+        "full_width": true,
+        "image_width": 50,
+        "image_position": "right",
+        "heading": "CARE GUIDE",
+        "text": "<p><strong>Outdoor Furniture Materials and Maintenance<\/strong><\/p><p>Our outdoor furniture is characterised by great design, high quality materials and handcrafted solid construction. The furniture is built both to be lived in and to last and deserves to be looked after.<\/p><p>The beauty of the current generation of outdoor furniture is that the materials used generally require minimal maintenance so you can spend your time relaxing with a book, soaking up the sun or entertaining friends and family.<\/p><p>Below we detail the materials used in our outdoor furniture range and the best way to care for them.<\/p>",
+        "link": "",
+        "link_text": "READ MORE"
+      }
+    },
+    "featured_image_with_text_RCEXP8": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_iQggDq": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "color_title": "#000000",
+            "font_size_title": 32,
+            "line_height_title": 28,
+            "letter_spacing_title": 0,
+            "font_weight_title": "200",
+            "margin_title": "0px 0px 40px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 24,
+            "margin_desc": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 30,
+            "line_height_title_mobi": 40,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 25,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_iQggDq"
+      ],
+      "disabled": true,
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "content_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "right",
+        "padding": "",
+        "margin": "50px 0 |50px 0 |50px 0 | 30px 0",
+        "title": "CARE GUIDE",
+        "desc": "<p><strong>Outdoor Furniture Materials and Maintenance<\/strong><\/p><p>Our outdoor furniture is characterised by great design, high quality materials and handcrafted solid construction. The furniture is built both to be lived in and to last and deserves to be looked after.<\/p><p>The beauty of the current generation of outdoor furniture is that the materials used generally require minimal maintenance so you can spend your time relaxing with a book, soaking up the sun or entertaining friends and family.<\/p><p>Below we detail the materials used in our outdoor furniture range and the best way to care for them.<\/p>",
+        "content_font_weight": "300",
+        "button": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/Untitled_design_57710f1a-c63b-4b45-828c-ca3f1dc47808.jpg"
+      }
+    },
+    "rich_text_iMbnYp": {
+      "type": "rich-text",
+      "name": "Rich Text Only",
+      "settings": {
+        "container_width": "1200px",
+        "container_padding": "20px",
+        "heading": "SYNTHETIC WEAVE",
+        "heading_font_size": "30px",
+        "heading_font_weight": "300",
+        "heading_line_height": "1.2",
+        "heading_letter_spacing": "0",
+        "heading_color": "#000000",
+        "heading_padding": "10px 0",
+        "heading_alignment": "left",
+        "content": "<h4><\/h4><p>Synthetic fibers are used by the leading outdoor furniture brands worldwide for manufacturing quality outdoor furniture.  Natural rattan by contrast, although very strong and durable, does not survive well in outdoor settings. Natural rattan is very susceptible to moisture and ultra violet light.  Even with protective finishes it deteriorates relatively quickly in the outdoor elements.<\/p><p>We use Viro® synthetic fibers for our outdoor range. Viro® is 100% HDPE (High Density Polyethylene) which means that it is non-toxic and 100% recyclable. Viro® is used by top global designers and furniture makers throughout the world for their outdoor furniture applications and is regarded as one of the top 3 high end fiber brands. HDPE is a more closely packed structure than Low Density Polyethylene (“LDPE”) and consequently has a higher density and strength as well as excellent chemical resistance properties.<\/p><p>The key characteristics of the HDPE synthetic weave are:<\/p><ul><li>UV Resistant<\/li><li>Resistant to chlorine, salt, suntan creams and oils<\/li><li>Colour-fast and will not fade<\/li><li>Weatherproof, will not stain from water or dirt and is not vulnerable to rot, mould or mildew<\/li><li>Extremely durable, will not warp or crack<\/li><li>Ease of maintenance<\/li><li>100% recyclable<\/li><\/ul><p><strong>CARE<\/strong><\/p><p>Clean with a soft brush and warm mild soapy water to remove any dust and dirt and then rinse with clean cold water from a bucket or garden hose. Take care not to damage the fiber with sharp objects.<\/p><p>We recommend you do not use water blasters or other pressure washers.<\/p>",
+        "content_font_size": "16px",
+        "content_font_weight": "300",
+        "content_line_height": "1.5",
+        "content_letter_spacing": "0px",
+        "content_color": "#333333",
+        "content_alignment": "left",
+        "content_padding": "10px 0"
+      }
+    },
+    "featured_background_image_ye3CEg": {
+      "type": "featured-background-image",
+      "blocks": {
+        "title_6AcHzh": {
+          "type": "title",
+          "settings": {
+            "title": "",
+            "color": "#000000",
+            "font_size": 30,
+            "line_height": 35,
+            "letter_spacing": 0,
+            "font_weight": "300",
+            "margin": "0px 0px 0px 0px",
+            "align": "left",
+            "color_mobi": "#000000",
+            "font_size_mobi": 20,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "left"
+          }
+        }
+      },
+      "block_order": [
+        "title_6AcHzh"
+      ],
+      "name": "Background Image",
+      "settings": {
+        "max_width": "",
+        "fullwidth": true,
+        "bg_color": "rgba(0,0,0,0)",
+        "padding": "300px 0",
+        "margin": "30px 0 80px 0",
+        "bg_image": "shopify:\/\/shop_images\/luxury-outdoor-furniture-villa-marbella.jpg",
+        "width_bg": "full",
+        "border_radius": "0px 0px 0px 0px",
+        "padding_bg": "",
+        "background_fixed": false,
+        "background_size": "cover",
+        "background_pos": "center center",
+        "align_content": "left",
+        "show_overlay": false,
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_bBnjFN": {
+      "type": "rich-text",
+      "name": "Rich Text Only",
+      "settings": {
+        "container_width": "1200px",
+        "container_padding": "20px",
+        "heading": "",
+        "heading_font_size": "32px",
+        "heading_font_weight": "700",
+        "heading_line_height": "1.2",
+        "heading_letter_spacing": "0px",
+        "heading_color": "#000000",
+        "heading_padding": "10px 0",
+        "heading_alignment": "left",
+        "content": "<p><strong>ROPE<\/strong><\/p><p>Our collection of outdoor ropes is made with solution dyed Italian yarn using special UV protector and antioxidants with a patented spinning process.<\/p><p>The ropes resist sunlight, saltness, chlorine, acid, sunscreen cream, abrasion, sweat and stains for many years.<\/p><p>All our braids are composed of special high tenacity yarn that maintains the textile strength for many years.<\/p><p>– 100% resistance to mould and bacteria<\/p><p>– Excellent UV resistance for all braids: EN ISO 105 B 02 “light resistance”: graded 7 (Max. 8 blue scale) EN ISO 105 B 04 “weather resistance”: graded 4 (Max. 5 grey scale)<\/p><p>– Excellent results to dry and wet friction tests: EN ISO 105-X12 graded 4-5 (Max. 5)<\/p><p>– Resistance to liquid stains including sunscreen cream: EN ISO 12720 graded ⅘ (Max. 5)<\/p><p><strong>Care<\/strong><\/p><p>To prevent overall soil, frequent vacuuming or light brushing to remove dust is recommended. Most dirt and stains can be cleaned if they are promptly treated. The rope can be hand washed at low temperature (&lt;90°F \/ 30°C) with lukewarm water using a mild soap.<\/p><p><strong>Stain Removal<\/strong><\/p><p><strong>Non-greasy marks: <\/strong><\/p><p>Warm water spot clean with half a spoonful of any standard washing powder in a cup of hot water. Blot the stain with a cloth or a sponge dampened with this solution, working inwards from the outside of the stain. Do not rub it. Once the spot is removed, sprinkle the area with clean water to remove possible traces of powder. Do not use stain removers. If using a chlorine-rich cleaner, do not leave it to dry in direct sunlight. <\/p><p><strong>Oil or grease spots: <\/strong><\/p><p>Butter, oil, lipstick and the like must be removed with acetone. Once the mark has been removed, apply a solution of washing powder to the fabric and rinse it off with clean water exactly as for stains that are soluble in water (see above).<\/p>",
+        "content_font_size": "16px",
+        "content_font_weight": "300",
+        "content_line_height": "1.5",
+        "content_letter_spacing": "0px",
+        "content_color": "#333333",
+        "content_alignment": "left",
+        "content_padding": "10px 0"
+      }
+    },
+    "featured_image_with_text_GynEFQ": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_YUFL3f": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "color_title": "#000000",
+            "font_size_title": 32,
+            "line_height_title": 40,
+            "letter_spacing_title": 0,
+            "font_weight_title": "200",
+            "margin_title": "0px 0px 40px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 24,
+            "margin_desc": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 30,
+            "line_height_title_mobi": 40,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 25,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_YUFL3f"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "content_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "right",
+        "padding": "",
+        "margin": "80px 0 |50px 0 |50px 0 | 30px 0",
+        "title": "TEAK",
+        "desc": "<p>We use certified plantation teak from Indonesia. Teak is the premium natural material for outdoor furniture as it is an extremely durable hard wood. It requires very little care to preserve its good looks and integrity over decades of use.<\/p><p>It requires no special treatment or coating to extend its long life as the natural oils below the surface are sufficient to protect it from the elements.<\/p><p>However customer preferences differ in relation to the natural silvering of the wood so in this regard there are some choices for the proper care of its appearance<\/p>",
+        "content_font_weight": "300",
+        "button": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/teak-luxury-outdoor-furniture.jpg"
+      }
+    },
+    "rich_text_bVqzrx": {
+      "type": "rich-text",
+      "name": "Rich Text Only",
+      "settings": {
+        "container_width": "1200px",
+        "container_padding": "20px",
+        "heading": "",
+        "heading_font_size": "32px",
+        "heading_font_weight": "700",
+        "heading_line_height": "1.2",
+        "heading_letter_spacing": "0px",
+        "heading_color": "#000000",
+        "heading_padding": "10px 0",
+        "heading_alignment": "left",
+        "content": "<p><strong>SILVERING<\/strong><\/p><p>New teak furniture often has a slight surface sheen from the naturally occurring oil in the wood. This surface oil will wash away once the furniture has been outdoors for a short period of time. We recommend that all new teak furniture be wiped down after unpacking to remove any dust particles left over from the manufacturing process prior to placing cushions or fabrics directly on it.<\/p><p>Teak will naturally age to a handsome silver grey colour. This silvering process will be evident after a few months and generally takes between six and twelve months to fully weather depending on the local conditions. Water spots or other discolouration may occur early in the weathering process and some small cracks may also develop in the woods surface. This is all part of the natural weathering process and such effects will soon blend into the surrounding surface of the wood. The slight separation of the grain has no effect on the strength and longevity of the furniture and it will return to its original smooth feel after the initial weathering process. The oils and resins that remain inside the teak give it its lasting durability.<\/p><p><strong>Oils and Cleaners<\/strong><\/p><p>If you prefer your furniture to retain its original golden honey palette we recommend that on delivery you consider using a quality teak sealer such as the products which are applied to teak in marine environments. If your furniture has already faded in colour a teak cleaner can be applied prior to sealing in order to restore the original colour. Where the furniture has been outdoors for some period of time and is very faded a light sanding will also aid in reviving the colour prior to sealing. Depending on the conditions, the cleaning and sealing process should be applied once a year.<\/p><p>There are many commercial teak oils and stains available but we generally advise against using oils as they do not have the longevity of the cleaning and sealing process and need to be regularly applied to achieve the desired result. They may also be damaging to the natural oils in the teak. Oiled teak may also be more susceptible to mildew and irregular colouring as it weathers. Paint or varnish or other similar products should be avoided as they tend to crack and flake from the surface as they are not suited to being applied to teak.<\/p><p><strong>Care<\/strong><\/p><p>Clean with a soft bristle brush and warm mild soapy water. The cleaning will assist in returning the teak to a smooth finish. Tough stains or any mildew that resist the soapy water can be dealt with by adding one part household bleach to two parts mild soapy water (be careful with the bleach solution around fabrics). Remember to rinse well with cold water after washing and wipe the surface dry with a soft cloth or towel. DO NOT use water blasters or other pressure washers as they can scour and roughen the surface of the teak. An annual cleaning once weathered should suffice to keep the teak in good order in most environments.  As already noted commercial teak cleaners are available if required for teak that has not been cleaned for some period and has become blackened or dark grey.<\/p>",
+        "content_font_size": "16px",
+        "content_font_weight": "300",
+        "content_line_height": "1.5",
+        "content_letter_spacing": "0px",
+        "content_color": "#333333",
+        "content_alignment": "left",
+        "content_padding": "10px 0"
+      }
+    },
+    "featured_image_with_text_VVhmp3": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_pmrAjB": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "color_title": "#000000",
+            "font_size_title": 32,
+            "line_height_title": 40,
+            "letter_spacing_title": 0,
+            "font_weight_title": "200",
+            "margin_title": "0px 0px 40px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 24,
+            "margin_desc": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 30,
+            "line_height_title_mobi": 40,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 25,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_pmrAjB"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "content_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "right",
+        "padding": "",
+        "margin": "80px 0 |50px 0 |50px 0 | 30px 0",
+        "title": "ALUMINIUM",
+        "desc": "<p>Powder coated aluminium is both highly weather resistant and lightweight making it perfect for outdoor use.<\/p><p>Aluminium reacts with oxygen in the air to form a layer of oxide which although extremely thin provides excellent corrosion protection. Importantly the oxide layer is self-repairing if damaged.<\/p><p>Our furniture range features strong 1.8mm Aluminium tube framing that is high-density welded and reinforced providing added strength and longevity. Aluminium has zero toxicity.<\/p>",
+        "content_font_weight": "300",
+        "button": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/aluminium-frame-outdoor-furniture.jpg"
+      }
+    },
+    "rich_text_gA6Nmx": {
+      "type": "rich-text",
+      "name": "Rich Text Only",
+      "settings": {
+        "container_width": "1200px",
+        "container_padding": "20px",
+        "heading": "",
+        "heading_font_size": "32px",
+        "heading_font_weight": "700",
+        "heading_line_height": "1.2",
+        "heading_letter_spacing": "0px",
+        "heading_color": "#000000",
+        "heading_padding": "",
+        "heading_alignment": "left",
+        "content": "<p><strong>Care<\/strong><\/p><p>Remove any surface dirt and dust with a soft brush or cloth. Use mild soapy water and a soft brush or sponge to keep the Aluminium clean.  Avoid using anything that will scratch the surface. Rinse thoroughly with clean water and dry with a soft cloth or towel.<\/p><p>Commercial aluminium cleaners are available but please read the instructions carefully to ensure they are fit for purpose.<\/p><p><strong>Fabric Care<\/strong><\/p><p>Summer sunlight varies but if it is extremely harsh, the sun’s UV rays will affect the colour of fabrics. Whenever possible, we recommend that you limit the amount of direct sunlight on your fabrics to minimise the amount of fading and also that you move and rotate cushions so they get equal exposure as much as possible.<\/p><p>Our Outdoor fabrics with inserts for cushions are designed for furniture that will be completely out in the weather. . We use Urecel Quick Dry Foam in our seat cushions which allows them to dry rapidly and fresh air to circulate freely. However, we advise you allow them to dry thoroughly if the cushions become saturated with water to prohibit the growth of common moulds and fungus.<\/p><p>Brush off dirt before it becomes embedded in the fabrics. Wipe up spills as soon as they occur and spot clean soon after stains occur.<\/p><p>We recommend the following cleaning & care instructions:<\/p><p>General or light cleaning<\/p><ol><li>Brush off any loose dirt.<\/li><li>Prepare a cleaning solution of approximately 1\/4 cup mild detergent (or dishwashing liquid) per 4 litres of lukewarm water.<\/li><li>Use a sponge or a soft bristle brush to clean.<\/li><li>Allow cleaning solution to soak into fabric.<\/li><li>Rinse thoroughly with clean water to remove all detergent residues.<\/li><li>Allow fabric to air dry.<\/li><\/ol><p><strong>Spot cleaning<\/strong><\/p><ol><li>Apply a light mist of mild detergent and water using a spray bottle.<\/li><li>Work the solution into the stain by lightly scrubbing the area with a sponge or very soft bristle brush.<\/li><li>Rinse thoroughly to remove all detergent residues.<\/li><li>Blot excess moisture with a clean, soft towel or sponge.<\/li><li>Wet-vacuum or blot excess water.<\/li><li>Repeat steps 3, 4 and 5 until all detergent residue is removed.<\/li><li>Air dry.<\/li><\/ol><p><strong>For removable covers<\/strong><\/p><p>Hand washing<\/p><ol><li>Soak fabric in a solution of 1\/4 cup mild detergent per 4 litres of lukewarm water.<\/li><li>Use a sponge or a soft bristle brush as necessary.<\/li><li>Rinse thoroughly to remove all detergent residues.<\/li><li>Air dry.<\/li><\/ol><p><strong>Machine Washing<\/strong><\/p><p>Machine wash in cold water (after first checking that the fabrics can be machined washed). Depending on wash load size, use normal amounts of mild laundry detergent and add approximately 1 cup of bleach. Allow fabric to air dry.<\/p><p>Heavy cleaning for stubborn stains and mildew<\/p><p>Mildew may grow on dirt and other foreign substances that are not removed from the fabric. To clean mildew, or other stubborn stains:<\/p><ol><li>Prepare a solution of 1 cup of bleach and 1\/4 cup of mild detergent per gallon of clean water.<\/li><li>Spray on entire area and allow to soak into the fabric for up to 15 minutes.<\/li><li>Remove stain with a sponge, clean towel or very soft bristle brush.<\/li><li>Rinse thoroughly to remove all detergent residues.<\/li><li>Allow fabric to air dry.<\/li><li>If stain and\/or mildew are severe, bleach quantities may be increased slightly.<\/li><\/ol><p><strong>Re-treating the fabric for ease of cleaning<\/strong><\/p><p>Outdoor fabrics have a special finish that enhances water repellence. The finish is designed to last for several years of normal use, but it may be advisable to refresh this finish after a thorough cleaning or extended use. There are many commercial fabric guards available on the market but ensure you always test before use and read the manufacturer’s instructions carefully prior to applying.<\/p><p><strong>Protection Covers<\/strong><\/p><p>We can offer you taylor-made protection covers for your outdoor furniture.<\/p><p>The covers will extend the life of your furniture, protect it from getting soiled and will keep it pristine.<\/p><p>Please note, that the protection covers are not designed to protect the furniture from mustiness and humidity.<\/p><p>Always make sure your cushions have dried thoroughly after exposure to rain.<\/p>",
+        "content_font_size": "16px",
+        "content_font_weight": "300",
+        "content_line_height": "1.5",
+        "content_letter_spacing": "0px",
+        "content_color": "#333333",
+        "content_alignment": "left",
+        "content_padding": "10px 0"
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "image_text_section_W7B99G",
+    "featured_image_with_text_RCEXP8",
+    "rich_text_iMbnYp",
+    "featured_background_image_ye3CEg",
+    "rich_text_bBnjFN",
+    "featured_image_with_text_GynEFQ",
+    "rich_text_bVqzrx",
+    "featured_image_with_text_VVhmp3",
+    "rich_text_gA6Nmx"
+  ]
+}

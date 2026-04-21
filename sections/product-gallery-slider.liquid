@@ -1,0 +1,325 @@
+<div class="product-gallery">
+    <!-- Main Slider -->fasdfadf
+    <div class="swiper mySwiper2">
+        <div class="swiper-wrapper">
+            {% for image in product.images %}
+                <div class="swiper-slide">
+                    <img src="{{ image | img_url: '1024x1024' }}" alt="{{ image.alt | escape }}" />
+                </div>
+            {% endfor %}
+        </div>
+
+    
+    </div>
+
+    <!-- Thumbnail Slider -->
+    <div class="thumbs-wrapper">
+        <div class="swiper-button-prev">
+            <svg width="20" height="36" viewBox="0 0 20 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18 34L2 18L18 2" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+
+        <div class="swiper mySwiperThumbs">
+            <div class="swiper-wrapper">
+                {% for image in product.images %}
+                    <div class="swiper-slide">
+                        <img src="{{ image | img_url: '200x200' }}" alt="{{ image.alt | escape }}" />
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <div class="swiper-button-next">
+            <svg width="20" height="36" viewBox="0 0 20 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 34L18 18L2 2" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+    </div>
+</div>
+
+<style>
+    .product-gallery {
+        width: 100%;
+        max-width: {{ section.settings.gallery_width }};
+        margin: 0 auto;
+        position: relative;
+    }
+.product-gallery .mySwiper2{
+    background: red !important;
+}
+    .mySwiper2 {
+        width: 100%;
+        height: {{ section.settings.main_height }};
+        border-radius: 10px;
+        overflow: hidden;
+        background: transparent !important ;
+        margin-bottom: 15px;
+        position: relative;
+    }
+
+    .mySwiper2 img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .mySwiper2 .swiper-button-prev-main,
+    .mySwiper2 .swiper-button-next-main {
+        background: rgba(0, 0, 0, 0.5);
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        margin-top: -30px;
+    }
+
+    .mySwiper2 .swiper-button-prev-main {
+        left: 20px;
+    }
+
+    .mySwiper2 .swiper-button-next-main {
+        right: 20px;
+    }
+
+    .mySwiper2 .swiper-button-prev-main svg,
+    .mySwiper2 .swiper-button-next-main svg {
+        width: 24px;
+        height: 43px;
+    }
+
+    .mySwiper2 .swiper-button-prev-main:hover,
+    .mySwiper2 .swiper-button-next-main:hover {
+        background: rgba(0, 0, 0, 0.8);
+        transform: scale(1.1);
+    }
+
+    .mySwiper2 .swiper-button-disabled {
+        opacity: 0.3;
+        cursor: auto;
+        pointer-events: none;
+    }
+
+    /* Remove default Swiper arrow content */
+    .mySwiper2 .swiper-button-prev-main::after,
+    .mySwiper2 .swiper-button-next-main::after {
+        content: none;
+    }
+
+    /* Thumbnails layout */
+    .thumbs-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 15px;
+        gap: 10px;
+        position: relative;
+    }
+
+    .mySwiperThumbs {
+        width: 300px;
+        height: 70px;
+    }
+
+    .mySwiperThumbs .swiper-slide {
+        opacity: 0.5;
+        border-radius: 6px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        background: #f4f4f4;
+        cursor: pointer;
+        border: 1px solid gray;
+    }
+
+    .mySwiperThumbs .swiper-slide-thumb-active {
+        opacity: 1;
+        border: 2px solid #333;
+    }
+
+    .mySwiperThumbs img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Thumbnail navigation arrows */
+    .thumbs-wrapper .swiper-button-prev,
+    .thumbs-wrapper .swiper-button-next {
+        background: rgba(255, 255, 255, 0.8);
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #888;
+        position: relative;
+        flex-shrink: 0;
+        margin-top: 0;
+        top: auto;
+        left: auto;
+        right: auto;
+        transition: all 0.3s ease;
+    }
+    .thumbs-wrapper .swiper-button-next{
+        right: 90px;
+    }
+    .thumbs-wrapper .swiper-button-prev{
+        left: 90px;
+    }
+    .thumbs-wrapper .swiper-button-prev svg,
+    .thumbs-wrapper .swiper-button-next svg {
+        width: 16px;
+        height: 29px;
+    }
+
+    .thumbs-wrapper .swiper-button-prev:hover,
+    .thumbs-wrapper .swiper-button-next:hover {
+        background: rgba(255, 255, 255, 1);
+        color: #333;
+    }
+
+    /* Remove default Swiper arrow content for thumbnails */
+    .thumbs-wrapper .swiper-button-prev::after,
+    .thumbs-wrapper .swiper-button-next::after {
+        content: none;
+    }
+
+    .thumbs-wrapper .swiper-button-disabled {
+        opacity: 0.35;
+        cursor: auto;
+        pointer-events: none;
+    }
+
+    @media (max-width: 768px) {
+        .thumbs-wrapper {
+            gap: 5px;
+        }
+        .mySwiperThumbs {
+            width: 240px;
+            height: 60px;
+        }
+        .thumbs-wrapper .swiper-button-prev,
+        .thumbs-wrapper .swiper-button-next {
+            width: 35px;
+            height: 35px;
+        }
+        .thumbs-wrapper .swiper-button-prev svg,
+        .thumbs-wrapper .swiper-button-next svg {
+            width: 14px;
+            height: 25px;
+        }
+
+        /* Smaller arrows on mobile */
+        .mySwiper2 .swiper-button-prev-main,
+        .mySwiper2 .swiper-button-next-main {
+            width: 50px;
+            height: 50px;
+            margin-top: -25px;
+        }
+
+        .mySwiper2 .swiper-button-prev-main svg,
+        .mySwiper2 .swiper-button-next-main svg {
+            width: 20px;
+            height: 36px;
+        }
+
+        .mySwiper2 .swiper-button-prev-main {
+            left: 10px;
+        }
+
+        .mySwiper2 .swiper-button-next-main {
+            right: 10px;
+        }
+        .thumbs-wrapper .swiper-button-next{
+            right: 35px;
+        }
+        .thumbs-wrapper .swiper-button-prev{
+            left: 35px;
+        }
+        .mySwiper2 img {
+               object-fit: scale-down;
+        }
+    }
+</style>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        // Initialize thumbnail Swiper
+        var thumbSwiper = new Swiper(".mySwiperThumbs", {
+            spaceBetween: 10,
+            slidesPerView: 3,
+            freeMode: false,
+            watchSlidesProgress: true,
+            allowTouchMove: true,
+            navigation: false,
+            watchOverflow: false,
+            centerInsufficientSlides: true
+        });
+
+        // Initialize main Swiper
+        var mainSwiper = new Swiper(".mySwiper2", {
+            spaceBetween: 10,
+            navigation: {
+                nextEl: '.swiper-button-next-main',
+                prevEl: '.swiper-button-prev-main',
+            },
+            thumbs: {
+                swiper: thumbSwiper,
+            },
+            loop: false, // can set to true if you want infinite scroll
+        });
+
+        // Ensure both sliders stay in sync properly
+        mainSwiper.on('slideChange', function () {
+            const activeIndex = mainSwiper.activeIndex;
+            thumbSwiper.slideTo(activeIndex);
+        });
+
+        // ✅ Link thumbnail nav buttons to also control main slider
+        document.querySelector('.swiper-button-prev').addEventListener('click', function () {
+            mainSwiper.slidePrev();
+        });
+
+        document.querySelector('.swiper-button-next').addEventListener('click', function () {
+            mainSwiper.slideNext();
+        });
+
+        // ✅ Fix edge case: make sure active thumb is always visible
+        mainSwiper.on('slideChangeTransitionEnd', function () {
+            const activeThumb = thumbSwiper.slides[mainSwiper.activeIndex];
+            if (activeThumb) {
+                thumbSwiper.slideTo(mainSwiper.activeIndex - 1);
+            }
+        });
+    });
+</script>
+
+{% schema %}
+{
+  "name": "Product Gallery Slider",
+  "settings": [
+    {
+      "type": "text",
+      "id": "gallery_width",
+      "label": "Gallery Width",
+      "default": "600px"
+    },
+    {
+      "type": "text",
+      "id": "main_height",
+      "label": "Main Image Height",
+      "default": "350px"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Gallery Slider",
+      "category": "Product"
+    }
+  ]
+}
+{% endschema %}

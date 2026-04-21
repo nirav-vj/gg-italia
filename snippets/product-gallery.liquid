@@ -1,0 +1,462 @@
+{% assign product_title_downcase = product.title | downcase %}
+{% assign is_small_visual_product = false %}
+{% if product_title_downcase contains 'armchair' or product_title_downcase contains 'dining chair' or product_title_downcase contains '2 seat' or product_title_downcase contains '2-seat' or product_title_downcase contains '2 seater' or product_title_downcase contains 'chair' %}
+    {% assign is_small_visual_product = true %}
+{% endif %}
+
+<div class="product-gallery{% if is_small_visual_product %} product-gallery--small-visual{% endif %}">
+    <!-- Main Slider -->
+    <media-zoom-gallery
+            trigger-selector=".lookbook-card"
+            group-selector=".lookbook-instagram_content"
+            item-selector=".wpbingo-lookbook__item"
+            pswp-selector=".pswp"
+            force-zoom="3"
+    >
+        <div>
+            <div class="swiper mySwiper2">
+                <div class="swiper-wrapper lookbook-instagram_content">
+                    {% for image in product.images %}
+                            <div class="swiper-slide wpbingo-lookbook__item">
+                                <div class="lookbook-card">
+                                <img src="{{ image | img_url: '1024x1024' }}" alt="{{ image.alt | escape }}" />
+                                </div>
+                            </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <!-- Thumbnail Slider -->
+            <div class="thumbs-wrapper">
+                <div class="swiper-button-prev">
+                    <svg width="14" height="24" viewBox="0 0 14 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M11.5 2.5L2.5 12L11.5 21.5" stroke="#35383A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+
+                </div>
+
+                <div class="swiper mySwiperThumbs">
+                    <div class="swiper-wrapper">
+                        {% for image in product.images %}
+                            <div class="swiper-slide">
+                                <div class="thumb-image-frame">
+                                    <img class="product-thumb-image" src="{{ image | img_url: '600x600' }}" alt="{{ image.alt | escape }}" />
+                                </div>
+                            </div>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="swiper-button-next">
+                    <svg width="14" height="24" viewBox="0 0 14 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M2.5 2.5L11.5 12L2.5 21.5" stroke="#35383A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </media-zoom-gallery>
+</div>
+
+<style>
+    .product-gallery {
+        width: 100%;
+        max-width: {{ gallery_width | default: '600px' }};
+        margin: 0 auto;
+        position: relative;
+    }
+
+    /* Main image */
+    .mySwiper2 {
+        width: 100%;
+        height: {{ main_height | default: '350px' }};
+        border-radius: 10px;
+        overflow: hidden;
+        background: #f4f4f4;
+        margin-bottom: 15px;
+        position: relative;
+    }
+
+    .mySwiper2 img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        box-sizing: border-box;
+        transform: scale(1.3);
+    }
+
+    .lookbook-card {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Main slider navigation arrows */
+    .mySwiper2 .swiper-button-prev-main,
+    .mySwiper2 .swiper-button-next-main {
+        background: rgba(0, 0, 0, 0.5);
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        margin-top: -30px;
+    }
+
+    .mySwiper2 .swiper-button-prev-main {
+        left: 20px;
+    }
+
+    .mySwiper2 .swiper-button-next-main {
+        right: 20px;
+    }
+
+    .mySwiper2 .swiper-button-prev-main svg,
+    .mySwiper2 .swiper-button-next-main svg {
+        width: 24px;
+        height: 43px;
+    }
+
+    .mySwiper2 .swiper-button-prev-main:hover,
+    .mySwiper2 .swiper-button-next-main:hover {
+        background: rgba(0, 0, 0, 0.8);
+        transform: scale(1.1);
+    }
+
+    .mySwiper2 .swiper-button-disabled {
+        opacity: 0.3;
+        cursor: auto;
+        pointer-events: none;
+    }
+
+    /* Remove default Swiper arrow content */
+    .mySwiper2 .swiper-button-prev-main::after,
+    .mySwiper2 .swiper-button-next-main::after {
+        content: none;
+    }
+
+    /* Thumbnails layout */
+    .thumbs-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 20px;
+        gap: 16px;
+        position: relative;
+    }
+
+    .mySwiperThumbs {
+        width: min(90%, 470px);
+        height: 140px;
+    }
+
+    .mySwiperThumbs .swiper-slide {
+        opacity: 1;
+        border-radius: 10px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        background: #efefef;
+        cursor: pointer;
+        border: 1.5px solid transparent;
+        display: grid;
+        place-items: center;
+        line-height: 0;
+        position: relative;
+    }
+
+    .mySwiperThumbs .thumb-image-frame {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    .mySwiperThumbs .swiper-slide-thumb-active {
+        border: 2px solid #333;
+        background: #ececec;
+    }
+
+    .mySwiperThumbs img {
+        width: 100%;
+        height: 100%;
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        object-position: center center;
+        box-sizing: border-box;
+        padding: 4px;
+    }
+
+    .mySwiperThumbs .product-thumb-image {
+        display: block;
+        transform: translate(var(--thumb-offset-x-active, var(--thumb-offset-x, 0px)), var(--thumb-offset-y-active, var(--thumb-offset-y, 0px))) scale(var(--thumb-scale-active, 1));
+        transform-origin: center center;
+        transition: transform 0.3s ease;
+    }
+
+    .product-gallery--small-visual .mySwiperThumbs .product-thumb-image {
+        --thumb-scale-active: 1.16;
+    }
+
+    .mySwiperThumbs .swiper-slide-thumb-active .product-thumb-image {
+        transform: translate(var(--thumb-offset-x-active, var(--thumb-offset-x, 0px)), var(--thumb-offset-y-active, var(--thumb-offset-y, 0px))) scale(var(--thumb-scale-active, 1));
+    }
+
+    .product-gallery--small-visual .mySwiperThumbs .swiper-slide-thumb-active .product-thumb-image {
+        --thumb-scale-active: 1.16;
+    }
+
+    /* Thumbnail navigation arrows */
+    .thumbs-wrapper .swiper-button-prev,
+    .thumbs-wrapper .swiper-button-next {
+        background: transparent;
+        width: 28px;
+        height: 28px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #35383A;
+        position: relative;
+        flex-shrink: 0;
+        margin-top: 0;
+        top: auto;
+        left: auto;
+        right: auto;
+        transition: all 0.3s ease;
+    }
+
+    .thumbs-wrapper .swiper-button-prev svg,
+    .thumbs-wrapper .swiper-button-next svg {
+        width: 14px;
+        height: 24px;
+    }
+
+    .thumbs-wrapper .swiper-button-prev:hover,
+    .thumbs-wrapper .swiper-button-next:hover {
+        transform: scale(1.08);
+    }
+
+    /* Remove default Swiper arrow content for thumbnails */
+    .thumbs-wrapper .swiper-button-prev::after,
+    .thumbs-wrapper .swiper-button-next::after {
+        content: none;
+    }
+
+    .thumbs-wrapper .swiper-button-disabled {
+        opacity: 0.35;
+        cursor: auto;
+        pointer-events: none;
+    }
+
+    .mySwiperThumbs .swiper-wrapper {
+        align-items: stretch;
+    }
+
+    .mySwiperThumbs .swiper-slide {
+        height: calc((100% - 0px) / 1);
+    }
+
+    .mySwiper2 .swiper-slide:hover {
+        cursor: zoom-in;
+    }
+
+    @media (max-width: 768px) {
+        .thumbs-wrapper {
+            gap: 8px;
+            margin-top: 14px;
+            padding: 0 6px;
+        }
+
+        {% comment %} .mySwiperThumbs {
+            width: calc(100% - 64px);
+            max-width: none;
+            height: auto;
+        } {% endcomment %}
+
+        .mySwiperThumbs .swiper-slide {
+            border-radius: 8px;
+            aspect-ratio: 1 / 1 !important;
+            height: auto !important;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mySwiperThumbs img {
+            object-fit: contain;
+            padding: 2px;
+        }
+
+        .mySwiperThumbs .product-thumb-image {
+            --thumb-scale: 1;
+            --thumb-scale-active: 1;
+            --thumb-offset-y: 0px;
+        }
+
+        .mySwiper2 {
+            height: auto !important;
+            aspect-ratio: 4 / 3;
+            margin-bottom: 12px;
+        }
+
+        .mySwiper2 img {
+            transform: scale(1.05);
+        }
+
+        .product-gallery--small-visual .mySwiperThumbs .product-thumb-image {
+            --thumb-scale: 1;
+            --thumb-scale-active: 1.05;
+        }
+
+        .mySwiperThumbs .swiper-slide-thumb-active .product-thumb-image {
+            --thumb-offset-y-active: 0px;
+        }
+
+        .thumbs-wrapper .swiper-button-prev,
+        .thumbs-wrapper .swiper-button-next {
+            width: 20px;
+            height: 20px;
+        }
+
+        .thumbs-wrapper .swiper-button-prev svg,
+        .thumbs-wrapper .swiper-button-next svg {
+            width: 10px;
+            height: 16px;
+        }
+
+        /* Smaller arrows on mobile */
+        .mySwiper2 .swiper-button-prev-main,
+        .mySwiper2 .swiper-button-next-main {
+            width: 50px;
+            height: 50px;
+            margin-top: -25px;
+        }
+
+        .mySwiper2 .swiper-button-prev-main svg,
+        .mySwiper2 .swiper-button-next-main svg {
+            width: 20px;
+            height: 36px;
+        }
+
+        .mySwiper2 .swiper-button-prev-main {
+            left: 10px;
+        }
+
+        .mySwiper2 .swiper-button-next-main {
+            right: 10px;
+        }
+    }
+
+    @media (max-width: 500px) {
+        .product-gallery {
+            padding: 0 !important;
+            width: 100% !important;
+        }
+
+        .product-gallery media-zoom-gallery {
+            display: block !important;
+            width: 100% !important;
+        }
+
+        .mySwiper2 {
+            border-radius: 0;
+            margin-bottom: 10px;
+        }
+
+        .thumbs-wrapper {
+            gap: 6px;
+            padding: 0 4px;
+        }
+
+        .mySwiperThumbs {
+            width: calc(100% - 56px);
+            height: 100px !important;
+        }
+
+        .mySwiperThumbs .swiper-slide {
+            aspect-ratio: 1 / 1 !important;
+            height: auto !important;
+        }
+
+        .mySwiperThumbs img {
+            padding: 5px;
+        }
+
+        .mySwiperThumbs .product-thumb-image {
+            --thumb-scale: 1;
+            --thumb-scale-active: 1;
+            --thumb-offset-y: 0px;
+        }
+
+        .mySwiper2 {
+            height: auto !important;
+            aspect-ratio: 4 / 3;
+        }
+
+        .mySwiper2 img {
+            transform: scale(1);
+        }
+
+        .product-gallery--small-visual .mySwiperThumbs .product-thumb-image {
+            --thumb-scale: 1;
+            --thumb-scale-active: 1;
+        }
+
+        .mySwiperThumbs .swiper-slide-thumb-active .product-thumb-image {
+            --thumb-offset-y-active: 0px;
+        }
+    }
+</style>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        var thumbSwiper = new Swiper(".mySwiperThumbs", {
+            spaceBetween: 8,
+            slidesPerView: 3,
+            freeMode: false,
+            watchSlidesProgress: true,
+            allowTouchMove: true,
+            navigation: false,
+            watchOverflow: false,
+            centerInsufficientSlides: true
+        });
+
+        var mainSwiper = new Swiper(".mySwiper2", {
+            spaceBetween: 10,
+            navigation: {
+                nextEl: '.swiper-button-next-main',
+                prevEl: '.swiper-button-prev-main',
+            },
+            thumbs: {
+                swiper: thumbSwiper,
+            },
+            loop: false,
+        });
+
+        mainSwiper.on('slideChange', function () {
+            const activeIndex = mainSwiper.activeIndex;
+            thumbSwiper.slideTo(activeIndex);
+        });
+
+        document.querySelector('.swiper-button-prev').addEventListener('click', function () {
+            mainSwiper.slidePrev();
+        });
+
+        document.querySelector('.swiper-button-next').addEventListener('click', function () {
+            mainSwiper.slideNext();
+        });
+
+        mainSwiper.on('slideChangeTransitionEnd', function () {
+            const activeThumb = thumbSwiper.slides[mainSwiper.activeIndex];
+            if (activeThumb) {
+                thumbSwiper.slideTo(mainSwiper.activeIndex - 1);
+            }
+        });
+    });
+</script>

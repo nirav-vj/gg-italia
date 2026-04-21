@@ -1,0 +1,400 @@
+{% schema %}
+  {
+    "name": "Fullscreen Slideshow",
+    "settings": [
+      {
+        "type": "color_background",
+        "id": "background_color",
+        "label": "Background Color",
+        "default": "#000000"
+      },
+      {
+        "type": "text",
+        "id": "custom_class",
+        "label": "Custom CSS Class",
+        "default": "custom-slideshow"
+      },
+      {
+        "type": "text",
+        "id": "custom_max_width",
+        "label": "Custom Max Width",
+        "default": "1440px"
+      },
+      {
+        "type": "text",
+        "id": "height_desktop",
+        "label": "Slider Height (Desktop >1200px)",
+        "default": "800px"
+      },
+      {
+        "type": "text",
+        "id": "height_laptop_sm",
+        "label": "Slider Height (Laptop ≤1380px)",
+        "default": "650px"
+      },
+      {
+        "type": "text",
+        "id": "height_laptop",
+        "label": "Slider Height (Laptop ≤1200px)",
+        "default": "580px"
+      },
+      {
+        "type": "text",
+        "id": "height_tablet",
+        "label": "Slider Height (Tablet ≤991px)",
+        "default": "500px"
+      },
+      {
+        "type": "text",
+        "id": "height_mobile",
+        "label": "Slider Height (Mobile ≤767px)",
+        "default": "300px"
+      },
+       {
+        "type": "text",
+        "id": "progress_bar_line_width",
+        "label": "Progress Bar Line Width",
+        "default": "300px"
+      }, {
+        "type": "text",
+        "id": "custom_padding",
+        "label": "Custom Padding",
+        "default": "50px 0"
+      }, {
+        "type": "text",
+        "id": "container_margin",
+        "label": "Container Margin",
+        "default": "0px"
+      }, {
+        "type": "checkbox",
+        "id": "show_arrows",
+        "label": "Show Navigation Arrows?",
+        "default": true
+      }, {
+        "type": "checkbox",
+        "id": "show_pagination",
+        "label": "Show Pagination?",
+        "default": true
+      }, {
+        "type": "checkbox",
+        "id": "show_progress_line",
+        "label": "Show Progress Line?",
+        "default": true
+      }, {
+        "type": "checkbox",
+        "id": "use_collection_images_on_products",
+        "label": "Use Collection Images on Products?",
+        "info": "If enabled, collection slider images will be used on product pages within that collection",
+        "default": false
+      }, {
+        "type": "checkbox",
+        "id": "use_collection_images_on_collection",
+        "label": "Use Collection Images on Collections?",
+        "info": "If enabled, collection slider images will be used on collection pages",
+        "default": false
+      }, {
+        "type": "color",
+        "id": "progress_line_color",
+        "label": "Progress Line Color",
+        "default": "#ffffff"
+      }, {
+        "type": "number",
+        "id": "autoplay_delay",
+        "label": "Autoplay Delay (ms)",
+        "default": 5000
+      }
+    ],
+    "blocks": [
+      {
+        "type": "image",
+        "name": "Slide Image",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "block_image",
+            "label": "Slide Image"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Fullscreen Slideshow",
+        "category": "Image"
+      }
+    ]
+  }
+{% endschema %}
+
+<section class="fullscreen-slideshow {{ section.settings.custom_class }}" style="background-color: {{ section.settings.background_color }};margin: {{ section.settings.container_margin }}; padding: {{ section.settings.custom_padding }};">
+  <div class="swiper mySwiper" style="max-width: {{ section.settings.custom_max_width }}; display: flex; justify-content: center; align-items: center; margin: 0 auto;">
+    <div class="swiper-wrapper">
+      {% comment %} Logic for showing images based on settings and context {% endcomment %}
+      {% assign show_collection_images = false %}
+      {% assign target_collection = nil %}
+
+        {% if section.settings.use_collection_images_on_products and product %}
+        {% comment %} When on product page and setting is enabled, check if product belongs to a collection with slider images {% endcomment %}
+        {% for collection in product.collections %}
+          {% if collection.metafields.custom.collection_slider_images %}
+            {% assign show_collection_images = true %}
+            {% assign target_collection = collection %}
+            {% break %}
+          {% endif %}
+        {% endfor %}
+      {% elsif section.settings.use_collection_images_on_collection and collection %}
+        {% comment %} When on collection page {% endcomment %}
+        {% if collection.metafields.custom.collection_slider_images %}
+          {% assign show_collection_images = true %}
+          {% assign target_collection = collection %}
+        {% endif %}
+      {% endif %}
+
+      {% if show_collection_images and target_collection.metafields.custom.collection_slider_images %}
+        {% comment %} Show collection slider images {% endcomment %}
+        {% for image in target_collection.metafields.custom.collection_slider_images.value %}
+          <div class="swiper-slide">
+            <img
+              src="{{ image | img_url: 'master' }}"
+              alt="{{ target_collection.title }} - Slide {{ forloop.index }}"
+              class="slide-image" />
+          </div>
+        {% endfor %}
+      {% elsif product and show_collection_images == false and product.metafields.custom.slide_show_images %}
+        {% comment %} Show product slide show images (when collection images setting is off or no collection images found) {% endcomment %}
+        {% for image in product.metafields.custom.slide_show_images.value %}
+          <div class="swiper-slide">
+            <img
+              src="{{ image | img_url: 'master' }}"
+              alt="{{ product.title }} - Slide {{ forloop.index }}"
+              class="slide-image" />
+          </div>
+        {% endfor %}
+      {% else %}
+        {% comment %} Show section blocks images {% endcomment %}
+        {% for block in section.blocks %}
+          {% if block.type == 'image' and block.settings.block_image != blank %}
+            <div class="swiper-slide">
+              <img
+                src="{{ block.settings.block_image | img_url: 'master' }}"
+                alt="Slide {{ forloop.index }}"
+                class="slide-image" />
+            </div>
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+    </div>
+
+    {% if section.settings.show_pagination %}
+      <div class="swiper-pagination"></div>
+    {% endif %}
+
+    {% if section.settings.show_arrows %}
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    {% endif %}
+
+    <!-- Progress Line and Slide Index -->
+    {% if section.settings.show_progress_line %}
+      <div class="slideshow-progress-container">
+        {% comment %} Determine how many slides we have for progress bars {% endcomment %}
+        {% assign slide_count = 0 %}
+
+        {% if show_collection_images and target_collection.metafields.custom.collection_slider_images %}
+          {% assign slide_count = target_collection.metafields.custom.collection_slider_images.value.size %}
+        {% elsif product and show_collection_images == false and product.metafields.custom.slide_show_images %}
+          {% assign slide_count = product.metafields.custom.slide_show_images.value.size %}
+        {% else %}
+          {% assign slide_count = 0 %}
+          {% for block in section.blocks %}
+            {% if block.settings.block_image %}
+              {% assign slide_count = slide_count | plus: 1 %}
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+
+        {% if slide_count > 1 %}
+          {% for i in (1..slide_count) %}
+            <div class="progress-line">
+              <div class="progress-fill" style="background-color: {{ section.settings.progress_line_color }};"></div>
+            </div>
+          {% endfor %}
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+<style>
+  .fullscreen-slideshow {
+    width: 100%;
+    {% comment %} height: 100vh;
+  {% endcomment %}
+  overflow: hidden;
+  position: relative;
+}
+
+.fullscreen-slideshow .swiper {
+  width: 100%;
+  {% comment %} height: 100%;
+{% endcomment %}
+}
+
+.fullscreen-slideshow .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.fullscreen-slideshow .slide-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Progress Line Styles */
+.slideshow-progress-container {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  z-index: 10;
+  padding: 0 16px;
+  justify-content: center;
+}
+
+.slide-index {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  color: white;
+  font-family: Arial
+  , sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.progress-line {
+  flex: 1;
+  height: 5px;
+  background-color: rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+  border-radius: 3px;
+  max-width: {{ section.settings.progress_bar_line_width }};
+}
+
+.progress-fill {
+  width: 0;
+  height: 100%;
+  background-color: #fff;
+  animation: none;
+}
+
+/* Reset progress animation when slide changes */
+.swiper-slide-active .progress-fill {
+  animation: progressBar{{ section.settings.autoplay_delay }}ms linear forwards;
+}
+
+.fullscreen-slideshow .swiper-button-next,
+.fullscreen-slideshow .swiper-button-prev {
+  color: #ffffff !important;
+  padding: 0 35px;
+}
+
+.fullscreen-slideshow .swiper {
+  height: {{ section.settings.height_desktop }};
+}
+
+/* Laptop */
+@media (max-width: 1380px) {
+  .fullscreen-slideshow .swiper {
+    height: {{ section.settings.height_laptop_sm }};
+  }
+}
+
+@media (max-width: 1200px) {
+  .fullscreen-slideshow .swiper {
+    height: {{ section.settings.height_laptop }};
+  }
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .fullscreen-slideshow .swiper {
+    height: {{ section.settings.height_tablet }};
+  }
+}
+
+@media (max-width: 768px) {
+  .fullscreen-slideshow .swiper-button-prev:after,
+  .fullscreen-slideshow .swiper-button-next:after {
+    font-size: 25px;
+  }
+}
+/* Mobile */
+@media (max-width: 767px) {
+  .fullscreen-slideshow .swiper {
+    height: {{ section.settings.height_mobile }};
+  }
+}
+
+@keyframes progressBar {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 100%;
+  }
+}
+</style>
+
+<!-- Swiper CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const swiper = new Swiper('.mySwiper', {
+            loop: true,
+            autoplay: {
+                delay: {{ section.settings.autoplay_delay }},
+                disableOnInteraction: false,
+            },
+            {% if section.settings.show_pagination %}
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            {% endif %}
+            {% if section.settings.show_arrows %}
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            {% endif %}
+            on: {
+                init: function () {
+                    updateProgressLines(this);
+                },
+                slideChange: function () {
+                    updateProgressLines(this);
+                },
+            },
+        });
+  
+        function updateProgressLines (swiperInstance) {
+            const progressLines = document.querySelectorAll('.progress-line .progress-fill');
+            progressLines.forEach((line, index) => {
+                line.style.animation = 'none';
+                void line.offsetWidth; // reset animation
+                if (index === swiperInstance.realIndex) {
+                    line.style.animation = `progressBar {{ section.settings.autoplay_delay }}ms linear forwards`;
+                }
+            });
+        }
+    });
+</script>

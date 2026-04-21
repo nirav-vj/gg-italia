@@ -1,0 +1,24 @@
+/*============== SECTION BRANDS =============*/
+
+.wpbingo-section--brands .slick-dotted {
+  margin: 0;
+}
+.wpbingo-section--brands .brand-card__img {
+  margin: auto;
+  transition: all 0.5s ease;
+  opacity: .3;
+}
+.wpbingo-section--brands .brand-card:hover .brand-card__img {
+  opacity: 1;
+}
+.wpbingo-section--brands .slick-track {
+  display: flex;
+  align-items: center;
+}
+.wpbingo-section--brands .brand-card__link {
+  max-height: 155px;
+  display: flex;
+}
+.wpbingo-section--brands .slick-dots {
+  display: none !important;
+}

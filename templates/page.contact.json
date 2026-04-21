@@ -1,0 +1,424 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "bgimage": true,
+        "show_pagetitle": true,
+        "show_breadcrumb": false,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "center"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "enable": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "slideshow_EH7fxg": {
+      "type": "slideshow",
+      "blocks": {
+        "image_CBpdRT": {
+          "type": "image",
+          "settings": {
+            "title": "slider_1",
+            "image": "shopify://shop_images/Lucid_Origin_ecofriendly_furniture_website_background_sustaina_3.jpg",
+            "size_img": "cover",
+            "pos_img": "center_center",
+            "caption_width": "",
+            "vertical_align": "middle",
+            "horizontal_align": "center",
+            "align": "center",
+            "padding": "0% 0% 0% 0%",
+            "size_img_mobi": "cover",
+            "pos_img_mobi": "center_center",
+            "disable_absolute": true,
+            "vertical_align_mobi": "middle",
+            "horizontal_align_mobi": "left",
+            "align_mobi": "left",
+            "padding_mobi": "0% 0% 0% 0%"
+          }
+        },
+        "title_wzme4f": {
+          "type": "title",
+          "settings": {
+            "slide_name": "slider_1",
+            "title": "contact",
+            "font": "Montserrat",
+            "color": "#ffffff",
+            "text_uppercase": true,
+            "font_size": 64,
+            "line_height": 25,
+            "letter_spacing": 10,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "effect": "leftright",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 30,
+            "line_height_mobi": 35,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "image_CBpdRT",
+        "title_wzme4f"
+      ],
+      "disabled": true,
+      "name": "Slideshow",
+      "settings": {
+        "max_width": "",
+        "container_margin": "",
+        "fullwidth": true,
+        "navigation": true,
+        "navigation_bg_transparent": false,
+        "pagination": true,
+        "fade": true,
+        "autoplay": true,
+        "show_line_progress": false,
+        "caption_hide": true,
+        "autoplay_speed": "8000",
+        "min_height_slider": "",
+        "border_arrow": "0px 0px 0px 0px",
+        "border_radius_arrow": "0px 0px 0px 0px",
+        "bg_arrow": "#000000",
+        "border_color_arrow": "#000000",
+        "color_arrow": "#000000",
+        "bg_arrow_hover": "#000000",
+        "border_color_arrow_hover": "#000000",
+        "color_arrow_hover": "#000000",
+        "border_dots": "0px 0px 0px 0px",
+        "border_radius_dots": "0px 0px 0px 0px",
+        "bg_dots": "#000000",
+        "border_color_dots": "#000000",
+        "bg_dots_hover": "#000000",
+        "border_color_dots_hover": "#000000"
+      }
+    },
+    "contact_us_form_b8r7cf": {
+      "type": "contact-us-form",
+      "blocks": {
+        "image_PRiYYB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/MG_8601_Edited_1_b74c935f-c647-4b48-a5cd-98500437be78.png",
+            "row_span": "4",
+            "col_span": "2"
+          }
+        },
+        "image_ybRdXq": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_1245_Edited_1.png",
+            "row_span": "2",
+            "col_span": "1"
+          }
+        },
+        "image_AJXeGr": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_2912_Edited_1.png",
+            "row_span": "4",
+            "col_span": "1"
+          }
+        },
+        "image_4BcdQe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_5920_Edited_1_83055336-45b8-43fc-8512-36cf8a9f5b07.png",
+            "row_span": "2",
+            "col_span": "2"
+          }
+        },
+        "image_6WLTKR": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Villa_2019_ByArce_115_de_240_Edited_1_bc08ed61-aeae-4e52-a8dc-fb8c1619a3f8.png",
+            "row_span": "4",
+            "col_span": "1"
+          }
+        },
+        "image_ewfKpC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Image_4_Edited_2_2_a1cdd803-d8e2-4516-a5b9-917910d61bde.png",
+            "row_span": "2",
+            "col_span": "1"
+          }
+        },
+        "image_V6MPwq": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_1680_Edited_2_1_1c83dd82-b85b-4975-8fbf-2612181cc295.png",
+            "row_span": "4",
+            "col_span": "2"
+          }
+        },
+        "image_bba6Ep": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6374_Edited_1_bf76670e-a995-4ba7-af39-aebb232a10f7.png",
+            "row_span": "2",
+            "col_span": "1"
+          }
+        },
+        "image_Qpz3KU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0077_Edited_1_81b0fd4f-bd20-4762-9b5f-dbe327c8d94f.png",
+            "row_span": "2",
+            "col_span": "1"
+          }
+        }
+      },
+      "block_order": [
+        "image_PRiYYB",
+        "image_ybRdXq",
+        "image_AJXeGr",
+        "image_4BcdQe",
+        "image_6WLTKR",
+        "image_ewfKpC",
+        "image_V6MPwq",
+        "image_bba6Ep",
+        "image_Qpz3KU"
+      ],
+      "name": "Contact Us Form",
+      "settings": {
+        "title": "CONTACT US",
+        "webhook_url": "https://hook.eu2.make.com/wdffgmg3rdb2jwyxijy5tc83widxs6d9",
+        "contact_form": true,
+        "description": "Please fill out the form and we will get back you or alternatively contact us via the details below. Thank you.",
+        "industry_options": "Interior designer, Developer, Press, Architect, Store, Hotel Buyer, Private Home",
+        "country_options": "Afghanistan,Albania,Algeria,Andorra,Angola,Antigua and Barbuda,Argentina,Armenia,Australia,Austria,Azerbaijan,Bahamas,Bahrain,Bangladesh,Barbados,Belarus,Belgium,Belize,Benin,Bhutan,Bolivia,Bosnia and Herzegovina,Botswana,Brazil,Brunei,Bulgaria,Burkina Faso,Burundi,Cabo Verde,Cambodia,Cameroon,Canada,Central African Republic,Chad,Chile,China,Colombia,Comoros,Democratic Republic of the Congo,Republic of the Congo,Costa Rica,Croatia,Cuba,Cyprus,Czechia,Denmark,Djibouti,Dominica,Dominican Republic,Ecuador,Egypt,El Salvador,Equatorial Guinea,Eritrea,Estonia,Eswatini,Ethiopia,Fiji,Finland,France,Gabon,Gambia,Georgia,Germany,Ghana,Greece,Grenada,Guatemala,Guinea,Guinea-Bissau,Guyana,Haiti,Honduras,Hungary,Iceland,India,Indonesia,Iran,Iraq,Ireland,Israel,Italy,Jamaica,Japan,Jordan,Kazakhstan,Kenya,Kiribati,Kuwait,Kyrgyzstan,Laos,Latvia,Lebanon,Lesotho,Liberia,Libya,Liechtenstein,Lithuania,Luxembourg,Madagascar,Malawi,Malaysia,Maldives,Mali,Malta,Marshall Islands,Mauritania,Mauritius,Mexico,Micronesia,Moldova,Monaco,Mongolia,Montenegro,Morocco,Mozambique,Myanmar,Namibia,Nauru,Nepal,Netherlands,New Zealand,Nicaragua,Niger,Nigeria,North Korea,North Macedonia,Norway,Oman,Pakistan,Palau,Palestine,Panama,Papua New Guinea,Paraguay,Peru,Philippines,Poland,Portugal,Qatar,Romania,Russia,Rwanda,Saint Kitts and Nevis,Saint Lucia,Saint Vincent and the Grenadines,Samoa,San Marino,São Tomé and Príncipe,Saudi Arabia,Senegal,Serbia,Seychelles,Sierra Leone,Singapore,Slovakia,Slovenia,Solomon Islands,Somalia,South Africa,South Korea,South Sudan,Spain,Sri Lanka,Sudan,Suriname,Sweden,Switzerland,Syria,Taiwan,Tajikistan,Tanzania,Thailand,Timor-Leste,Togo,Tonga,Trinidad and Tobago,Tunisia,Turkey,Turkmenistan,Tuvalu,Uganda,Ukraine,United Arab Emirates,United Kingdom,United States,Uruguay,Uzbekistan,Vanuatu,Vatican City,Venezuela,Vietnam,Yemen,Zambia,Zimbabwe"
+      }
+    },
+    "professional_form_bc69Ee": {
+      "type": "professional-form",
+      "disabled": true,
+      "name": "Professional form",
+      "settings": {
+        "image": "shopify://shop_images/iii.jpg",
+        "profile_options": "Architect,Interior Designer,Landscape Designer,Developer,Retailer,Other",
+        "country_options": "Spain,Italy,France,Germany,United Kingdom,United States,Other",
+        "how_did_you_hear_options": "Facebook,Instagram,Google / Search engine,Email or Newsletter,Word of mouth,Other",
+        "webhook_url": "https://hook.eu2.make.com/wdffgmg3rdb2jwyxijy5tc83widxs6d9"
+      }
+    },
+    "contact": {
+      "type": "featured-contact",
+      "disabled": true,
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "120px 0 92px | | 80px 0 | 0 0 50px",
+        "contact_form": false,
+        "contact_map": true,
+        "api_key": "",
+        "html_map": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50470.02982618993!2d-122.47879940876057!3d37.75776068857222!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80859a6d00690021%3A0x4a501367f076adff!2sSan%20Francisco%2C%20California%2C%20Hoa%20K%E1%BB%B3!5e0!3m2!1svi!2s!4v1690774797695!5m2!1svi!2s\" width=\"100%\" height=\"600px\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>"
+      }
+    },
+    "1763116984e52896ad": {
+      "type": "apps",
+      "blocks": {
+        "surecust_forms_lock_custom_form_ajhtCK": {
+          "type": "shopify://apps/surecust-forms-lock/blocks/custom-form/11b1d95b-f9a2-49ad-9a53-3d6a172a070d",
+          "settings": {
+            "formid": "17624093731093",
+            "title": "CONTACT US",
+            "subtitle": "Please fill out the form and we will get back you or alternatively contact us via the details below. Thank you.",
+            "selectproduct": "",
+            "fieldradius": 0,
+            "buttonback": "#000000",
+            "buttoncolor": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "surecust_forms_lock_custom_form_ajhtCK"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".shopify-app-block .onst-registration-form-container-box form .onst-field #wRegisterForm-text-0,.shopify-app-block .onst-registration-form-container-box form .onst-field #wRegisterForm-text-1 {width: 100%; padding: 10px; min-height: 50px; height: 50px; font-size: 14px; border: 1px solid #ccc; border-radius: 6px !important;}",
+        ".shopify-block.shopify-app-block .onst-registration-form {background: transparent;}"
+      ],
+      "settings": {}
+    },
+    "featured_line_hXfH6p": {
+      "type": "featured-line",
+      "disabled": true,
+      "settings": {
+        "max_width": "",
+        "fullwidth": true,
+        "padding": "",
+        "margin": "0 0 20px",
+        "height": 1,
+        "background": "#e7e7e7"
+      }
+    },
+    "contact_policy_rqLfBi": {
+      "type": "contact-policy",
+      "blocks": {
+        "image_LdX7AF": {
+          "type": "image",
+          "settings": {
+            "type_image": "svg",
+            "svg": "",
+            "width_icon": 0,
+            "color_svg": "#000000",
+            "title": "EUROPE",
+            "size_title": 20,
+            "color_title": "#000000",
+            "description": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\t<strong>Marbella</strong><br>\nNuevo Poligono Ind. de Elviria,<br> Calle Via Láctea, Nave 17, Elviria, 29604 Marbella\t\t\t\t\t</p>",
+            "size_description": 16,
+            "color_description": "#8a8a8a",
+            "align": "center",
+            "padding_content": "0",
+            "padding_image": "0 15px",
+            "width_image": "33.33% | | | 100%"
+          }
+        },
+        "image_KcwXgU": {
+          "type": "image",
+          "settings": {
+            "type_image": "svg",
+            "svg": "",
+            "width_icon": 0,
+            "color_svg": "#000000",
+            "title": "Mexico",
+            "size_title": 20,
+            "color_title": "#000000",
+            "description": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\t<strong>Cancún</strong><br>\nCrtra. Aeropuerto-Bonfil Km. 11.5, local 7, Ejido Alfredo V. Bonfil, 77560 Cancún, Q.R.\t\t\t\t\t</p>",
+            "size_description": 16,
+            "color_description": "#8a8a8a",
+            "align": "center",
+            "padding_content": "0",
+            "padding_image": "0 15px",
+            "width_image": "33.33% | | | 100%"
+          }
+        },
+        "image_X3ALJg": {
+          "type": "image",
+          "settings": {
+            "type_image": "svg",
+            "svg": "",
+            "width_icon": 0,
+            "color_svg": "#000000",
+            "title": "USA",
+            "size_title": 20,
+            "color_title": "#000000",
+            "description": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\t<strong>Miami</strong><br>4251 SW 71 Ave | Miami FL 33155</p>",
+            "size_description": 16,
+            "color_description": "#8a8a8a",
+            "align": "center",
+            "padding_content": "0",
+            "padding_image": "0 15px",
+            "width_image": "33.33% | | | 100%"
+          }
+        },
+        "image_6ahACK": {
+          "type": "image",
+          "settings": {
+            "type_image": "svg",
+            "svg": "",
+            "width_icon": 0,
+            "color_svg": "#000000",
+            "title": "Dominican Rep",
+            "size_title": 20,
+            "color_title": "#000000",
+            "description": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\t<strong>Carret</strong><br>\nVeron-Bávaro, KM 4.5,\t\t\t\t</p>",
+            "size_description": 16,
+            "color_description": "#8a8a8a",
+            "align": "center",
+            "padding_content": "0",
+            "padding_image": "0 15px",
+            "width_image": "33.33% | | | 100%"
+          }
+        },
+        "image_EtGJbp": {
+          "type": "image",
+          "settings": {
+            "type_image": "svg",
+            "svg": "",
+            "width_icon": 36,
+            "color_svg": "#000000",
+            "title": "Call Us",
+            "size_title": 20,
+            "color_title": "#000000",
+            "description": "<a href=\"tel:+34%674%012662\"> <span>+34 674 012 662</span> </a>",
+            "size_description": 16,
+            "color_description": "#8a8a8a",
+            "align": "center",
+            "padding_content": "0",
+            "padding_image": "0 15px",
+            "width_image": "33.33% | | | 100%"
+          }
+        },
+        "image_TnVMhH": {
+          "type": "image",
+          "settings": {
+            "type_image": "svg",
+            "svg": "",
+            "width_icon": 36,
+            "color_svg": "#000000",
+            "title": "Write Us",
+            "size_title": 20,
+            "color_title": "#000000",
+            "description": "<a href=\"mailto:sales@gg-italia.net\">Email: sales@gg-italia.net</a>",
+            "size_description": 16,
+            "color_description": "#8a8a8a",
+            "align": "center",
+            "padding_content": "0",
+            "padding_image": "0 15px",
+            "width_image": "33.33% | | | 100%"
+          }
+        }
+      },
+      "block_order": [
+        "image_LdX7AF",
+        "image_KcwXgU",
+        "image_X3ALJg",
+        "image_6ahACK",
+        "image_EtGJbp",
+        "image_TnVMhH"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_bg": "rgba(0,0,0,0)",
+        "width_bg": "container",
+        "padding_bg": "",
+        "max_width": "1420px",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "0 0 95px | | | 0 0 50px"
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "slideshow_EH7fxg",
+    "contact_us_form_b8r7cf",
+    "professional_form_bc69Ee",
+    "contact",
+    "1763116984e52896ad",
+    "featured_line_hXfH6p",
+    "contact_policy_rqLfBi"
+  ]
+}

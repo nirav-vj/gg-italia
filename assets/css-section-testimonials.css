@@ -1,0 +1,135 @@
+/*=============== SECTION TESTIMONIALS ===========*/
+.wpbingo-section--testimonials .js-carousel {
+  padding-bottom: 65px;
+}
+.wpbingo-section--testimonials .content-info {
+  display: flex;
+  align-items: center;
+    justify-content: center;
+}
+.wpbingo-section--testimonials .content-info .testimonial-card__name {
+  text-transform: uppercase;
+}
+.wpbingo-section--testimonials .content-info .testimonial-card__name:after {
+  content: "-";
+  color: var(--white);
+  margin: 0 5px;
+}
+.rtl .wpbingo-section--testimonials .content-info {
+  justify-content: flex-end;
+}
+.rtl .wpbingo-section--testimonials .content-info .testimonial-card__name {
+  padding: 0 0 0 10px;
+  margin: 0 0 0 2px;
+}
+.rtl .wpbingo-section--testimonials .content-info .testimonial-card__name:after {
+  left: 0;
+  right: auto;
+}
+.wpbingo-section--testimonials .slick-dots {
+  position: unset;
+  display: none !important;
+}
+.wpbingo-section--testimonials .slick-dots li button{
+  background: hsla(0, 0%, 100%, .3);
+}
+.wpbingo-section--testimonials .slick-dots li.slick-active button{
+  border-color: var(--white);
+}
+.wpbingo-section--testimonials .slick-arrow {
+  top: auto;
+  bottom: 0;
+  opacity: 1;
+  visibility: visible;
+  color: hsla(0, 0%, 100%, .3);
+}
+.wpbingo-section--testimonials .slick-arrow:hover{
+  color: var(--white);
+}
+.wpbingo-section--testimonials .slick-arrow:before {
+  font-size: 12px;
+}
+.wpbingo-section--testimonials .slick-next {
+  right: auto;
+  left: 55px;
+}
+.wpbingo-section--testimonials .slick-next::before{
+  content: "\e906";
+}
+.wpbingo-section--testimonials .slick-prev {
+  left: 0;
+}
+.wpbingo-section--testimonials .slick-prev::before{
+  content: "\e903";
+}
+.wpbingo-section--testimonials .content-image {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+}
+.wpbingo-section--testimonials .testimonial-card__rating {
+  margin-bottom: 20px;
+}
+.wpbingo-section--testimonials .testimonial-card__rating:before, .wpbingo-section--testimonials .testimonial-card__rating:after {
+  display: inline-block;
+  color: #F46A1B;
+  font-family: FontAwesome;
+  font-size: 13px;
+  line-height: 1;
+  letter-spacing: 9px;
+}
+.wpbingo-section--testimonials .testimonial-card__rating:after {
+  color: #ccc;
+}
+.wpbingo-section--testimonials .testimonial-card__rating.testimonial-card__rating--1:before {
+  content: "\f005";
+}
+.wpbingo-section--testimonials .testimonial-card__rating.testimonial-card__rating--1:after {
+  content: "\f005\f005\f005\f005";
+}
+.wpbingo-section--testimonials .testimonial-card__rating.testimonial-card__rating--2:before {
+  content: "\f005\f005";
+}
+.wpbingo-section--testimonials .testimonial-card__rating.testimonial-card__rating--2:after {
+  content: "\f005\f005\f005";
+}
+.wpbingo-section--testimonials .testimonial-card__rating.testimonial-card__rating--3:before {
+  content: "\f005\f005\f005";
+}
+.wpbingo-section--testimonials .testimonial-card__rating.testimonial-card__rating--3:after {
+  content: "\f005\f005";
+}
+.wpbingo-section--testimonials .testimonial-card__rating.testimonial-card__rating--4:before {
+  content: "\f005\f005\f005\f005";
+}
+.wpbingo-section--testimonials .testimonial-card__rating.testimonial-card__rating--4:after {
+  content: "\f005";
+}
+.wpbingo-section--testimonials .testimonial-card__rating.testimonial-card__rating--5:before {
+  content: "\f005\f005\f005\f005\f005";
+}
+@media (min-width: 1200px) {
+  .wpbingo-section--testimonials .slick-list  {
+    margin: 0 -30px;
+  }
+  .wpbingo-section--testimonials .slick-carousel__item  {
+    padding: 0 30px;
+  }
+}
+@media (max-width: 991px) {
+	.wpbingo-section--testimonials .content-testimonial {
+    padding: 0 15px;
+  }
+}
+@media (max-width: 767px) {
+  .wpbingo-section--testimonials .content-info {
+    justify-content: center; 
+  }
+	.wpbingo-section--testimonials .slick-dots {
+    display: inline-flex !important;
+    margin-top: 20px;
+  }
+  .wpbingo-section--testimonials .slick-arrow {
+    display: none !important;
+  }
+}

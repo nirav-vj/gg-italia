@@ -1,0 +1,505 @@
+{% assign use_collection_meta = section.settings.use_collection_metafields %}
+
+{% assign meta_heading = '' %}
+{% assign meta_content = '' %}
+
+{% for col in product.collections %}
+  {% if col.metafields.custom.hero_title != blank %}
+    {% assign meta_heading = col.metafields.custom.hero_title.value %}
+    {% assign meta_content = col.metafields.custom.hero_description | metafield_tag %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+
+<section>
+    <div
+            class="richtext-section"
+            style="
+                    max-width: {{ section.settings.container_width }};
+                    margin: 0 auto;
+                    padding: {{ section.settings.container_padding | default: '20px' }};
+                    "
+    >
+
+        {%- assign heading_tag = section.settings.heading_tag | default: 'h2' -%}
+        {% if use_collection_meta and meta_heading != blank %}
+        <{{ heading_tag }}
+            class="richtext-title"
+            style="
+            font-size: {{ section.settings.heading_font_size }};
+            font-weight: {{ section.settings.heading_font_weight }};
+            line-height: {{ section.settings.heading_line_height }};
+            letter-spacing: {{ section.settings.heading_letter_spacing }};
+            color: {{ section.settings.heading_color }};
+            padding: {{ section.settings.heading_padding }};
+            text-align: {{ section.settings.heading_alignment }};
+            font-family: Montserrat, sans-serif;
+            "
+        >
+            {{ meta_heading }}
+        </{{ heading_tag }}>
+
+        {% elsif section.settings.heading != blank %}
+        <{{ heading_tag }}
+            class="richtext-title"
+            style="
+            font-size: {{ section.settings.heading_font_size }};
+            font-weight: {{ section.settings.heading_font_weight }};
+            line-height: {{ section.settings.heading_line_height }};
+            letter-spacing: {{ section.settings.heading_letter_spacing }};
+            color: {{ section.settings.heading_color }};
+            padding: {{ section.settings.heading_padding }};
+            text-align: {{ section.settings.heading_alignment }};
+            font-family: Montserrat, sans-serif;
+            "
+        >
+            {{ section.settings.heading }}
+        </{{ heading_tag }}>
+        {% endif %}
+
+
+        {% if use_collection_meta and meta_content != blank %}
+        <div
+            class="richtext-content"
+            style="
+            font-size: {{ section.settings.content_font_size }};
+            font-weight: {{ section.settings.content_font_weight }};
+            line-height: {{ section.settings.content_line_height }};
+            letter-spacing: {{ section.settings.content_letter_spacing }};
+            color: {{ section.settings.content_color }};
+            text-align: {{ section.settings.content_alignment }};
+            padding: {{ section.settings.content_padding }};
+            font-family: Montserrat, sans-serif;
+            "
+        >
+            {{ meta_content }}
+        </div>
+
+        {% elsif section.settings.content != blank %}
+        <div
+            class="richtext-content"
+            style="
+            font-size: {{ section.settings.content_font_size }};
+            font-weight: {{ section.settings.content_font_weight }};
+            line-height: {{ section.settings.content_line_height }};
+            letter-spacing: {{ section.settings.content_letter_spacing }};
+            color: {{ section.settings.content_color }};
+            text-align: {{ section.settings.content_alignment }};
+            padding: {{ section.settings.content_padding }};
+            font-family: Montserrat, sans-serif;
+            "
+        >
+            {% if section.settings.make_collection_name_capitialize_in_content %}
+                {% assign collection_name = product.metafields.custom.collection_name.value | downcase | capitalize %}
+                {{ section.settings.content | replace: product.metafields.custom.collection_name.value, collection_name }}
+            {% else %}
+                {{ section.settings.content }}
+            {% endif %}
+        </div>
+        {% endif %}
+
+    </div>
+</section>
+
+<style>
+    /* Mobile Responsive Styles */
+    @media (max-width: 768px) {
+        .richtext-section {
+            padding: {{ section.settings.container_padding_mobile }} !important;
+        }
+
+        .richtext-section .richtext-title {
+            font-size: {{ section.settings.heading_font_size_mobile }} !important;
+            line-height: {{ section.settings.heading_line_height_mobile }} !important;
+            letter-spacing: {{ section.settings.heading_letter_spacing_mobile }} !important;
+            padding: {{ section.settings.heading_padding_mobile }} !important;
+            text-align: {{ section.settings.heading_alignment_mobile }} !important;
+        }
+
+        .richtext-content {
+            font-size: {{ section.settings.content_font_size_mobile }} !important;
+            line-height: {{ section.settings.content_line_height_mobile }} !important;
+            letter-spacing: {{ section.settings.content_letter_spacing_mobile }} !important;
+            padding: {{ section.settings.content_padding_mobile }} !important;
+            text-align: {{ section.settings.content_alignment_mobile }} !important;
+        }
+    }
+
+    /* Tablet Responsive Styles */
+    @media (min-width: 769px) and (max-width: 1024px) {
+        .richtext-section {
+            padding: {{ section.settings.container_padding_tablet }} !important;
+        }
+
+        .richtext-section .richtext-title {
+            font-size: {{ section.settings.heading_font_size_tablet }} !important;
+            line-height: {{ section.settings.heading_line_height_tablet }} !important;
+            letter-spacing: {{ section.settings.heading_letter_spacing_tablet }} !important;
+            padding: {{ section.settings.heading_padding_tablet }} !important;
+            text-align: {{ section.settings.heading_alignment_tablet }} !important;
+        }
+
+        .richtext-content {
+            font-size: {{ section.settings.content_font_size_tablet }} !important;
+            line-height: {{ section.settings.content_line_height_tablet }} !important;
+            letter-spacing: {{ section.settings.content_letter_spacing_tablet }} !important;
+            padding: {{ section.settings.content_padding_tablet }} !important;
+            text-align: {{ section.settings.content_alignment_tablet }} !important;
+        }
+    }
+</style>
+
+{% schema %}
+{
+    "name": "Rich Text Only",
+    "settings": [
+        {
+            "type": "header",
+            "content": "Container Settings"
+        },
+        {
+            "type": "text",
+            "id": "container_width",
+            "label": "Container Width",
+            "default": "1200px",
+            "info": "Enter any width (e.g., 800px, 75%, 100%)."
+        },
+        {
+            "type": "text",
+            "id": "container_padding",
+            "label": "Container Padding (Desktop)",
+            "default": "20px",
+            "info": "Enter padding for desktop (e.g., 20px, 1em, 5%)."
+        },
+        {
+            "type": "checkbox",
+            "id": "use_collection_metafields",
+            "label": "Use Collection Metafields (Hero Title & Description)",
+            "default": false
+        },
+        {
+            "type": "checkbox",
+            "id": "make_collection_name_capitialize_in_content",
+            "label": "Capitalize Collection Name In Content",
+            "default": false
+        },
+        
+        {
+            "type": "header",
+            "content": "Container Mobile Settings"
+        },
+        {
+            "type": "text",
+            "id": "container_padding_mobile",
+            "label": "Container Padding (Mobile)",
+            "default": "15px 10px",
+            "info": "Enter padding for mobile devices."
+        },
+        {
+            "type": "text",
+            "id": "container_padding_tablet",
+            "label": "Container Padding (Tablet)",
+            "default": "18px 15px",
+            "info": "Enter padding for tablet devices."
+        },
+        {
+            "type": "header",
+            "content": "Heading Settings"
+        },
+        {
+            "type": "text",
+            "id": "heading",
+            "label": "Heading Text",
+            "default": "Your Custom Heading"
+        },
+        {
+            "type": "select",
+            "id": "heading_tag",
+            "label": "Heading Tag",
+            "default": "h2",
+            "options": [
+                { "value": "h1", "label": "h1" },
+                { "value": "h2", "label": "h2" },
+                { "value": "h3", "label": "h3" },
+                { "value": "h4", "label": "h4" },
+                { "value": "h5", "label": "h5" },
+                { "value": "h6", "label": "h6" },
+                { "value": "p", "label": "p" },
+                { "value": "span", "label": "span" }
+            ]
+        },
+        {
+            "type": "select",
+            "id": "heading_font_weight",
+            "label": "Heading Font Weight",
+            "default": "700",
+            "options": [
+                { "value": "300", "label": "Light (300)" },
+                { "value": "400", "label": "Normal (400)" },
+                { "value": "500", "label": "Medium (500)" },
+                { "value": "600", "label": "Semi-Bold (600)" },
+                { "value": "700", "label": "Bold (700)" },
+                { "value": "900", "label": "Extra Bold (900)" }
+            ]
+        },
+        {
+            "type": "text",
+            "id": "heading_font_size",
+            "label": "Heading Font Size (Desktop)",
+            "default": "32px"
+        },
+        {
+            "type": "text",
+            "id": "heading_line_height",
+            "label": "Heading Line Height (Desktop)",
+            "default": "1.2"
+        },
+        {
+            "type": "text",
+            "id": "heading_letter_spacing",
+            "label": "Heading Letter Spacing (Desktop)",
+            "default": "0px"
+        },
+        {
+            "type": "color",
+            "id": "heading_color",
+            "label": "Heading Color",
+            "default": "#000000"
+        },
+        {
+            "type": "text",
+            "id": "heading_padding",
+            "label": "Heading Padding (Desktop)",
+            "default": "10px 0"
+        },
+        {
+            "type": "select",
+            "id": "heading_alignment",
+            "label": "Heading Alignment (Desktop)",
+            "default": "left",
+            "options": [
+                { "value": "left", "label": "Left" },
+                { "value": "center", "label": "Center" },
+                { "value": "right", "label": "Right" }
+            ]
+        },
+        {
+            "type": "header",
+            "content": "Heading Mobile Settings"
+        },
+        {
+            "type": "text",
+            "id": "heading_font_size_mobile",
+            "label": "Heading Font Size (Mobile)",
+            "default": "24px"
+        },
+        {
+            "type": "text",
+            "id": "heading_font_size_tablet",
+            "label": "Heading Font Size (Tablet)",
+            "default": "28px"
+        },
+        {
+            "type": "text",
+            "id": "heading_line_height_mobile",
+            "label": "Heading Line Height (Mobile)",
+            "default": "1.3"
+        },
+        {
+            "type": "text",
+            "id": "heading_line_height_tablet",
+            "label": "Heading Line Height (Tablet)",
+            "default": "1.25"
+        },
+        {
+            "type": "text",
+            "id": "heading_letter_spacing_mobile",
+            "label": "Heading Letter Spacing (Mobile)",
+            "default": "0px"
+        },
+        {
+            "type": "text",
+            "id": "heading_letter_spacing_tablet",
+            "label": "Heading Letter Spacing (Tablet)",
+            "default": "0px"
+        },
+        {
+            "type": "text",
+            "id": "heading_padding_mobile",
+            "label": "Heading Padding (Mobile)",
+            "default": "8px 0"
+        },
+        {
+            "type": "text",
+            "id": "heading_padding_tablet",
+            "label": "Heading Padding (Tablet)",
+            "default": "9px 0"
+        },
+        {
+            "type": "select",
+            "id": "heading_alignment_mobile",
+            "label": "Heading Alignment (Mobile)",
+            "default": "center",
+            "options": [
+                { "value": "left", "label": "Left" },
+                { "value": "center", "label": "Center" },
+                { "value": "right", "label": "Right" }
+            ]
+        },
+        {
+            "type": "select",
+            "id": "heading_alignment_tablet",
+            "label": "Heading Alignment (Tablet)",
+            "default": "center",
+            "options": [
+                { "value": "left", "label": "Left" },
+                { "value": "center", "label": "Center" },
+                { "value": "right", "label": "Right" }
+            ]
+        },
+        {
+            "type": "header",
+            "content": "Content Settings"
+        },
+        {
+            "type": "richtext",
+            "id": "content",
+            "label": "Content",
+            "default": "<p>Write your content here...</p>"
+        },
+        {
+            "type": "text",
+            "id": "content_font_size",
+            "label": "Content Font Size (Desktop)",
+            "default": "16px"
+        },
+        {
+            "type": "select",
+            "id": "content_font_weight",
+            "label": "Content Font Weight",
+            "default": "400",
+            "options": [
+                { "value": "300", "label": "Light (300)" },
+                { "value": "400", "label": "Normal (400)" },
+                { "value": "500", "label": "Medium (500)" },
+                { "value": "600", "label": "Semi-Bold (600)" },
+                { "value": "700", "label": "Bold (700)" }
+            ]
+        },
+        {
+            "type": "text",
+            "id": "content_line_height",
+            "label": "Content Line Height (Desktop)",
+            "default": "1.5"
+        },
+        {
+            "type": "text",
+            "id": "content_letter_spacing",
+            "label": "Content Letter Spacing (Desktop)",
+            "default": "0px"
+        },
+        {
+            "type": "color",
+            "id": "content_color",
+            "label": "Content Color",
+            "default": "#333333"
+        },
+        {
+            "type": "select",
+            "id": "content_alignment",
+            "label": "Content Alignment (Desktop)",
+            "default": "left",
+            "options": [
+                { "value": "left", "label": "Left" },
+                { "value": "center", "label": "Center" },
+                { "value": "right", "label": "Right" }
+            ]
+        },
+        {
+            "type": "text",
+            "id": "content_padding",
+            "label": "Content Padding (Desktop)",
+            "default": "10px 0"
+        },
+        {
+            "type": "header",
+            "content": "Content Mobile Settings"
+        },
+        {
+            "type": "text",
+            "id": "content_font_size_mobile",
+            "label": "Content Font Size (Mobile)",
+            "default": "14px"
+        },
+        {
+            "type": "text",
+            "id": "content_font_size_tablet",
+            "label": "Content Font Size (Tablet)",
+            "default": "15px"
+        },
+        {
+            "type": "text",
+            "id": "content_line_height_mobile",
+            "label": "Content Line Height (Mobile)",
+            "default": "1.6"
+        },
+        {
+            "type": "text",
+            "id": "content_line_height_tablet",
+            "label": "Content Line Height (Tablet)",
+            "default": "1.55"
+        },
+        {
+            "type": "text",
+            "id": "content_letter_spacing_mobile",
+            "label": "Content Letter Spacing (Mobile)",
+            "default": "0px"
+        },
+        {
+            "type": "text",
+            "id": "content_letter_spacing_tablet",
+            "label": "Content Letter Spacing (Tablet)",
+            "default": "0px"
+        },
+        {
+            "type": "select",
+            "id": "content_alignment_mobile",
+            "label": "Content Alignment (Mobile)",
+            "default": "center",
+            "options": [
+                { "value": "left", "label": "Left" },
+                { "value": "center", "label": "Center" },
+                { "value": "right", "label": "Right" }
+            ]
+        },
+        {
+            "type": "select",
+            "id": "content_alignment_tablet",
+            "label": "Content Alignment (Tablet)",
+            "default": "left",
+            "options": [
+                { "value": "left", "label": "Left" },
+                { "value": "center", "label": "Center" },
+                { "value": "right", "label": "Right" }
+            ]
+        },
+        {
+            "type": "text",
+            "id": "content_padding_mobile",
+            "label": "Content Padding (Mobile)",
+            "default": "8px 0"
+        },
+        {
+            "type": "text",
+            "id": "content_padding_tablet",
+            "label": "Content Padding (Tablet)",
+            "default": "9px 0"
+        }
+    ],
+    "presets": [
+        {
+            "name": "Rich Text Only"
+        }
+    ]
+}
+{% endschema %}

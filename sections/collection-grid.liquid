@@ -1,0 +1,302 @@
+<section class="cf-collection-section">
+  <div class="container">
+    {% if section.settings.title != blank %}
+      <h2 class="cf-collection-title">{{ section.settings.title }}</h2>
+    {% endif %}
+
+    {% if product and product.metafields.custom.collection_name != blank %}
+      {% assign dynamic_handle = product.metafields.custom.collection_name | handleize %}
+      {% assign collection = collections[dynamic_handle] %}
+
+      {% if collection and collection.products_count != blank and collection.products_count > 0 %}
+        <div class="cf-collection-grid">
+          {% for product in collection.products %}
+            <div class="cf-collection-item">
+              <a href="{{ product.url }}" class="cf-collection-link">
+                {% if product.images.size > 0 %}
+                  <div class="cf-image-wrap {% if section.settings.square_image %}is-square{% endif %} {% if product.images.size > 1 %}has-hover{% endif %}">
+                    <img
+                      src="{{ product.images.first | img_url: '800x' }}"
+                      alt="{{ product.title | escape }}"
+                      class="cf-main-image"
+                      loading="lazy" />
+                    {% if product.images.size > 1 %}
+                      <img
+                        src="{{ product.images[1] | img_url: '800x' }}"
+                        alt="{{ product.title | escape }}"
+                        class="cf-hover-image"
+                        loading="lazy" />
+                    {% endif %}
+                  </div>
+                {% endif %}
+                <h3 class="cf-product-title {% if section.settings.stack_titles %}stacked-titles{% endif %}">
+                  <strong>{{ collection.title | upcase }}</strong>
+                  <span>
+                    {% if section.settings.stack_titles %}
+                      {{ product.title | replace: product.metafields.custom.collection_name, "" | capitalize }}
+                    {% else %}
+                      {{ product.title | upcase | replace: product.metafields.custom.collection_name, "" }}
+                    {% endif %}
+                  </span>
+                </h3>
+              </a>
+            </div>
+          {% endfor %}
+        </div>
+      {% else %}
+        <p>No products found for collection: {{ product.metafields.custom.collection_name }}</p>
+      {% endif %}
+    {% else %}
+      <p>No collection metafield found for this product.</p>
+    {% endif %}
+  </div>
+</section>
+
+
+{% schema %}
+  {
+    "name": "Dynamic Collection Grid",
+    "settings": [
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Section Title",
+        "default": "COLLECTION"
+      }, {
+        "type": "checkbox",
+        "id": "apply_two_column_mobile",
+        "label": "Apply Two Column Layout (Mobile)",
+        "default": false
+      }, {
+        "type": "checkbox",
+        "id": "square_image",
+        "label": "Show square images (1:1 ratio)",
+        "default": false
+      }, {
+        "type": "text",
+        "id": "image_aspect_ratio",
+        "label": "Image Aspect Ratio",
+        "default": "1 / 1"
+      }, {
+        "type": "checkbox",
+        "id": "stack_titles",
+        "label": "Stack Titles & Capitalize",
+        "default": true
+      }
+    ],
+    "presets": [
+      {
+        "name": "Dynamic Collection Grid"
+      }
+    ]
+  }
+{% endschema %}
+
+{% style %}
+  .cf-image-wrap.is-square {
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .cf-image-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .cf-image-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    /* smooth animation */
+    transition: opacity 0.45s cubic-bezier(0.4, 0, 0.2, 1)
+    , transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: opacity
+    , transform;
+    backface-visibility: hidden;
+    pointer-events: none;
+  }
+  .cf-main-image,
+  .cf-hover-image {
+    transform: scale(1);
+  }
+  .cf-collection-item:hover .cf-image-wrap.has-hover img {
+    transform: scale(1.06);
+  }
+  .cf-hover-image {
+    transition-delay: 0.05s;
+  }
+
+  .cf-collection-section {
+    padding: 50px 0;
+    text-align: center;
+  }
+
+  .cf-collection-title {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 40px;
+    font-weight: 700;
+    color: #35383A;
+  }
+
+  .cf-collection-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+
+  .cf-collection-item {
+    text-align: center;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .cf-image-wrap {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+
+  .cf-image-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .cf-image-wrap {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #F3F3F3;
+  }
+
+  .cf-image-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .cf-image-wrap.has-hover .cf-main-image {
+    opacity: 1;
+  }
+
+  .cf-image-wrap.has-hover .cf-hover-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+  }
+
+  .cf-collection-item:hover .cf-image-wrap.has-hover .cf-main-image {
+    opacity: 0;
+  }
+
+  .cf-collection-item:hover .cf-image-wrap.has-hover .cf-hover-image {
+    opacity: 1;
+  }
+
+  .cf-product-title {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 12px 0 8px;
+    color: #848990;
+    font-family: "Montserrat"
+    , sans-serif;
+    text-align: left;
+    line-height: 19px
+  }
+
+  .cf-product-title strong {
+    font-weight: 600;
+    color: #35383A;
+  }
+  .cf-image-wrap {
+      {% if section.settings.apply_two_column_mobile %}
+        aspect-ratio: {{ section.settings.image_aspect_ratio | default: '1/1' }} !important;
+      {% else %}
+        aspect-ratio: 1.55 / 1 !important;
+      {% endif %}
+    }
+
+  @media (max-width: 767px) {
+    .cf-collection-section {
+      padding: 30px 0 !important;
+    }
+    .cf-collection-title {
+      font-size: 20px !important;
+      margin-bottom: 25px !important;
+    }
+    .cf-collection-grid {
+      {% if section.settings.apply_two_column_mobile %}
+        grid-template-columns: repeat(2, 1fr) !important;
+      {% else %}
+        grid-template-columns: 1fr !important;
+      {% endif %}
+      gap: 12px !important;
+      padding: 0 10px !important;
+    }
+
+    .cf-collection-item {
+      background: transparent !important;
+    }
+
+    .cf-image-wrap {
+      height: auto !important;
+      {% if section.settings.apply_two_column_mobile %}
+        aspect-ratio: {{ section.settings.image_aspect_ratio | default: '1/1' }} !important;
+      {% else %}
+        aspect-ratio: 1.55 / 1 !important;
+      {% endif %}
+      background: #f5f5f5 !important;
+      border-radius: 8px !important;
+    }
+
+    .cf-image-wrap img {
+      object-fit: contain !important;
+      padding: 0 !important;
+      transform-origin: center !important;
+    }
+
+    .cf-product-title {
+      font-size: 16px !important;
+      font-weight: 700 !important;
+      text-transform: uppercase !important;
+      color: #000 !important;
+      margin: 12px 0 !important;
+      letter-spacing: 0.5px !important;
+      line-height: 19px !important;
+      display: block !important;
+    }
+
+    .cf-product-title strong {
+      font-weight: 600 !important;
+      color: #000 !important;
+      display: inline !important;
+    }
+
+    .cf-product-title span {
+      color: #848990 !important;
+      font-weight: 500 !important;
+      display: inline !important;
+      margin-left: 2px !important;
+    }
+  }
+    .cf-product-title.stacked-titles {
+    display: flex !important;
+    flex-direction: column !important;
+    text-transform: capitalize !important;
+  }
+  .cf-product-title.stacked-titles strong,
+  .cf-product-title.stacked-titles span {
+    display: block !important;
+    margin: 0 !important;
+  }
+{% endstyle %}

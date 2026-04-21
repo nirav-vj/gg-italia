@@ -1,0 +1,15 @@
+/*============ SECTION TITLE WITH BUTTON =============*/
+.wpbingo-section--title-button .wpbingo-section__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.wpbingo-section--title-button .wpbingo-button a {
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+  transition: all 0.2s ease;
+}
+.wpbingo-section--title-button .wpbingo-button a i {
+  margin-left: 15px;
+}

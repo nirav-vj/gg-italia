@@ -1,0 +1,260 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "list-collections-template",
+      "disabled": true,
+      "settings": {
+        "display_type": "all",
+        "style_collection_list": "style_1",
+        "sort": "alphabetical",
+        "heading": "",
+        "heading_font_size": 28,
+        "heading_font_weight": "700",
+        "heading_line_height": 1.4,
+        "heading_color": "#000000",
+        "heading_alignment": "left",
+        "column1": 4,
+        "column2": 3,
+        "column3": 1,
+        "column4": 1,
+        "blue_heading": "G&G ITALIA COLLECTIONS",
+        "black_heading": "REQUEST A CATALOGUE",
+        "paragraph1": "Our 2026 G & G Italia catalogue showcases our collections of luxury outdoor furniture which comes in a range of finishes, including teak, powdercoated aluminium and weaves.",
+        "paragraph2": "With environmentally friendly fabrics, our range of weather and UV-resistant collections are available in a wide range of colours.",
+        "link_text": "See all collections",
+        "link_url": "shopify://collections",
+        "button_text": "REQUEST A CATALOGUE",
+        "button_url": ""
+      }
+    },
+    "slideshow_GXKtXt": {
+      "type": "slideshow",
+      "blocks": {
+        "image_XzianX": {
+          "type": "image",
+          "settings": {
+            "title": "slider_1",
+            "image": "shopify://shop_images/fgYEDsxw.jpg",
+            "image_mobi": "shopify://shop_images/sMkjjwFw.jpg",
+            "size_img": "cover",
+            "pos_img": "center_center",
+            "caption_width": "",
+            "vertical_align": "middle",
+            "horizontal_align": "center",
+            "align": "center",
+            "padding": "0% 0% 0% 0%",
+            "size_img_mobi": "cover",
+            "pos_img_mobi": "center_center",
+            "disable_absolute": true,
+            "vertical_align_mobi": "middle",
+            "horizontal_align_mobi": "left",
+            "align_mobi": "left",
+            "padding_mobi": "0% 0% 0% 0%"
+          }
+        },
+        "title_7LYwwn": {
+          "type": "title",
+          "disabled": true,
+          "settings": {
+            "slide_name": "slider_1",
+            "title": "PRODUCTS",
+            "heading_tag": "h2",
+            "font": "Montserrat",
+            "color": "#ffffff",
+            "text_uppercase": false,
+            "font_size": 64,
+            "line_height": 25,
+            "letter_spacing": 10,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "effect": "leftright",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 30,
+            "line_height_mobi": 35,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "image_XzianX",
+        "title_7LYwwn"
+      ],
+      "custom_css": [
+        ".wpbingo-slideshow__item {height: 100%;}"
+      ],
+      "name": "Slideshow",
+      "settings": {
+        "max_width": "",
+        "container_margin": "",
+        "fullwidth": true,
+        "navigation": true,
+        "navigation_bg_transparent": false,
+        "pagination": true,
+        "fade": true,
+        "autoplay": true,
+        "show_line_progress": false,
+        "caption_hide": true,
+        "autoplay_speed": "8000",
+        "min_height_slider": "",
+        "border_arrow": "0px 0px 0px 0px",
+        "border_radius_arrow": "0px 0px 0px 0px",
+        "bg_arrow": "#000000",
+        "border_color_arrow": "#000000",
+        "color_arrow": "#000000",
+        "bg_arrow_hover": "#000000",
+        "border_color_arrow_hover": "#000000",
+        "color_arrow_hover": "#000000",
+        "border_dots": "0px 0px 0px 0px",
+        "border_radius_dots": "0px 0px 0px 0px",
+        "bg_dots": "#000000",
+        "border_color_dots": "#000000",
+        "bg_dots_hover": "#000000",
+        "border_color_dots_hover": "#000000"
+      }
+    },
+    "all_product_filter_KWdcXY": {
+      "type": "all-product-filter",
+      "name": "Collection Filter",
+      "settings": {
+        "collections": [
+          "outdoor-sofas",
+          "outdoor-armchairs",
+          "outdoor-footstools",
+          "outdoor-coffee-tables",
+          "outdoor-side-tables",
+          "outdoor-dining-tables",
+          "outdoor-dining-chairs",
+          "outdoor-barstools",
+          "outdoor-corner-units",
+          "outdoor-daybeds",
+          "outdoor-swings",
+          "outdoor-sunbeds",
+          "outdoor-parasols"
+        ],
+        "show_collection_name": true,
+        "show_empty_collection": true,
+        "show_heading": true,
+        "show_description": false,
+        "show_product_conter": false,
+        "apply_two_column_mobile": false,
+        "spacing": "10px | 10px",
+        "seo_description": "Dining chairs where aesthetics and modern design is combined with high quality and excellent comfort.",
+        "title_alignment": "center",
+        "description_alignment": "center",
+        "title_margin": "40px | 40px",
+        "description_margin": "10px | 30px",
+        "dropdown_alignment": "start",
+        "image_aspect_ratio": "3 / 2",
+        "stack_product_titles": true
+      }
+    },
+    "featured_title_NMYTx9": {
+      "type": "featured-title",
+      "blocks": {
+        "title_6W4NEt": {
+          "type": "title",
+          "settings": {
+            "title": "DISCOVER G&G ITALIA’S OUTDOOR FURNITURE, WHERE TIMELESS ELEGANCE MEETS LASTING COMFORT",
+            "heading_tag": "h2",
+            "font": "Montserrat , sans-serif",
+            "color": "#36383a",
+            "font_size": 25,
+            "line_height": 27,
+            "letter_spacing": 0,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "align": "left",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 20,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 20px 0px",
+            "align_mobi": "left",
+            "width_mobi": 100
+          }
+        },
+        "title_d8jpPn": {
+          "type": "title",
+          "settings": {
+            "title": "Bringing timeless beauty and comfort to every outdoor space. Each piece is crafted to withstand the elements, offering effortless enjoyment and long-term durability all year round. Expertly made from the finest teak, aluminium, and high-quality synthetic fibres, our furniture combines strength with sophisticated design. These pieces aren’t just made to last, they’re designed to become enduring centrepieces in your outdoor living area.",
+            "heading_tag": "h2",
+            "font": "Montserrat, sans-serif",
+            "color": "#35383a",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "50px 0px 0px 0px",
+            "align": "left",
+            "width": 100,
+            "color_mobi": "#35383a",
+            "font_size_mobi": 14,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "left",
+            "width_mobi": 100
+          }
+        },
+        "title_dQemQd": {
+          "type": "title",
+          "settings": {
+            "title": "Investing in G&G Italia means investing in lasting quality. Our collections are built to resist all weather conditions, ensuring lasting comfort, elegance, and performance. With craftsmanship that stands the test of time, their value extends far beyond their cost. Engineered for open-air living, our furniture remains resilient against sun exposure, humidity, and temperature changes. Season after season, G&G Italia’s designs preserve their beauty, comfort, and functionality, allowing you to enjoy outdoor living at its finest.",
+            "heading_tag": "h2",
+            "font": "Montserrat, sans-serif",
+            "color": "#35383a",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "20px 0px 0px 0px",
+            "align": "left",
+            "width": 100,
+            "color_mobi": "#35383a",
+            "font_size_mobi": 14,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "left",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_6W4NEt",
+        "title_d8jpPn",
+        "title_dQemQd"
+      ],
+      "custom_css": [
+        "@media (max-width: 768px) {.heading-1, .heading-2, .heading-3 {text-align: center !important; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#f9f9f9",
+        "padding": "80px 0 80px 0",
+        "margin": "50px 0 -60px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_GXKtXt",
+    "all_product_filter_KWdcXY",
+    "featured_title_NMYTx9"
+  ]
+}

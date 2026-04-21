@@ -1,0 +1,849 @@
+<style>
+
+  .professional-form-section .container {
+    max-width: 1300px !important;
+    padding: 0;
+    margin: 0 auto;
+  }
+
+  .professional-form-section {
+    padding: 100px 0;
+    color: #35383A;
+    font-family: 'Montserrat'
+    , sans-serif;
+  }
+
+  .professional-row {
+    display: flex;
+    gap: 110px;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .professional-left {
+    width: 100%;
+    max-width: 600px;
+    flex: 0 1 600px;
+  }
+
+  .professional-right {
+    width: 100%;
+    max-width: 520px;
+    flex: 0 1 520px;
+  }
+
+  .professional-title {
+    margin-bottom: 24px;
+    letter-spacing: 0;
+    color: #35383A;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 25px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+  }
+
+  .professional-subtitle {
+    margin-bottom: 24px;
+    color: #35383A;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0;
+  }
+
+  .professional-instruction {
+    font-size: 16px;
+    margin-bottom: 36px;
+    color: #35383A;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .form-group {
+    position: relative;
+    width: 100%;
+    margin: 0 !important;
+  }
+
+  .form-group.required::after {
+    content: "*";
+    color: #e02b27;
+    position: absolute;
+    top: 0;
+    right: -15px;
+    font-family: 'Montserrat';
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 12px 20px;
+    border: 1px solid #35383A;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #35383A;
+    background: #fff;
+    transition: border-color 0.3s;
+    height: 55px;
+    font-family: 'Montserrat';
+  }
+
+  .custom-select-wrapper select {
+    color: #848990;
+  }
+
+  /* When user selects a valid country */
+  .custom-select-wrapper select:valid {
+    color: #35383A;
+  }
+
+  /* Optional: dropdown list color */
+  .custom-select-wrapper select option {
+    color: #35383A;
+  }
+
+  /* Placeholder option */
+  .custom-select-wrapper select option[value=""] {
+    color: #848990;
+  }
+
+  .form-group textarea {
+    height: auto;
+  }
+
+  .form-group input::placeholder,
+  .form-group textarea::placeholder {
+    color: #848990;
+    font-family: 'Montserrat';
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: #35383A;
+  }
+
+  .telephone-row {
+    display: flex;
+    gap: 10px;
+  }
+
+  .telephone-row .phone-input-wrapper {
+    flex: 1;
+    display: flex;
+    gap: 10px;
+  }
+
+  /* Override snippet styles if needed */
+  .professional-form-section .iti {
+    width: 120px !important;
+  }
+  .custom-select-wrapper {
+    position: relative;
+    margin: 0 !important;
+  }
+
+  .custom-select-wrapper select {
+    appearance: none;
+    background-image: url("data:image/svg+xml, %3Csvg width='12' height='7' viewBox='0 0 12 7' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%2335383A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 20px center;
+  }
+
+  .full-width {
+    grid-column: 1 / -1;
+  }
+
+  .form-checks {
+    margin: 48px 0 32px;
+  }
+
+  .custom-control {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+
+  .custom-control-input {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    margin: 0;
+    accent-color: #35383A;
+  }
+
+  .custom-control-label {
+    cursor: pointer;
+    color: #35383A;
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 30px;
+    letter-spacing: 0;
+    padding-left: 11px;
+  }
+
+  .custom-control-label a {
+    color: inherit;
+    text-decoration: underline;
+  }
+
+  .form-actions {
+    display: flex;
+    justify-content: start;
+    margin-top: 20px;
+  }
+
+  .submit-btn {
+    width: 100%;
+    max-width: 100%;
+    background: transparent;
+    border: 1px solid #35383A;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    color: #35383A;
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 25px;
+    letter-spacing: 0;
+    text-align: center;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .submit-btn:hover {
+    background: #35383A;
+    color: #fff;
+  }
+
+  /* Right Column Styling */
+  .benefits-card {
+    background: #F9F9F9;
+    padding: 60px 78px;
+    border-radius: 10px;
+    margin-bottom: 100px;
+    width: 486px;
+    height: 947px;
+  }
+
+  .benefits-intro {
+    margin-bottom: 24px;
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0;
+  }
+
+  .benefits-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .benefits-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 18px;
+    color: #35383A;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0;
+  }
+  .benefits-list li:last-child {
+    margin-bottom: 0;
+  }
+
+  .check-icon {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border: 1.5px solid #848990;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("data:image/svg+xml, %3Csvg width='16' height='12' viewBox='0 0 20 15' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1.5 8.85484L5.54458 12.815C5.93332 13.1956 6.55505 13.1956 6.9438 12.815L18.5 1.5' stroke='%2359C66C' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 14px;
+    margin-top: 4px;
+  }
+
+  .featured-image-wrapper {
+    border-radius: 15px;
+    overflow: hidden;
+  }
+
+  .featured-image {
+    width: 486px;
+    display: block;
+    object-fit: cover;
+    height: 688px;
+    border-radius: 10px;
+  }
+
+
+  .placeholder-svg {
+    width: 100%;
+    height: 400px;
+    background: #eee;
+  }
+
+  .custom-control-label::before {
+    width: 20px;
+    height: 20px;
+    border: 1px solid #35383A
+  }
+
+  .custom-checkbox .custom-control-input:checked~.custom-control-label::after {
+    height: 20px;
+    width: 20px;
+  }
+
+  @media (max-width: 1440px) {
+    .professional-row {
+      gap: clamp(40px, 8vw, 155px);
+    }
+
+    .professional-form-section .container {
+      padding: 0 20px;
+    }
+
+
+  }
+
+  @media (max-width: 1200px) {
+    .benefits-card {
+      padding: 40px 60px;
+    }
+  }
+
+  @media (max-width: 991px) {
+    .professional-row {
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .professional-left,
+    .professional-right {
+      {% comment %} max-width: 100%;
+    {% endcomment %}
+    flex: 0 1 auto;
+  }
+
+  .professional-left {
+    padding-right: 10px;
+  }
+
+  .benefits-card {
+    width: 100%;
+    height: auto;
+    padding: 40px 20px;
+    margin-bottom: 40px;
+  }
+
+  .featured-image {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+  }
+
+  .professional-header {
+    {% comment %} text-align: center;
+  {% endcomment %}
+}
+
+.submit-btn {
+  max-width: 100%;
+}
+}
+
+@media (max-width: 767px) {
+  .professional-form-section {
+    padding: 40px 0;
+  }
+
+  .professional-title {
+    font-size: 24px;
+    line-height: 30px;
+    margin-bottom: 20px;
+  }
+
+  .professional-subtitle,
+  .professional-instruction {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .benefits-intro,
+  .benefits-list li {
+    font-size: 17px;
+    line-height: 24px;
+  }
+
+  .form-grid {
+    gap: 16px;
+  }
+}
+</style>
+
+<section class="professional-form-section">
+  <div class="container">
+    <div class="professional-row">
+      <!-- Left Column: Form -->
+      <div class="professional-left">
+        <div class="professional-header">
+          <h1 class="professional-title">PROFESSIONALS</h1>
+          <p class="professional-subtitle">
+            Interior designers, architects, retailers and verified design professionals will be granted access to 3D files, technical sheets, high-resolution images and other marketing resources.
+          </p>
+          <p class="professional-instruction">To apply, please complete the form below:</p>
+        </div>
+
+        <!-- {% form 'contact'          , id: ''          , class: 'professional-form' %} -->
+        <form id="professionalForm" class="professional-form">
+
+          {% if form.posted_successfully? %}
+            <div class="alert alert-success">
+              Thank you for your application! We'll be in touch soon.
+            </div>
+          {% endif %}
+
+          {% if form.errors %}
+            <div class="alert alert-danger">
+              {{ form.errors | default_errors }}
+            </div>
+          {% endif %}
+
+          <div class="form-grid">
+            <input
+              type="hidden"
+              placeholder="First name"
+              name="contact[source_type]"
+              value="Professional"
+              required>
+
+            <div class="form-group full-width required">
+              <input
+                type="text"
+                name="contact[first_name]"
+                placeholder="First name"
+                required>
+            </div>
+
+            <div class="form-group full-width required">
+              <input
+                type="text"
+                name="contact[last_name]"
+                placeholder="Last name"
+                required>
+            </div>
+
+            <div class="form-group full-width required">
+              <input
+                type="email"
+                name="contact[email]"
+                placeholder="Email address"
+                required>
+            </div>
+
+            <div class="form-group telephone-group full-width required">
+              <div class="telephone-row">
+                {% render 'country-code-select'
+                  , id: 'country_code'
+                  , name: 'contact[country_code]'
+                  , default: '+34'
+                  , border-color: '#35383A' %}
+                <input
+                  type="tel"
+                  name="contact[phone]"
+                  id="phone"
+                  placeholder="Phone number"
+                  required>
+              </div>
+            </div>
+
+            <div class="form-group custom-select-wrapper full-width required">
+              <select name="contact[profile]" required>
+                <option
+                  value=""
+                  disabled
+                  selected>Select your profile</option>
+                {% assign profile_options = section.settings.profile_options | split: ',' %}
+                {% for option in profile_options %}
+                  <option value="{{ option | strip }}">{{ option | strip }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="form-group custom-select-wrapper full-width required">
+              <select name="contact[country]" required>
+                <option value="">Select your country</option>
+                {% assign country_options = section.settings.country_options | split: ',' %}
+                {% for option in country_options %}
+                  <option value="{{ option | strip }}">{{ option | strip }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="form-group full-width required">
+              <input
+                type="text"
+                name="contact[company_name]"
+                placeholder="Company name"
+                required>
+            </div>
+
+            <div class="form-group full-width">
+              <input
+                type="url"
+                name="contact[website]"
+                placeholder="Website">
+            </div>
+
+            <div class="form-group full-width required">
+              <input
+                type="text"
+                name="contact[delivery_address]"
+                placeholder="Delivery address"
+                required>
+            </div>
+
+            <div class="form-group full-width required">
+              <input
+                type="text"
+                name="contact[fiscal_number]"
+                placeholder="Fiscal number"
+                required>
+            </div>
+
+            <div class="form-group full-width required">
+              <input
+                type="text"
+                name="contact[invoicing_address]"
+                placeholder="Invoicing address"
+                required>
+            </div>
+
+            <div class="form-group custom-select-wrapper full-width required">
+              <select name="contact[how_did_you_find_us]" required>
+                <option value="" disabled>How did you find us?</option>
+                {% assign how_did_you_hear_options = section.settings.how_did_you_hear_options | split: ',' %}
+                {% for option in how_did_you_hear_options %}
+                  <option value="{{ option | strip }}">{{ option | strip }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="form-group full-width">
+              <textarea
+                name="contact[body]"
+                rows="7"
+                placeholder="Write a comment..."></textarea>
+            </div>
+          </div>
+
+          <div class="form-checks">
+            <div class="custom-control custom-checkbox">
+              <input
+                type="checkbox"
+                class="custom-control-input"
+                id="privacy-policy"
+                name="contact[privacy_policy]"
+                required>
+              <label class="custom-control-label" for="privacy-policy">
+                I have read and accept the
+                <a href="/policies/privacy-policy">privacy policy</a>. *
+              </label>
+            </div>
+
+            <div class="custom-control custom-checkbox">
+              <input
+                type="checkbox"
+                class="custom-control-input"
+                id="newsletter"
+                name="contact[newsletter]">
+              <label class="custom-control-label" for="newsletter">
+                I want to subscribe to the newsletter and stay up to date with the latest news and updates.
+              </label>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button
+              type="submit"
+              class="submit-btn"
+              id="SubmitBtnProf">SUBMIT FORM</button>
+          </div>
+        <!-- {% endform %} -->
+        </form>
+        <div id="form-message" style="display:none; margin-top:10px; font-family: 'Montserrat'; font-size: 14px;"></div>
+      </div>
+
+      <!-- Right Column: Benefits & Image -->
+      <div class="professional-right">
+        <div class="benefits-card">
+          <p class="benefits-intro">
+            Unlock exclusive trade benefits with G&G Italia, tailored to support your outdoor projects wherever they are.
+          </p>
+          <ul class="benefits-list">
+            <li>
+              <span class="check-icon"></span>
+              Catalogue updates and new trends.
+            </li>
+            <li>
+              <span class="check-icon"></span>
+              Assistance with scaled floor plans and outdoor furniture proposals.
+            </li>
+            <li>
+              <span class="check-icon"></span>
+              3D models, technical specifications and marketing assets.
+            </li>
+            <li>
+              <span class="check-icon"></span>
+              Rope and fabric samples to support your design process.
+            </li>
+            <li>
+              <span class="check-icon"></span>
+              Update on new product launches and project showcases.
+            </li>
+            <li>
+              <span class="check-icon"></span>
+              Tailored one-by-one orders and fully bespoke production services.
+            </li>
+            <li>
+              <span class="check-icon"></span>
+              Immediate access to in-stock items ready for Quick-Ship.
+            </li>
+            <li>
+              <span class="check-icon"></span>
+              Flexible delivery options to your warehouse or to your end client.
+            </li>
+          </ul>
+        </div>
+
+        <div class="featured-image-wrapper">
+          {% if section.settings.image != blank %}
+            <img
+              src="{{ section.settings.image | image_url: width: 1000 }}"
+              alt="Professional Trade Image"
+              class="featured-image"
+              width="1000"
+              height="{{ 1000 | divided_by: section.settings.image.aspect_ratio | round }}"
+              loading="lazy">
+          {% else %}
+            {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-svg' }}
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+  {
+    "name": "Professional Form New",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "image",
+        "label": "Featured Image (Right Column)"
+      },
+      {
+        "type": "text",
+        "id": "profile_options",
+        "label": "Profile Options (comma separated)",
+        "default": "Architect,Interior Designer,Landscape Designer,Developer,Retailer,Other"
+      },
+      {
+        "type": "text",
+        "id": "country_options",
+        "label": "Country Options (comma separated)",
+        "default": "Spain,Italy,France,Germany,United Kingdom,United States,Other"
+      },
+      {
+        "type": "text",
+        "id": "how_did_you_hear_options",
+        "label": "How Did You Hear About Us Options (comma separated)",
+        "default": "Facebook,Instagram,Google / Search engine,Email or Newsletter,Word of mouth,Other"
+      }, {
+        "type": "text",
+        "id": "webhook_1",
+        "label": "Webhook URL 1",
+        "default": "https://hook.eu2.make.com/390w1km1c5gdcqmgdpdy6hwapv57rgxs"
+      }, {
+        "type": "text",
+        "id": "webhook_2",
+        "label": "Webhook URL 2",
+        "default": "https://hook.eu2.make.com/wa18s46fj7tyrpy8h3mx6rax9oba28hx"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Professional Form New"
+      }
+    ]
+  }
+{% endschema %}
+
+<script>
+  window.WEBHOOK_1 = "{{ section.settings.webhook_1 }}";
+  window.WEBHOOK_2 = "{{ section.settings.webhook_2 }}";
+</script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const form = document.querySelector('#professionalForm');
+    const messageBox = document.getElementById('form-message');
+    const phoneInput = document.getElementById('phone');
+
+    if (!form) return;
+
+    // Allow only numbers in phone field
+    phoneInput.addEventListener('input', function () {
+      this.value = this.value.replace(/\D/g, '');
+    });
+
+    function showMessage(msg, type) {
+      if (!messageBox) return;
+
+      messageBox.style.display = 'block';
+      messageBox.innerHTML = msg;
+      messageBox.style.color = type === 'error' ? '#e02b27' : '#28a745';
+
+      setTimeout(() => {
+        messageBox.style.display = 'none';
+      }, 5000);
+    }
+
+    form.addEventListener('submit', function (e) {
+      if (form.dataset.sent === "true") return;
+
+      e.preventDefault();
+
+      const phoneValue = phoneInput.value.trim();
+
+      if (phoneValue.length < 7 || phoneValue.length > 15) {
+        showMessage('Please enter a valid phone number.', 'error');
+        return;
+      }
+
+      const formData = new FormData(form);
+      const makeData = new FormData();
+          
+      const firstName = formData.get('contact[first_name]') || '';
+      const lastName = formData.get('contact[last_name]') || '';
+      const fullName = (firstName + ' ' + lastName).trim();
+          
+      makeData.append('name', fullName);
+      makeData.append('email', formData.get('contact[email]'));
+      makeData.append('phone', (formData.get('contact[country_code]') || '') + (formData.get('contact[phone]') || ''));
+      makeData.append('profile', formData.get('contact[profile]'));
+      makeData.append('country', formData.get('contact[country]'));
+      makeData.append('company_name', formData.get('contact[company_name]'));
+      makeData.append('website', formData.get('contact[website]'));
+      makeData.append('delivery_address', formData.get('contact[delivery_address]'));
+      makeData.append('fiscal_number', formData.get('contact[fiscal_number]'));
+      makeData.append('invoicing_address', formData.get('contact[invoicing_address]'));
+      makeData.append('how_found', formData.get('contact[how_did_you_find_us]'));
+      makeData.append('comments', formData.get('contact[body]'));
+      makeData.append('form_type', 'Professional Page');
+
+      const submitBtn = form.querySelector('.submit-btn');
+      const originalBtnText = submitBtn.innerText;
+      submitBtn.innerText = 'SENDING...';
+      submitBtn.disabled = true;
+
+      const webhook1 = window.WEBHOOK_1;
+      const webhook2 = window.WEBHOOK_2;
+
+      // Clone FormData (VERY IMPORTANT)
+      function cloneFormData(fd) {
+          const newFd = new FormData();
+          for (let [key, value] of fd.entries()) {
+              newFd.append(key, value);
+          }
+          return newFd;
+      }
+
+    const requests = [];
+
+    if (webhook1 && webhook1.trim() !== "") {
+      requests.push(
+          fetch(webhook1, {
+              method: "POST",
+              body: cloneFormData(makeData)
+          })
+      );
+    }
+
+    if (webhook2 && webhook2.trim() !== "") {
+      requests.push(
+          fetch(webhook2, {
+              method: "POST",
+              body: cloneFormData(makeData)
+          })
+      );
+    }
+
+    // Safety: if no webhook provided
+    if (requests.length === 0) {
+      showMessage("No webhook configured.", "#e02b27");
+      return;
+    }
+
+    Promise.all(requests)
+      .then(responses => {
+          const allSuccess = responses.every(res => res.ok);
+
+          if (allSuccess) {
+              showMessage("Thank you! Your request has been submitted successfully.", "#28a745");
+              form.reset();
+          } else {
+              throw new Error("One of the webhook submissions failed");
+          }
+      })
+      .catch(err => {
+          console.error("Submission Error:", err);
+          showMessage("Something went wrong. Please try again later.", "#e02b27");
+      })
+      .finally(() => {
+          if (submitBtn) {
+              submitBtn.innerText = originalBtnText;
+              submitBtn.disabled = false;
+          }
+      });
+    });
+  });
+</script>

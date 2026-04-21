@@ -1,0 +1,753 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "settings": {
+        "enable": true,
+        "bgimage": true,
+        "image": "shopify:\/\/shop_images\/bg-breadcrumb_2d6b0309-5c33-4c5e-b6ce-76160d129203.webp",
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "center"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "enable": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "featured_title_tQgGLT": {
+      "type": "featured-title",
+      "blocks": {
+        "title_HWdBA9": {
+          "type": "title",
+          "settings": {
+            "title": "TEAK",
+            "font": "",
+            "color": "#000000",
+            "font_size": 36,
+            "line_height": 35,
+            "letter_spacing": 0,
+            "font_weight": "200",
+            "margin": "60px 0 0px 0",
+            "align": "left",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 22,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "30px 0 30px 0",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_HWdBA9"
+      ],
+      "name": "Title",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "",
+        "color_bg": "",
+        "width_bg": "full",
+        "padding_bg": ""
+      }
+    },
+    "image_text_section_m333Wy": {
+      "type": "image-text-section",
+      "name": "Image and Text Section",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Teak.jpg",
+        "full_width": true,
+        "image_width": 50,
+        "image_position": "right",
+        "heading": "",
+        "text": "<p>Our furniture is made from superior quality indonesian teak wood. This wood has silica and natural oils that make it naturally resistant to termites and other pests. It makes the teak great for both outdoor and indoor environments.<\/p><p>Indonesian teak is very durable and resilient. With proper maintenance, it can last for several decades without becoming damaged. It’s resistant to regular wear and tear, and ages gracefully. The grain, pattern and color stand out even after years of use and gentle care, which makes Indonesian teak furniture a popular choice.<\/p>",
+        "link": "",
+        "link_text": "READ MORE"
+      }
+    },
+    "image_text_section_Tp9W8w": {
+      "type": "image-text-section",
+      "name": "Image and Text Section",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Teak-chair.jpg",
+        "full_width": true,
+        "image_width": 50,
+        "image_position": "left",
+        "heading": "",
+        "text": "<p>Unlike soft wood, teak doesn’t swell when it’s exposed to moisture and it is unlikely to develop decay. The wood’s natural resilience coupled with proper maintenance can ensure that the outdoor furniture lasts a long time.<\/p><p>Teak is classed as the most premium wood on the planet and therefore the most suitable species for outdoor furniture. Beyond its beauty, teak possesses some natural properties that other woods don’t have. It is extremely durable, stable, water and weather resistant. This is due to the high levels of natural oils which result in minimal moisture absorption, giving it great stability. Moreover, the wood is extremely resistant to fungi, as well as against parasite attacks and insects.<\/p>",
+        "link": "",
+        "link_text": "READ MORE"
+      }
+    },
+    "featured_image_with_text_hUjnLT": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_FXAUwP": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "color_title": "#000000",
+            "font_size_title": 36,
+            "line_height_title": 40,
+            "letter_spacing_title": 0,
+            "font_weight_title": "200",
+            "margin_title": "0px 0px 40px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 24,
+            "margin_desc": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 30,
+            "line_height_title_mobi": 40,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 25,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_FXAUwP"
+      ],
+      "disabled": true,
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "content_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "right",
+        "padding": "",
+        "margin": "50px 0 |50px 0 |50px 0 | 30px 0",
+        "title": "",
+        "desc": "<p>Our furniture is made from superior quality indonesian teak wood. This wood has silica and natural oils that make it naturally resistant to termites and other pests. It makes the teak great for both outdoor and indoor environments.<\/p><p>Indonesian teak is very durable and resilient. With proper maintenance, it can last for several decades without becoming damaged. It’s resistant to regular wear and tear, and ages gracefully. The grain, pattern and color stand out even after years of use and gentle care, which makes Indonesian teak furniture a popular choice.<\/p>",
+        "content_font_weight": "300",
+        "button": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/Teak.jpg"
+      }
+    },
+    "featured_image_with_text_HjJYM6": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_iUyYLW": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "color_title": "#000000",
+            "font_size_title": 36,
+            "line_height_title": 40,
+            "letter_spacing_title": 0,
+            "font_weight_title": "200",
+            "margin_title": "0px 0px 40px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 24,
+            "margin_desc": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 30,
+            "line_height_title_mobi": 40,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 25,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_iUyYLW"
+      ],
+      "disabled": true,
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "content_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "left",
+        "padding": "",
+        "margin": "80px 0 |50px 0 |50px 0 | 30px 0",
+        "title": "",
+        "desc": "<p>Unlike soft wood, teak doesn’t swell when it’s exposed to moisture and it is unlikely to develop decay. The wood’s natural resilience coupled with proper maintenance can ensure that the outdoor furniture lasts a long time.<\/p><p>Teak is classed as the most premium wood on the planet and therefore the most suitable species for outdoor furniture. Beyond its beauty, teak possesses some natural properties that other woods don’t have. It is extremely durable, stable, water and weather resistant. This is due to the high levels of natural oils which result in minimal moisture absorption, giving it great stability. Moreover, the wood is extremely resistant to fungi, as well as against parasite attacks and insects.<\/p>",
+        "content_font_weight": "300",
+        "button": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/Teak-chair.jpg"
+      }
+    },
+    "featured_content_YNYYqw": {
+      "type": "featured-content",
+      "blocks": {
+        "css_4DNmV4": {
+          "type": "css",
+          "settings": {
+            "color_title": "#000000",
+            "font_size_title": 29,
+            "line_height_title": 30,
+            "letter_spacing_title": 0,
+            "font_weight_title": "300",
+            "margin_title": "0px 0px 20px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 30,
+            "margin_desc": "0px 0px 0px 0px",
+            "font_icon": 14,
+            "pos_icon": 0,
+            "margin_icon": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 29,
+            "line_height_title_mobi": 30,
+            "margin_title_mobi": "0px 0px 20px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 30,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_4DNmV4"
+      ],
+      "name": "Content",
+      "settings": {
+        "bg_fixed": false,
+        "bg_position": "center",
+        "bg_size": "cover",
+        "bg_width": "full",
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "50px 0 40px 0 | 0 0 40px 0 | 0 0 40px 0 | 0",
+        "title": "Maintenance",
+        "desc": "Teak left in its natural state, is virtually maintenance-free. It can be left outside all year round, surviving even the most extreme weather conditions. New teak will experience natural oil surfacing that appears like a “watermark” or irregular pattern of discolouration. These areas are part of the natural maturing process and can be removed with gentle washing with a mild detergent. Being a natural material, teak may change colour or even crack due to humidity levels and sudden changes in temperature. Over time, untreated teak furniture which is exposed to sun and rain will turn silver grey. This process is cosmetic and does not harm the strength or quality of the wood. Annual cleaning of the wood is recommended, followed by application of a  Teak Sealer. Teak Sealer contains UV protection to slow down the greying from the sun as well as a fungicide to prevent the growth of mould and mildew. Teak Sealer can be applied to new teak or old teak furniture after it has been cleaned. If Teak Sealer is applied every season, a simple cleaning with water and a mild detergent will do for years. Teak Sealer is a sealer and is not the same as varnish. It is breathable, letting the natural oils escape without bubbling or peeling like varnish.",
+        "button": "",
+        "icon_title": "",
+        "button_link": "",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_content_k6m67J": {
+      "type": "featured-content",
+      "blocks": {
+        "css_i4FLcB": {
+          "type": "css",
+          "settings": {
+            "color_title": "#000000",
+            "font_size_title": 29,
+            "line_height_title": 30,
+            "letter_spacing_title": 0,
+            "font_weight_title": "300",
+            "margin_title": "0px 0px 20px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 30,
+            "margin_desc": "0px 0px 0px 0px",
+            "font_icon": 14,
+            "pos_icon": 0,
+            "margin_icon": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 29,
+            "line_height_title_mobi": 30,
+            "margin_title_mobi": "0px 0px 20px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 30,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_i4FLcB"
+      ],
+      "name": "Content",
+      "settings": {
+        "bg_fixed": false,
+        "bg_position": "center",
+        "bg_size": "cover",
+        "bg_width": "full",
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "0 0 40px 0 | 0 0 40px 0 | 0 0 40px 0 | 0",
+        "title": "Use of wood stain and oil on teak",
+        "desc": "Teak is protected by its own natural oils that migrate to the surface of the wood and make the wood virtually impervious to water. As such, the use of varnish and oil (especially linseed oil) on teak furniture is not recommended.  Oiling teak does not prevent the wood from greying, and often results in mould and mildew growing on the furniture. Removing mould and mildew on the surface requires washing the furniture with bleach and soap followed by sanding. G&G Italia and authorities from the timber profession itself tend to advise against the use of teak oil. In some of our collections, we apply wood stain to the teak to give it a certain colour, followed by a teak sealer. It is normal for some discolouration of the wood stain to occur over time after exposure to weather elements. To restore, the furniture needs to be sanded, stain colour applied and finished with teak sealer application.  If you require more information on maintenance, please contact us.",
+        "button": "",
+        "icon_title": "",
+        "button_link": "",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_content_TFq6k7": {
+      "type": "featured-content",
+      "blocks": {
+        "css_CHwidg": {
+          "type": "css",
+          "settings": {
+            "color_title": "#000000",
+            "font_size_title": 29,
+            "line_height_title": 30,
+            "letter_spacing_title": 0,
+            "font_weight_title": "300",
+            "margin_title": "0px 0px 20px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 30,
+            "margin_desc": "0px 0px 0px 0px",
+            "font_icon": 14,
+            "pos_icon": 0,
+            "margin_icon": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 29,
+            "line_height_title_mobi": 30,
+            "margin_title_mobi": "0px 0px 20px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 30,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_CHwidg"
+      ],
+      "name": "Content",
+      "settings": {
+        "bg_fixed": false,
+        "bg_position": "center",
+        "bg_size": "cover",
+        "bg_width": "full",
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "0 0 40px 0 | 0 0 40px 0 | 0 0 40px 0 | 0",
+        "title": "Oil stains on cushions",
+        "desc": "Because teak does not absorb water and is rich in natural oils and silicates, the weathering process includes oil surfacing. This teak oil can cause stains on cushions. Fabric stained by natural teak oil can be cleaned with soap and water or a special eucalyptus-based cleaner. Please be aware oil surfacing is a naturally repeating process that cannot be prevented. deposit, without colouring the wood. We recommend to apply it after each cleaning.",
+        "button": "",
+        "icon_title": "",
+        "button_link": "",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_content_XQLdqq": {
+      "type": "featured-content",
+      "blocks": {
+        "css_w768gH": {
+          "type": "css",
+          "settings": {
+            "color_title": "#000000",
+            "font_size_title": 29,
+            "line_height_title": 30,
+            "letter_spacing_title": 0,
+            "font_weight_title": "300",
+            "margin_title": "0px 0px 20px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 30,
+            "margin_desc": "0px 0px 0px 0px",
+            "font_icon": 14,
+            "pos_icon": 0,
+            "margin_icon": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 29,
+            "line_height_title_mobi": 30,
+            "margin_title_mobi": "0px 0px 20px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 30,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_w768gH"
+      ],
+      "name": "Content",
+      "settings": {
+        "bg_fixed": false,
+        "bg_position": "center",
+        "bg_size": "cover",
+        "bg_width": "full",
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "0 0 40px 0 | 0 0 40px 0 | 0 0 40px 0 | 0",
+        "title": "Removing Fresh Oil Stains from Teak Wood",
+        "desc": "Oil stains from teak wood have to be removed immediately as teak wood absorbs oil quickly. The following procedures will work on the stains.",
+        "button": "",
+        "icon_title": "",
+        "button_link": "",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_content_bLWnxD": {
+      "type": "featured-content",
+      "blocks": {
+        "css_gP9MjL": {
+          "type": "css",
+          "settings": {
+            "color_title": "#000000",
+            "font_size_title": 29,
+            "line_height_title": 30,
+            "letter_spacing_title": 0,
+            "font_weight_title": "300",
+            "margin_title": "0px 0px 20px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 30,
+            "margin_desc": "0px 0px 0px 0px",
+            "font_icon": 14,
+            "pos_icon": 0,
+            "margin_icon": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 29,
+            "line_height_title_mobi": 30,
+            "margin_title_mobi": "0px 0px 20px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 30,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_gP9MjL"
+      ],
+      "name": "Content",
+      "settings": {
+        "bg_fixed": false,
+        "bg_position": "center",
+        "bg_size": "cover",
+        "bg_width": "full",
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "0 0 40px 0 | 0 0 40px 0 | 0 0 40px 0 | 0",
+        "title": "Detergent Solution",
+        "desc": "First, blot the stained area using paper towel or a clean cloth and keep pressing on that stained area until the oil is soaked completely. Make a solution by adding some mild detergent to a bowl of warm water. Stir the mixture well to dissolve the detergent and with a cloth, rub the stained area. If the stains are tough, you can also use a soft brush. Then, with another clean cloth clean the area properly. Also make sure the area is being dried after the cleaning by leaving it to dry naturally.",
+        "button": "",
+        "icon_title": "",
+        "button_link": "",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_content_DCrmwL": {
+      "type": "featured-content",
+      "blocks": {
+        "css_QGkQRR": {
+          "type": "css",
+          "settings": {
+            "color_title": "#000000",
+            "font_size_title": 29,
+            "line_height_title": 30,
+            "letter_spacing_title": 0,
+            "font_weight_title": "300",
+            "margin_title": "0px 0px 20px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 30,
+            "margin_desc": "0px 0px 0px 0px",
+            "font_icon": 14,
+            "pos_icon": 0,
+            "margin_icon": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 29,
+            "line_height_title_mobi": 30,
+            "margin_title_mobi": "0px 0px 20px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 30,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_QGkQRR"
+      ],
+      "name": "Content",
+      "settings": {
+        "bg_fixed": false,
+        "bg_position": "center",
+        "bg_size": "cover",
+        "bg_width": "full",
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "0 0 40px 0 | 0 0 40px 0 | 0 0 40px 0 | 0",
+        "title": "Ammonia",
+        "desc": "Mix well in a bowl 4 parts of hot (but not boiling) water and 1 part of ammonia and clean the stained area with a cloth by slightly rubbing to remove the stain. You can also use a soft brush but gently until the stains are gone.  Repeat the process until the stains are completely gone. Then wipe with a clean cloth or rinse and leave to dry.",
+        "button": "",
+        "icon_title": "",
+        "button_link": "",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_content_UkwJPE": {
+      "type": "featured-content",
+      "blocks": {
+        "css_AraVb8": {
+          "type": "css",
+          "settings": {
+            "color_title": "#000000",
+            "font_size_title": 29,
+            "line_height_title": 30,
+            "letter_spacing_title": 0,
+            "font_weight_title": "300",
+            "margin_title": "0px 0px 20px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 30,
+            "margin_desc": "0px 0px 0px 0px",
+            "font_icon": 14,
+            "pos_icon": 0,
+            "margin_icon": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 29,
+            "line_height_title_mobi": 30,
+            "margin_title_mobi": "0px 0px 20px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 30,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_AraVb8"
+      ],
+      "name": "Content",
+      "settings": {
+        "bg_fixed": false,
+        "bg_position": "center",
+        "bg_size": "cover",
+        "bg_width": "full",
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "0 0 40px 0 | 0 0 40px 0 | 0 0 40px 0 | 0",
+        "title": "Paint Thinner",
+        "desc": "Take a soft cloth and soak it with spirit. Squeeze the cloth to remove excess solution. Wipe out the areas well and keep repeating until the stains are fading away, then leave to dry.",
+        "button": "",
+        "icon_title": "",
+        "button_link": "",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "featured_title_tQgGLT",
+    "image_text_section_m333Wy",
+    "image_text_section_Tp9W8w",
+    "featured_image_with_text_hUjnLT",
+    "featured_image_with_text_HjJYM6",
+    "featured_content_YNYYqw",
+    "featured_content_k6m67J",
+    "featured_content_TFq6k7",
+    "featured_content_XQLdqq",
+    "featured_content_bLWnxD",
+    "featured_content_DCrmwL",
+    "featured_content_UkwJPE"
+  ]
+}

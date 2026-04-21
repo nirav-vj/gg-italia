@@ -1,0 +1,62 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "settings": {
+        "enable": true,
+        "bgimage": true,
+        "image": "shopify:\/\/shop_images\/bg-breadcrumb_2d6b0309-5c33-4c5e-b6ce-76160d129203.webp",
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "center"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "enable": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_aWgff7": {
+      "type": "rich-text",
+      "name": "Rich Text Only",
+      "settings": {
+        "container_width": "1200px",
+        "container_padding": "20px",
+        "heading": "",
+        "heading_font_size": "32px",
+        "heading_font_weight": "700",
+        "heading_line_height": "1.5",
+        "heading_letter_spacing": "0px",
+        "heading_color": "#000000",
+        "heading_padding": "10px 0",
+        "heading_alignment": "left",
+        "content": "<p><\/p><p><strong>INFORMATION ON HOW TO REMOVE STAINS<\/strong><\/p><p><strong>Preparation for Removing Stains :<\/strong><\/p><ol><li>First brush any substantial, encrusted marks by hand, using a brush or spatula, then vacuum clean.<\/li><li>Pre-clean with a neutral universal agent (incl. possibly dry foam as well).<\/li><li>After each cleaning remove any residual cleaning agent, using spray extraction.<\/li><\/ol><p>*Treat any residue as indicated.<\/p><p><strong>TREATMENT OF RESIDUAL STAINING<\/strong><\/p><p>Stain removal agents should only be worked in with a clean, damp and absorbent cloth. <\/p><p><em>A. Treat with a normal commercial oxidizing bleaching agent.<\/em><\/p><p><em>Coca Cola, dust, honey<\/em><\/p><p><em>B. Fresh stains: treat with an alkaline cleaning agent. Rinse of immediately – see below. Dried-in marks: treat with an enzyme agent. Note reaction time, wipe off gently.<\/em><br\/><em>Animal excretions, babyfood, blood, butter, cocoa, chocolate, cream, ice cream, urine, vomit<\/em><\/p><p><em>C. Treat with an agent containing solvent, using manual method as well (scrape off, beat lightly, vacuum clean when completely dry).<\/em><br\/><em>All purpose adhesive, dust, fats, butter, candle wax, chewing gum, chocolate, make up, lipstick<\/em><\/p><p><em>D. Treat with dye-fixing agent. Possibly treat afterward with an oxygen bleaching agent.<\/em><\/p><p><em>Ball point pen, blue carbon paper, chalk, cocoa, coca cola, ketchup,make up, lipstick<\/em><\/p><p><em>E. Fresh stain: treat with weak solution of organic acid (slightly acidic cleaning agent). Rinse off immediately <\/em><\/p><p><em>Dried-in marks: treat with a normal oxidizing bleaching agent.<\/em><\/p><p><em>Baby food, beer, brandy, chocolate, coffee, fruit juice, grass stains, ice cream, ketchup, wine, mould stains, jam<\/em><\/p><p><em>F. Treat with a commercial rust remover or acidic stain remover. Rinse off immediately – see below.<\/em><\/p><p><strong>RUST<\/strong><\/p><p><em>G. Cut out burnt or melt stains. Take of piece of fabric of the same size – if none is available take it from a part of the material that is less visible – and stick in from the left with double sided tape<\/em>.<\/p><p><strong>BURN HOLES<\/strong><\/p><p><strong>After-treatment :<\/strong><\/p><p>After each cleaning we recommend the use of spray extraction to remove any edge markings\/residual cleaning agent.<br\/><strong>General :<br\/><\/strong>These are only general recommendations that cannot guarantee 100% removal of stains. We recommend in all cases that you consult a professional cleaner. <\/p>",
+        "content_font_size": "16px",
+        "content_font_weight": "300",
+        "content_line_height": "1.4",
+        "content_letter_spacing": "0px",
+        "content_color": "#000000",
+        "content_alignment": "left",
+        "content_padding": "10px 0"
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "rich_text_aWgff7"
+  ]
+}

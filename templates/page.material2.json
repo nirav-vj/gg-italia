@@ -1,0 +1,859 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "settings": {
+        "enable": true,
+        "bgimage": true,
+        "image": "shopify://shop_images/bg-breadcrumb_2d6b0309-5c33-4c5e-b6ce-76160d129203.webp",
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "center"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "enable": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "featured_title_eyMzJr": {
+      "type": "featured-title",
+      "blocks": {
+        "title_FFpn4k": {
+          "type": "title",
+          "settings": {
+            "title": "ROPE",
+            "heading_tag": "h2",
+            "font": "",
+            "color": "#000000",
+            "font_size": 36,
+            "line_height": 35,
+            "letter_spacing": 0,
+            "font_weight": "200",
+            "margin": "60px 0 50px 0",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 22,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "30px 0 30px 0",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_FFpn4k"
+      ],
+      "disabled": true,
+      "name": "Title",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "",
+        "color_bg": "",
+        "width_bg": "full",
+        "padding_bg": ""
+      }
+    },
+    "featured_banner_Wbnyzc": {
+      "type": "featured-banner",
+      "blocks": {
+        "image_Vjizi3": {
+          "type": "image",
+          "settings": {
+            "title": "IVORY",
+            "image": "shopify://shop_images/Ivory.jpg",
+            "url": "",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px 20px | 0 15px 20px| 0 15px 20px|20px 15px",
+            "width_image": "18% | 20% | 20% | 50%",
+            "rounded_corner": false
+          }
+        },
+        "title_aQnWKQ": {
+          "type": "title",
+          "settings": {
+            "banner_name": "IVORY",
+            "title": "IVORY",
+            "font": "",
+            "color": "#000000",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 1,
+            "font_weight": "500",
+            "margin": "50px 0px 20px 0px",
+            "color_mobi": "#000000",
+            "font_size_mobi": 16,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 1,
+            "margin_mobi": "50px 0px 20px 0px"
+          }
+        },
+        "image_WLpkNL": {
+          "type": "image",
+          "settings": {
+            "title": "WHITE-SILVER",
+            "image": "shopify://shop_images/White-Silve.jpg",
+            "url": "",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px 20px | 0 15px 20px| 0 15px 20px|20px 15px",
+            "width_image": "18% | 20% | 20% | 50%",
+            "rounded_corner": false
+          }
+        },
+        "title_Na4dRG": {
+          "type": "title",
+          "settings": {
+            "banner_name": "WHITE-SILVER",
+            "title": "WHITE-SILVER",
+            "font": "",
+            "color": "#000000",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 1,
+            "font_weight": "500",
+            "margin": "50px 0px 20px 0px",
+            "color_mobi": "#000000",
+            "font_size_mobi": 16,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 1,
+            "margin_mobi": "50px 0px 20px 0px"
+          }
+        },
+        "image_xydURG": {
+          "type": "image",
+          "settings": {
+            "title": "BEIGE",
+            "image": "shopify://shop_images/Beige.jpg",
+            "url": "",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px 20px | 0 15px 20px| 0 15px 20px|20px 15px",
+            "width_image": "18% | 20% | 20% | 50%",
+            "rounded_corner": false
+          }
+        },
+        "title_HKnX9r": {
+          "type": "title",
+          "settings": {
+            "banner_name": "BEIGE",
+            "title": "BEIGE",
+            "font": "",
+            "color": "#000000",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 1,
+            "font_weight": "500",
+            "margin": "50px 0px 20px 0px",
+            "color_mobi": "#000000",
+            "font_size_mobi": 16,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 1,
+            "margin_mobi": "50px 0px 20px 0px"
+          }
+        },
+        "image_NyaKcz": {
+          "type": "image",
+          "settings": {
+            "title": "ACID YELLOW",
+            "image": "shopify://shop_images/acid-yellow-1.jpg",
+            "url": "",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px 20px | 0 15px 20px| 0 15px 20px|20px 15px",
+            "width_image": "18% | 20% | 20% | 50%",
+            "rounded_corner": false
+          }
+        },
+        "title_ieqaaC": {
+          "type": "title",
+          "settings": {
+            "banner_name": "ACID YELLOW",
+            "title": "ACID YELLOW",
+            "font": "",
+            "color": "#000000",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 1,
+            "font_weight": "500",
+            "margin": "50px 0px 20px 0px",
+            "color_mobi": "#000000",
+            "font_size_mobi": 16,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 1,
+            "margin_mobi": "50px 0px 20px 0px"
+          }
+        },
+        "image_QfNHUH": {
+          "type": "image",
+          "settings": {
+            "title": "BURNT ORANGE",
+            "image": "shopify://shop_images/Burnt-Orange.jpg",
+            "url": "",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px 20px | 0 15px 20px| 0 15px 20px|20px 15px",
+            "width_image": "18% | 20% | 20% | 50%",
+            "rounded_corner": false
+          }
+        },
+        "title_D3KNM9": {
+          "type": "title",
+          "settings": {
+            "banner_name": "BURNT ORANGE",
+            "title": "BURNT ORANGE",
+            "font": "",
+            "color": "#000000",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 1,
+            "font_weight": "500",
+            "margin": "50px 0px 20px 0px",
+            "color_mobi": "#000000",
+            "font_size_mobi": 16,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 1,
+            "margin_mobi": "50px 0px 20px 0px"
+          }
+        },
+        "image_QNzTkc": {
+          "type": "image",
+          "settings": {
+            "title": "TURQUOISE",
+            "image": "shopify://shop_images/Turquoise.jpg",
+            "url": "",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px 20px | 0 15px 20px| 0 15px 20px|20px 15px",
+            "width_image": "18% | 20% | 20% | 50%",
+            "rounded_corner": false
+          }
+        },
+        "title_R864m7": {
+          "type": "title",
+          "settings": {
+            "banner_name": "TURQUOISE",
+            "title": "TURQUOISE",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 1,
+            "font_weight": "500",
+            "margin": "50px 0px 20px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 16,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 1,
+            "margin_mobi": "50px 0px 20px 0px"
+          }
+        },
+        "image_tWjLQp": {
+          "type": "image",
+          "settings": {
+            "title": "ROYAL BLUE",
+            "image": "shopify://shop_images/royal-blue.jpg",
+            "url": "",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px 20px | 0 15px 20px| 0 15px 20px|20px 15px",
+            "width_image": "18% | 20% | 20% | 50%",
+            "rounded_corner": false
+          }
+        },
+        "title_mN7NM4": {
+          "type": "title",
+          "settings": {
+            "banner_name": "ROYAL BLUE",
+            "title": "ROYAL BLUE",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 1,
+            "font_weight": "500",
+            "margin": "50px 0px 20px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 16,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 1,
+            "margin_mobi": "50px 0px 20px 0px"
+          }
+        },
+        "image_z6r3rk": {
+          "type": "image",
+          "settings": {
+            "title": "OLIVE",
+            "image": "shopify://shop_images/Olive.jpg",
+            "url": "",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px 20px | 0 15px 20px| 0 15px 20px|20px 15px",
+            "width_image": "18% | 20% | 20% | 50%",
+            "rounded_corner": false
+          }
+        },
+        "title_qUCnhr": {
+          "type": "title",
+          "settings": {
+            "banner_name": "OLIVE",
+            "title": "OLIVE",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 1,
+            "font_weight": "500",
+            "margin": "50px 0px 20px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 16,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 1,
+            "margin_mobi": "50px 0px 20px 0px"
+          }
+        },
+        "image_NPmrWE": {
+          "type": "image",
+          "settings": {
+            "title": "BLACK-GREY",
+            "image": "shopify://shop_images/Black-Gery.jpg",
+            "url": "",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px 20px | 0 15px 20px| 0 15px 20px|20px 15px",
+            "width_image": "18% | 20% | 20% | 50%",
+            "rounded_corner": false
+          }
+        },
+        "title_LJiGPJ": {
+          "type": "title",
+          "settings": {
+            "banner_name": "BLACK-GREY",
+            "title": "BLACK-GREY",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 1,
+            "font_weight": "500",
+            "margin": "50px 0px 20px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 16,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 1,
+            "margin_mobi": "50px 0px 20px 0px"
+          }
+        },
+        "image_fQXQUz": {
+          "type": "image",
+          "settings": {
+            "title": "BLACK",
+            "image": "shopify://shop_images/BLACK.jpg",
+            "url": "",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px 20px | 0 15px 20px| 0 15px 20px|20px 15px",
+            "width_image": "18% | 20% | 20% | 50%",
+            "rounded_corner": false
+          }
+        },
+        "title_FMnMkj": {
+          "type": "title",
+          "settings": {
+            "banner_name": "BLACK",
+            "title": "BLACK",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 1,
+            "font_weight": "500",
+            "margin": "50px 0px 20px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 16,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 1,
+            "margin_mobi": "50px 0px 20px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "image_Vjizi3",
+        "title_aQnWKQ",
+        "image_WLpkNL",
+        "title_Na4dRG",
+        "image_xydURG",
+        "title_HKnX9r",
+        "image_NyaKcz",
+        "title_ieqaaC",
+        "image_QfNHUH",
+        "title_D3KNM9",
+        "image_QNzTkc",
+        "title_R864m7",
+        "image_tWjLQp",
+        "title_mN7NM4",
+        "image_z6r3rk",
+        "title_qUCnhr",
+        "image_NPmrWE",
+        "title_LJiGPJ",
+        "image_fQXQUz",
+        "title_FMnMkj"
+      ],
+      "name": "Banner",
+      "settings": {
+        "max_width": "",
+        "horizontal_container": "center",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "",
+        "effect": "shrink"
+      }
+    },
+    "image_text_section_AnMmXx": {
+      "type": "image-text-section",
+      "name": "Image and Text Section",
+      "settings": {
+        "image": "shopify://shop_images/rope-braids-ggitalia.jpg",
+        "full_width": true,
+        "image_width": 50,
+        "image_position": "left",
+        "heading": "Outdoor Braids",
+        "heading_tag": "h2",
+        "text": "<p>The ropes resist sunlight, saltness, chlorine, acid, sunscreen cream, abrasion, sweat and stains for many years.</p><p>All our braids are composed of special high tenacity yarn that maintains the textile strength for many years.</p><p>• 100% resistance to mould and bacteria</p><p>• Excellent UV resistance for all braids: EN ISO 105 B 02 “light resistance”: graded 7 (Max. 8 blue scale) EN ISO 105 B 04 “weather resistance”: graded 4 (Max. 5 grey scale)</p><p>• Excellent results to dry and wet friction tests: EN ISO 105-X12 graded 4-5 (Max. 5)- Resistance to liquid stains including sunscreen cream: EN ISO 12720 graded ⅘ (Max. 5)</p>",
+        "link": "",
+        "link_text": "READ MORE"
+      }
+    },
+    "image_text_section_cbjqGU": {
+      "type": "image-text-section",
+      "name": "Image and Text Section",
+      "settings": {
+        "image": "shopify://shop_images/rope-care-GG-italia-Luxury-outdoor-furniture.jpg",
+        "full_width": true,
+        "image_width": 50,
+        "image_position": "right",
+        "heading": "CARE",
+        "heading_tag": "h2",
+        "text": "<p>To prevent overall soil, frequent vacuuming or light brushing to remove dust is recommended. Most dirt and stains can be cleaned if they are promptly treated. The rope can be hand washed at low temperature (&lt;90°F / 30°C) with lukewarm water using a mild soap.</p>",
+        "link": "",
+        "link_text": "READ MORE"
+      }
+    },
+    "image_text_section_gEJcqn": {
+      "type": "image-text-section",
+      "name": "Image and Text Section",
+      "settings": {
+        "image": "shopify://shop_images/stain-removal-luxury-outdoor-furniture.jpg",
+        "full_width": true,
+        "image_width": 50,
+        "image_position": "left",
+        "heading": "Stain removal",
+        "heading_tag": "h2",
+        "text": "<p><strong>Non-greasy marks:</strong> Warm water spot clean with half a spoonful of any standard washing powder in a cup of hot water. Blot the stain with a cloth or a sponge dampened with this solution, working inwards from the outside of the stain. Do not rub it. Once the spot is removed, sprinkle the area with clean water to remove possible traces of powder. Do not use stain removers. If using a chlorine-rich cleaner, do not leave it to dry in direct sunlight. </p><p><strong>Oil or grease spots:</strong> Butter, oil, lipstick and the like must be removed with acetone. Once the mark has been removed, apply a solution of washing powder to the fabric and rinse it off with clean water exactly as for stains that are soluble in water (see above).</p>",
+        "link": "",
+        "link_text": "READ MORE"
+      }
+    },
+    "featured_image_with_text_38rqyd": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_6KMkq4": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "bg_radius": "20px",
+            "bg_radius_mobile": "20px",
+            "container_bg_radius": "20px",
+            "container_bg_radius_mobile": "20px",
+            "color_title": "#000000",
+            "font_size_title": 32,
+            "line_height_title": 40,
+            "letter_spacing_title": 0,
+            "font_weight_title": "200",
+            "margin_title": "0px 0px 40px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 24,
+            "margin_desc": "0px 0px 0px 0px",
+            "margin_desc_laptop": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "border_2": false,
+            "border_width_2": 0,
+            "bg_button_2": "",
+            "color_button_2": "#000000",
+            "border_color_button_2": "#dddddd",
+            "bg_hover_button_2": "",
+            "color_hover_button_2": "#000000",
+            "border_color_hover_button_2": "#dddddd",
+            "border_radius_2": "0px 0px 0px 0px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 22,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "0px 0px 0px 0px",
+            "font_size_title_mobi": 30,
+            "line_height_title_mobi": 40,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 25,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px",
+            "border_radius_2_mobi": "0px 0px 0px 0px",
+            "border_width_2_mobi": 0,
+            "font_size_button_2_mobi": 16,
+            "line_height_button_2_mobi": 22,
+            "padding_button_2_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_6KMkq4"
+      ],
+      "disabled": true,
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "left",
+        "padding": "",
+        "margin": "80px 0 |50px 0 |50px 0 | 30px 0",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "Outdoor Braids",
+        "heading_tag": "h2",
+        "desc": "<p>The ropes resist sunlight, saltness, chlorine, acid, sunscreen cream, abrasion, sweat and stains for many years.</p><p>All our braids are composed of special high tenacity yarn that maintains the textile strength for many years.</p><p>• 100% resistance to mould and bacteria</p><p>• Excellent UV resistance for all braids: EN ISO 105 B 02 “light resistance”: graded 7 (Max. 8 blue scale) EN ISO 105 B 04 “weather resistance”: graded 4 (Max. 5 grey scale)</p><p>• Excellent results to dry and wet friction tests: EN ISO 105-X12 graded 4-5 (Max. 5)- Resistance to liquid stains including sunscreen cream: EN ISO 12720 graded ⅘ (Max. 5)</p>",
+        "content_font_weight": "300",
+        "button_margin": "0",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "",
+        "button_link": "",
+        "image": "shopify://shop_images/rope-braids-ggitalia.jpg",
+        "button_2_check": false,
+        "button_2": "Learn more",
+        "button_2_link": "",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": false,
+        "download_catalogue_label": "DOWNLOAD CATALOGUE",
+        "download_catalogue_link": "",
+        "download_catalogue_desc": "<p>Explore our catalogue by clicking the download button below.</p>",
+        "download_catalogue_fullwidth": false
+      }
+    },
+    "featured_image_with_text_B8chw4": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_zrU6Gi": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "bg_radius": "20px",
+            "bg_radius_mobile": "20px",
+            "container_bg_radius": "20px",
+            "container_bg_radius_mobile": "20px",
+            "color_title": "#000000",
+            "font_size_title": 32,
+            "line_height_title": 40,
+            "letter_spacing_title": 0,
+            "font_weight_title": "200",
+            "margin_title": "0px 0px 40px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 24,
+            "margin_desc": "0px 0px 0px 0px",
+            "margin_desc_laptop": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "border_2": false,
+            "border_width_2": 0,
+            "bg_button_2": "",
+            "color_button_2": "#000000",
+            "border_color_button_2": "#dddddd",
+            "bg_hover_button_2": "",
+            "color_hover_button_2": "#000000",
+            "border_color_hover_button_2": "#dddddd",
+            "border_radius_2": "0px 0px 0px 0px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 22,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "0px 0px 0px 0px",
+            "font_size_title_mobi": 30,
+            "line_height_title_mobi": 40,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 25,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px",
+            "border_radius_2_mobi": "0px 0px 0px 0px",
+            "border_width_2_mobi": 0,
+            "font_size_button_2_mobi": 16,
+            "line_height_button_2_mobi": 22,
+            "padding_button_2_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_zrU6Gi"
+      ],
+      "disabled": true,
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "right",
+        "padding": "",
+        "margin": "80px 0 |50px 0 |50px 0 | 30px 0",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "CARE",
+        "heading_tag": "h2",
+        "desc": "<p>To prevent overall soil, frequent vacuuming or light brushing to remove dust is recommended. Most dirt and stains can be cleaned if they are promptly treated. The rope can be hand washed at low temperature (&lt;90°F / 30°C) with lukewarm water using a mild soap.</p>",
+        "content_font_weight": "300",
+        "button_margin": "0",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "",
+        "button_link": "",
+        "image": "shopify://shop_images/rope-care-GG-italia-Luxury-outdoor-furniture.jpg",
+        "button_2_check": false,
+        "button_2": "Learn more",
+        "button_2_link": "",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": false,
+        "download_catalogue_label": "DOWNLOAD CATALOGUE",
+        "download_catalogue_link": "",
+        "download_catalogue_desc": "<p>Explore our catalogue by clicking the download button below.</p>",
+        "download_catalogue_fullwidth": false
+      }
+    },
+    "featured_image_with_text_FmN8xe": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_Q9BDDF": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "bg_radius": "20px",
+            "bg_radius_mobile": "20px",
+            "container_bg_radius": "20px",
+            "container_bg_radius_mobile": "20px",
+            "color_title": "#000000",
+            "font_size_title": 32,
+            "line_height_title": 40,
+            "letter_spacing_title": 0,
+            "font_weight_title": "200",
+            "margin_title": "0px 0px 40px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 24,
+            "margin_desc": "0px 0px 0px 0px",
+            "margin_desc_laptop": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "border_2": false,
+            "border_width_2": 0,
+            "bg_button_2": "",
+            "color_button_2": "#000000",
+            "border_color_button_2": "#dddddd",
+            "bg_hover_button_2": "",
+            "color_hover_button_2": "#000000",
+            "border_color_hover_button_2": "#dddddd",
+            "border_radius_2": "0px 0px 0px 0px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 22,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "0px 0px 0px 0px",
+            "font_size_title_mobi": 30,
+            "line_height_title_mobi": 40,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 25,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px",
+            "border_radius_2_mobi": "0px 0px 0px 0px",
+            "border_width_2_mobi": 0,
+            "font_size_button_2_mobi": 16,
+            "line_height_button_2_mobi": 22,
+            "padding_button_2_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_Q9BDDF"
+      ],
+      "disabled": true,
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "left",
+        "padding": "",
+        "margin": "80px 0 |50px 0 |50px 0 | 30px 0",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "Stain removal",
+        "heading_tag": "h2",
+        "desc": "<p><strong>Non-greasy marks:</strong> Warm water spot clean with half a spoonful of any standard washing powder in a cup of hot water. Blot the stain with a cloth or a sponge dampened with this solution, working inwards from the outside of the stain. Do not rub it. Once the spot is removed, sprinkle the area with clean water to remove possible traces of powder. Do not use stain removers. If using a chlorine-rich cleaner, do not leave it to dry in direct sunlight. </p><p><strong>Oil or grease spots:</strong> Butter, oil, lipstick and the like must be removed with acetone. Once the mark has been removed, apply a solution of washing powder to the fabric and rinse it off with clean water exactly as for stains that are soluble in water (see above).</p>",
+        "content_font_weight": "300",
+        "button_margin": "0",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "",
+        "button_link": "",
+        "image": "shopify://shop_images/stain-removal-luxury-outdoor-furniture.jpg",
+        "button_2_check": false,
+        "button_2": "Learn more",
+        "button_2_link": "",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": false,
+        "download_catalogue_label": "DOWNLOAD CATALOGUE",
+        "download_catalogue_link": "",
+        "download_catalogue_desc": "<p>Explore our catalogue by clicking the download button below.</p>",
+        "download_catalogue_fullwidth": false
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "featured_title_eyMzJr",
+    "featured_banner_Wbnyzc",
+    "image_text_section_AnMmXx",
+    "image_text_section_cbjqGU",
+    "image_text_section_gEJcqn",
+    "featured_image_with_text_38rqyd",
+    "featured_image_with_text_B8chw4",
+    "featured_image_with_text_FmN8xe"
+  ]
+}

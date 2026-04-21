@@ -1,0 +1,267 @@
+{% paginate customer.orders by 20 %}
+    <section class="page-account">
+        <div class="container">
+            <header class="page-header page-account__header">
+                <h1 class="page-title">{{ 'customer.account.title' | t }}</h1>
+            </header>
+            <div class="page-account__inner dashboard">
+                <div class="page-account__content">
+                    <div class="nav-StickySidebar">
+                        <ul class="nav-dashboard">
+                            <li class="link--profile" id="profile-tab">
+                                <a href="#" id="profile-link">Profile</a>
+                            </li>
+                            <li class="link--dashboard active">
+                                <a href="{{ routes.account_url }}">{{ 'customer.account.dashboard' | t }}</a>
+                            </li>
+                            <li class="link--edit-address">
+                                <a href="{{ routes.account_addresses_url }}">{{ 'customer.addresses.addresses' | t }} ({{ customer.addresses_count }})</a>
+                            </li>
+                            <li class="link--customer-logout">
+                                <a href="{{routes.account_logout_url}}" data-no-instant>{{ 'customer.account.log_out' | t }}</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="account__content">
+                        <div id="dashboard-content">
+                            {% capture fullname %}{{ customer.first_name }} {{ customer.last_name }}{% endcapture %}
+                            {% assign login_html = 'layout.header.login_html' | t:fullname:fullname %}
+                            <div class="page-account__welcome">
+                                <p>{{ login_html }} ( {{ 'layout.customer.log_out_html'| t:fullname:fullname }}? {{ 'layout.customer.log_out'| t | customer_logout_link }} )</p>
+                                <p class="page-account__email">{{ 'customer.account.email' | t }}: <strong>{{ customer.email }}</strong></p>
+                            </div>
+                            <div class="page-account__order">
+                                <div class="box-account__heading">{{ 'customer.orders.title' | t }}</div>
+                                <div class="box-account__content">
+                                    {% if customer.orders.size != 0 %}
+                                        <div class="orders__table">
+                                            <table class="table table--responsive">
+                                                <thead>
+                                                <tr>
+                                                    <th>{{ 'customer.orders.order_number' | t }}</th>
+                                                    <th>{{ 'customer.orders.date' | t }}</th>
+                                                    <th>{{ 'customer.orders.payment_status' | t }}</th>
+                                                    <th>{{ 'customer.orders.fulfillment_status' | t }}</th>
+                                                    <th>{{ 'customer.orders.total' | t }}</th>
+                                                </tr>
+                                                </thead>
+                                                <tbody>
+                                                {% for order in customer.orders %}
+                                                    <tr class="orders__table-section">
+                                                        <td data-label="{{ 'customer.orders.order_number' | t }}">{{ order.name | link_to: order.customer_url }}</td>
+                                                        <td data-label="{{ 'customer.orders.date' | t }}">{{ order.created_at | date: format: 'date' }}</td>
+                                                        <td data-label="{{ 'customer.orders.payment_status' | t }}">{{ order.financial_status_label }}</td>
+                                                        <td data-label="{{ 'customer.orders.fulfillment_status' | t }}">{{ order.fulfillment_status_label }}</td>
+                                                        <td data-label="{{ 'customer.orders.total' | t }}">{{ order.total_price | money }}</td>
+                                                    </tr>
+                                                {% endfor %}
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                        {% if paginate.pages > 1 %}
+                                            <div class="orders__pagination">
+                                                {% include 'pagination' %}
+                                            </div>
+                                        {% endif %}
+                                    {% else %}
+                                        <div class="orders__empty">
+                                            <i class="feather-alert-circle"></i>
+                                            <a class="btn_link" href="{{routes.all_products_collection_url | sort_by: 'best-selling'}}">
+                                                {{ 'customer.account.make_order' | t }}
+                                            </a>
+                                            {{ 'customer.orders.none' | t }}
+                                        </div>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="profile-content" style="display:none;">
+							<div class="profile-info">
+								<h2 class="profile-info__heading">Profile Information</h2>
+
+								<div class="profile-info__form">
+								<input type="hidden" name="_method" value="patch">
+
+								<div class="profile-row">
+									<div class="profile-info__item half">
+									<label for="first_name">First Name</label>
+									<input
+										type="text"
+										id="first_name"
+										name="customer[first_name]"
+										value="{{ customer.first_name }}"
+										class="profile-input"
+									>
+									</div>
+
+									<div class="profile-info__item half">
+									<label for="last_name">Last Name</label>
+									<input
+										type="text"
+										id="last_name"
+										name="customer[last_name]"
+										value="{{ customer.last_name }}"
+										class="profile-input"
+									>
+									</div>
+								</div>
+
+								<div class="profile-info__item">
+									<label for="email">Email</label>
+									<input
+									type="email"
+									id="email"
+									name="customer[email]"
+									value="{{ customer.email }}"
+									class="profile-input"
+									>
+								</div>
+
+								<div class="profile-info__item">
+									<label for="phone">Phone Number</label>
+									<input
+										type="tel"
+										id="phone"
+										name="customer[note][phone]"
+										value="{{ customer.note | split: 'phone:' | last }}"
+										class="profile-input"
+										placeholder="Enter phone number"
+										maxlength="15"
+										pattern="[0-9]*"
+										inputmode="numeric"
+										oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+									>
+								</div>
+								<button class="profile-save-btn">Save Changes</button>
+								</div>
+							</div>
+						</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <style>
+      .profile-info {
+  background: #fff;
+  border-radius: 8px;
+  padding: 30px 40px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.profile-info__heading {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+.profile-info__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.profile-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.profile-info__item {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.profile-info__item.half {
+  flex: 1;
+  min-width: 250px;
+}
+
+.profile-info__item label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+  font-size: 15px;
+}
+
+.profile-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.profile-input:focus {
+  border-color: #000;
+}
+
+.profile-save-btn {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  width: fit-content;
+  align-self: flex-end;
+}
+
+.profile-save-btn:hover {
+  background-color: #333;
+}
+
+/* Responsive Fix */
+@media (max-width: 768px) {
+  .profile-row {
+    flex-direction: column;
+  }
+
+  .profile-info {
+    padding: 20px;
+  }
+}
+@media (max-width:767px){
+    .page-account__inner .page-account__content .account__content{
+        margin-top:80px;
+    }
+    
+.page-account__inner.dashboard {
+    margin-top: -140px;
+}
+}
+
+
+    </style>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const profileLink = document.getElementById("profile-link");
+            const profileTab = document.getElementById("profile-tab");
+            const dashboardContent = document.getElementById("dashboard-content");
+            const profileContent = document.getElementById("profile-content");
+
+            profileLink.addEventListener("click", function(e) {
+                e.preventDefault();
+
+                document.querySelectorAll(".nav-dashboard li").forEach(li => li.classList.remove("active"));
+                profileTab.classList.add("active");
+
+                dashboardContent.style.display = "none";
+                profileContent.style.display = "block";
+            });
+        });
+    </script>
+{% endpaginate %}

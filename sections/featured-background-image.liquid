@@ -1,0 +1,1424 @@
+{{ 'css-section-background-image.css' | asset_url | stylesheet_tag }}
+{%- if section.settings.fullwidth -%}
+	{%- assign container = 'container-full' -%}
+{%- elsif section.settings.max_width != blank -%}
+	{%- assign container = 'bwp-container' -%}
+{%- else -%}
+	{%- assign container = 'container' -%}
+{%- endif -%}
+
+{%- assign max_width = '' -%}
+{%- if section.settings.fullwidth == blank and section.settings.max_width != blank -%}
+	{%- assign width_container = section.settings.max_width | plus: 0 -%}
+	{%- capture max_width -%}style="max-width: {{ section.settings.max_width }};"{%- endcapture -%}
+{%- endif -%}
+
+{% assign margin 	= section.settings.margin | split: "|" %}
+{% assign padding 	= section.settings.padding | split: "|" %}
+{% assign padding_bg 	= section.settings.padding_bg | split: "|" %}
+{%- style -%}
+    #shopify-section-{{ section.id }} .content-item {
+        background: {{ section.settings.bg_color }};
+        padding: 30px;
+    }
+    {%- if section.settings.bg_image != blank -%}
+        {%- assign background = section.settings.bg_image | img_url: "" -%}
+        {%- if section.settings.width_bg == 'full' -%}
+            #shopify-section-{{ section.id }}{
+            background-image: url('{{ background }}');
+            position: relative;
+            background-size: {{ section.settings.background_size }};
+            background-position: {{ section.settings.background_pos }};
+            background-attachment: {% if section.settings.background_fixed %}fixed{% else %}scroll{% endif %};
+            }
+            {%- if section.settings.show_overlay -%}
+                #shopify-section-{{ section.id }}:before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: {{ section.settings.overlay_color }};
+                opacity: {{ section.settings.overlay_opacity | divided_by: 100.0 }};
+                z-index: 1;
+                }
+            {%- endif -%}
+            {%- elsif section.settings.width_bg == 'container' -%}
+            #shopify-section-{{ section.id }} .wpbingo-section__inner{
+            background-image: url('{{ background }}');
+            {%- if padding_bg[0] != blank -%}padding:{{ padding_bg[0] }};{%- endif -%}
+            border-radius: {{ section.settings.border_radius }};
+            position: relative;
+            }
+            {%- if section.settings.show_overlay -%}
+                #shopify-section-{{ section.id }} .wpbingo-section__inner:before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: {{ section.settings.overlay_color }};
+                opacity: {{ section.settings.overlay_opacity | divided_by: 100.0 }};
+                z-index: 1;
+                border-radius: {{ section.settings.border_radius }};
+                }
+            {%- endif -%}
+        {%- endif -%}
+    {%- endif -%}
+
+        /* Ensure content stays above overlay */
+        #shopify-section-{{ section.id }} .wpbingo-section__inner,
+        #shopify-section-{{ section.id }} .content-item {
+        position: relative;
+        z-index: 2;
+    }
+	#shopify-section-{{ section.id }} .wpbingo-section__inner{
+		display:flex;
+		flex-wrap:wrap;
+		justify-content:{{ section.settings.align_content }};
+	}
+	{%- if margin[0] != blank or padding[0] != blank -%}
+		#shopify-section-{{ section.id }} .wpbingo-section--background{
+			{%- if margin[0] != blank -%}margin: {{ margin[0] }};{%- endif -%}
+			{%- if padding[0] != blank -%}padding:{{ padding[0] }};{%- endif -%}
+		}
+	{%- endif -%}
+	@media (max-width:1200px){
+		{%- if margin[1] != blank or padding[1] != blank -%}
+			#shopify-section-{{ section.id }} .wpbingo-section--background{
+				{%- if margin[1] != blank -%}margin: {{ margin[1] }};{%- endif -%}
+				{%- if padding[1] != blank -%}padding:{{ padding[1] }};{%- endif -%}
+			}
+		{%- endif -%}
+		{%- if section.settings.width_bg == 'container' -%}
+			#shopify-section-{{ section.id }} .wpbingo-section__inner{
+				{%- if padding_bg[1] != blank -%}padding:{{ padding_bg[1] }};{%- endif -%}
+			}
+		{%- endif -%}
+	}
+	@media (max-width:991px){
+		{%- if margin[2] != blank or padding[2] != blank -%}
+			#shopify-section-{{ section.id }} .wpbingo-section--background{
+				{%- if margin[2] != blank -%}margin: {{ margin[2] }};{%- endif -%}
+				{%- if padding[2] != blank -%}padding:{{ padding[2] }};{%- endif -%}
+			}
+		{%- endif -%}
+		{%- if section.settings.width_bg == 'container' -%}
+			#shopify-section-{{ section.id }} .wpbingo-section__inner{
+				{%- if padding_bg[2] != blank -%}padding:{{ padding_bg[2] }};{%- endif -%}
+			}
+		{%- endif -%}
+	}
+	@media (max-width:767px){
+	    {%- if margin[3] != blank or padding[3] != blank -%}
+			#shopify-section-{{ section.id }} .wpbingo-section--background{
+				{%- if margin[3] != blank -%}margin: {{ margin[3] }};{%- endif -%}
+				{%- if padding[3] != blank -%}padding:{{ padding[3] }};{%- endif -%}
+			}
+		{%- endif -%}
+		{%- if section.settings.width_bg == 'container' -%}
+			#shopify-section-{{ section.id }} .wpbingo-section__inner{
+				{%- if padding_bg[3] != blank -%}padding:{{ padding_bg[3] }};{%- endif -%}
+			}
+		{%- endif -%}
+	}
+	{%- for block in section.blocks -%}
+        {% if section.settings.floating_image != blank %}
+            #shopify-section-{{ section.id }} .wpbingo-section--background .subheading-{{forloop.index}},
+            #shopify-section-{{ section.id }} .wpbingo-section--background .heading-{{forloop.index}},
+            #shopify-section-{{ section.id }} .wpbingo-section--background .descrioption-{{forloop.index}},
+            #shopify-section-{{ section.id }} .wpbingo-section--background .button-{{forloop.index}} {
+            margin:0 0 20px 0 !important;
+            }
+            #shopify-section-{{ section.id }} .wpbingo-section__inner .content-item{
+                max-width: 600px;
+            }
+            #shopify-section-{{ section.id }} .wpbingo-section__inner{
+                justify-content: center;
+                align-items: center;
+                gap: 50px;
+            flex-wrap: nowrap;
+            margin: 0 20px;
+            }
+            #shopify-section-{{ section.id }} .wpbingo-section--background{
+                padding: 100px 0 !important;
+            }
+            @media (max-width:1024px){
+                #shopify-section-{{ section.id }} .wpbingo-section--background .heading-{{forloop.index}}{
+                    font-size: 40px !important;
+                }
+            #shopify-section-{{ section.id }} .wpbingo-section__inner{
+                gap: 20px;
+            }
+            }
+            @media (max-width:767px){
+                #shopify-section-{{ section.id }} .wpbingo-section__inner{
+                    flex-wrap: wrap;
+                    margin: 0 20px;
+                }
+                #shopify-section-{{ section.id }} .wpbingo-section--background{
+                    padding: 50px 0 !important;
+                }
+                #shopify-section-{{ section.id }} .wpbingo-section--background .heading-{{forloop.index}}{
+                    font-size: 30px !important;
+                }
+            }
+        {% endif %}
+		{%- case block.type -%}
+			{%- when 'title' -%}
+				#shopify-section-{{ section.id }} .wpbingo-section--background .heading-{{forloop.index}}{
+					font-size:{{ block.settings.font_size }}px;
+					line-height:{{ block.settings.line_height }}px;
+					font-weight:{{ block.settings.font_weight }};
+					letter-spacing:{{ block.settings.letter_spacing }}px;
+					margin:{{ block.settings.margin }};
+					color:{{ block.settings.color }};
+					text-align:{{ block.settings.align }};
+				}
+			{%- when 'sub_title' -%}
+				#shopify-section-{{ section.id }} .wpbingo-section--background .subheading-{{forloop.index}}{
+					font-size:{{ block.settings.font_size }}px;
+					line-height:{{ block.settings.line_height }}px;
+					font-weight:{{ block.settings.font_weight }};
+					letter-spacing:{{ block.settings.letter_spacing }}px;
+					margin:{{ block.settings.margin }};
+					color:{{ block.settings.color }};
+					text-align:{{ block.settings.align }};
+				}
+			{%- when 'descrioption' -%}
+				#shopify-section-{{ section.id }} .wpbingo-section--background .descrioption-{{forloop.index}}{
+					font-size:{{ block.settings.font_size }}px;
+					line-height:{{ block.settings.line_height }}px;
+					font-weight:{{ block.settings.font_weight }};
+					letter-spacing:{{ block.settings.letter_spacing }}px;
+					color:{{ block.settings.color }};
+					margin:{{ block.settings.margin }};
+					text-align:{{ block.settings.align }};
+				}
+			{%- when 'button' -%}
+				#shopify-section-{{ section.id }} .wpbingo-section--background .button-{{forloop.index}}{
+					margin:{{ block.settings.margin }};
+					text-align:{{ block.settings.align }};
+				}
+				#shopify-section-{{ section.id }} .wpbingo-section--background .button-{{forloop.index}} a{
+					font-size:{{ block.settings.font_size }}px;
+					line-height:{{ block.settings.line_height }}px;
+					font-weight:{{ block.settings.font_weight }};
+					letter-spacing:{{ block.settings.letter_spacing }}px;
+					color:{{ block.settings.color }};
+                    {%- unless block.settings.bg_transparent -%}
+                            background:{{ block.settings.background }};
+                    {% endunless %}
+					padding:{{ block.settings.padding }};
+					overflow:hidden;
+					{%- if block.settings.border -%}
+						border:{{ block.settings.border_width }}px solid {{ block.settings.border_color }};
+						border-radius:{{ block.settings.border_radius }}
+					{%- endif -%}
+				}
+                #shopify-section-{{ section.id }} .btn-icon {
+                    vertical-align: middle;
+                    display: inline-block;
+                    object-fit: contain;
+                }
+
+                #shopify-section-{{ section.id }} .btn-icon--left {
+                    margin-right: {{ block.settings.icon_spacing }}px;
+                }
+
+                #shopify-section-{{ section.id }} .btn-icon--right {
+                    margin-left: {{ block.settings.icon_spacing }}px;
+                }
+
+                /* Mobile styles */
+                @media (max-width:767px){
+                    #shopify-section-{{ section.id }} .btn-icon--left {
+                        margin-right: {{ block.settings.icon_spacing_mobi }}px;
+                    }
+                    #shopify-section-{{ section.id }} .btn-icon--right {
+                        margin-left: {{ block.settings.icon_spacing_mobi }}px;
+                    }
+                }
+                {% unless block.settings.bg_hover %}
+                    #shopify-section-{{ section.id }} .button-{{forloop.index}} a:before{
+                        background:{{ block.settings.background_hover }};
+                    }
+                    #shopify-section-{{ section.id }} .button-{{forloop.index}} a:hover{
+                        color:{{ block.settings.color_hover }};
+                        {%- if block.settings.border -%}border-color:{{ block.settings.border_color_hover }}{%- endif -%}
+                    }
+                {% endunless %}
+		{%- endcase -%}
+	{%- endfor -%}
+	@media (max-width:767px){
+		{%- for block in section.blocks -%}
+			{%- case block.type -%}
+				{%- when 'title' -%}
+					#shopify-section-{{ section.id }} .wpbingo-section--background .heading-{{forloop.index}}{
+						font-size:{{ block.settings.font_size_mobi }}px;
+						line-height:{{ block.settings.line_height_mobi }}px;
+						letter-spacing:{{ block.settings.letter_spacing_mobi }}px;
+						margin:{{ block.settings.margin_mobi }};
+						color:{{ block.settings.color_mobi }};
+						text-align:{{ block.settings.align_mobi }};
+					}
+				{%- when 'sub_title' -%}
+					#shopify-section-{{ section.id }} .wpbingo-section--background .subheading-{{forloop.index}}{
+						font-size:{{ block.settings.font_size_mobi }}px;
+						line-height:{{ block.settings.line_height_mobi }}px;
+						letter-spacing:{{ block.settings.letter_spacing_mobi }}px;
+						margin:{{ block.settings.margin_mobi }};
+						color:{{ block.settings.color_mobi }};
+						text-align:{{ block.settings.align_mobi }};
+					}
+				{%- when 'descrioption' -%}
+					#shopify-section-{{ section.id }} .wpbingo-section--background .descrioption-{{forloop.index}}{
+						font-size:{{ block.settings.font_size_mobi }}px;
+						line-height:{{ block.settings.line_height_mobi }}px;
+						letter-spacing:{{ block.settings.letter_spacing_mobi }}px;
+						margin:{{ block.settings.margin_mobi }};
+						color:{{ block.settings.color_mobi }};
+						text-align:{{ block.settings.align_mobi }};
+					}
+            {%- when 'button' -%}
+                #shopify-section-{{ section.id }} .wpbingo-section--background .button-{{forloop.index}}{
+                text-align:{{ block.settings.align_mobi }};
+                margin:{{ block.settings.margin_mobi }};
+                }
+                #shopify-section-{{ section.id }} .wpbingo-section--background .button-{{forloop.index}} a{
+                font-size:{{ block.settings.font_size_mobi }}px;
+                line-height:{{ block.settings.line_height_mobi }}px;
+                letter-spacing:{{ block.settings.letter_spacing_mobi }}px;
+                padding:{{ block.settings.padding_mobi }};
+                color:{{ block.settings.color_mobi }};
+                {%- unless block.settings.bg_transparent -%}
+                    background:{{ block.settings.background_mobi }};
+                {% endunless %}
+                {%- if block.settings.border_mobi -%}
+                    border:{{ block.settings.border_width_mobi }}px solid {{ block.settings.border_color_mobi }};
+                    border-radius:{{ block.settings.border_radius_mobi }}
+                {%- endif -%}
+                }
+                #shopify-section-{{ section.id }} .btn-icon {
+                vertical-align: middle;
+                display: inline-block;
+                object-fit: contain;
+                }
+
+                #shopify-section-{{ section.id }} .btn-icon--left {
+                margin-right: {{ block.settings.icon_spacing }}px;
+                }
+
+                #shopify-section-{{ section.id }} .btn-icon--right {
+                margin-left: {{ block.settings.icon_spacing }}px;
+                }
+
+                /* Mobile styles */
+                @media (max-width:767px){
+                #shopify-section-{{ section.id }} .wpbingo-section--background .button-{{forloop.index}} a{
+                font-size:{{ block.settings.font_size_mobi }}px;
+                line-height:{{ block.settings.line_height_mobi }}px;
+                letter-spacing:{{ block.settings.letter_spacing_mobi }}px;
+                padding:{{ block.settings.padding_mobi }};
+                color:{{ block.settings.color_mobi }};
+                {%- unless block.settings.bg_transparent -%}
+                    background:{{ block.settings.background_mobi }};
+                {% endunless %}
+                {%- if block.settings.border_mobi -%}
+                    border:{{ block.settings.border_width_mobi }}px solid {{ block.settings.border_color_mobi }};
+                    border-radius:{{ block.settings.border_radius_mobi }}
+                {%- endif -%}
+                }
+
+                #shopify-section-{{ section.id }} .btn-icon {
+                width: {{ block.settings.icon_width_mobi }}px !important;
+                height: {{ block.settings.icon_height_mobi }}px !important;
+                }
+
+                #shopify-section-{{ section.id }} .btn-icon--left {
+                margin-right: {{ block.settings.icon_spacing_mobi }}px !important;
+                }
+
+                #shopify-section-{{ section.id }} .btn-icon--right {
+                margin-left: {{ block.settings.icon_spacing_mobi }}px !important;
+                }
+                }
+                {% unless block.settings.bg_hover %}
+                    #shopify-section-{{ section.id }} .button-{{forloop.index}} a:before{
+                    background:{{ block.settings.background_hover_mobi }};
+                    }
+                    #shopify-section-{{ section.id }} .button-{{forloop.index}} a:hover{
+                    color:{{ block.settings.color_hover_mobi }};
+                    {%- if block.settings.border -%}border-color:{{ block.settings.border_color_hover_mobi }}{%- endif -%}
+                    }
+                {% endunless %}
+			{%- endcase -%}
+		{%- endfor -%}
+	}
+{%- endstyle -%}
+
+<section class="wpbingo-section wpbingo-section--background wpbingo-section--{{ section.id }} overflow-hidden">
+	<div class="{{ container }}" {{ max_width }}>
+		<div class="wpbingo-section__inner">
+			<div class="content-item position-relative">
+				{%- for block in section.blocks -%}
+					{%- case block.type -%}
+						{%- when 'title' -%}
+							{%- unless block.settings.title == blank -%}
+								<h2 class="wpbingo-title heading-{{forloop.index}}">
+									{{ block.settings.title }}
+								</h2>
+                                {% assign horizontalLine = block.settings.horizontal_line | split: '|' %}
+                                {% assign height = horizontalLine[0] %}
+                                {% assign width = horizontalLine[1] %}
+                                {% assign marginTop = horizontalLine[2] %}
+                                {% assign marginBottom = horizontalLine[3] %}
+                                {% if block.settings.is_horizontal_line %}
+                                    <div class="position-absolute"
+                                         style="background: white;
+                                                 height: {{ height }};
+                                                 width: {{ width }};
+                                                 margin-top: {{ marginTop }};
+                                                 margin-bottom: {{ marginBottom }};
+                                                 top: 50%;
+                                                 left: 50%;
+                                                 transform: translate(-50%, -50%);"
+                                    ></div>
+                                {% endif %}
+							{%- endunless -%}
+						{%- when 'sub_title' -%}
+							{%- unless block.settings.title == blank -%}
+								<div class="wpbingo-sub-title subheading-{{forloop.index}}">
+									{{ block.settings.title }}
+								</div>
+							{%- endunless -%}
+						{%- when 'descrioption' -%}
+							{%- unless block.settings.title == blank -%}
+								<div class="wpbing-descrioption  descrioption-{{forloop.index}}" >
+									{{ block.settings.title }}
+								</div>
+							{%- endunless -%}
+						{%- when 'button' -%}
+                        <div class="wpbingo-sub-btn button-{{ forloop.index }}">
+                            <a href="{{ block.settings.button_link }}">
+                                {%- if block.settings.btn_icon != blank and block.settings.icon_position == 'left' -%}
+                                    <img src="{{ block.settings.btn_icon | img_url: '100x100' }}"
+                                         alt="{{ block.settings.title | escape }}"
+                                         class="btn-icon btn-icon--left"
+                                         style="width: {{ block.settings.icon_width }}px; height: {{ block.settings.icon_height }}px;">
+                                {%- endif -%}
+
+                                {%- if block.settings.title != blank -%}
+                                    {{ block.settings.title }}
+                                {%- endif -%}
+
+                                {%- if block.settings.btn_icon != blank and block.settings.icon_position == 'right' -%}
+                                    <img src="{{ block.settings.btn_icon | img_url: '100x100' }}"
+                                         alt="{{ block.settings.title | escape }}"
+                                         class="btn-icon btn-icon--right"
+                                         style="width: {{ block.settings.icon_width }}px; height: {{ block.settings.icon_height }}px;">
+                                {%- endif -%}
+                            </a>
+                        </div>
+					{%- endcase -%}
+				{%- endfor -%}
+			</div>
+            {%- if section.settings.floating_image != blank -%}
+                <div class="image_position">
+                    <img src="{{ section.settings.floating_image | img_url: '' }}" alt="">
+                </div>
+            {%- endif -%}
+		</div>
+	</div>
+</section>
+
+{% schema %}
+{
+	"name": "Background Image",
+	"class": "wpbingo-framework",
+	"settings": [
+		{
+			"type": "header",
+			"content": "Layout settings"
+		},
+		{
+			"type": "text",
+			"id": "max_width",
+			"label": "Width container",
+			"info": "Default: 1440px"
+		},
+		{
+			"type": "checkbox",
+			"id": "fullwidth",
+			"label": "Fullwidth"
+		},
+          {
+            "type": "color",
+            "id": "bg_color",
+            "label": "Background color",
+            "default": "transparent"
+          },
+		{
+			"type": "text",
+			"id": "padding",
+			"label": "Padding",
+			"default":"300px 0",
+			"placeholder": "0px 0px 0px 0px",
+			"info":"Screen: desktop | 1200px | 991px | 767px"
+		},
+		{
+			"type": "text",
+			"id": "margin",
+			"label": "Margin",
+			"placeholder": "0px 0px 0px 0px",
+			"info":"Screen: desktop | 1200px | 991px | 767px"
+		},
+		{
+			"type": "image_picker",
+			"id": "bg_image",
+			"label": "Background image",
+			"info": "Default size: 1740x900 pixels"
+		},
+        {
+			"type": "image_picker",
+			"id": "floating_image",
+			"label": "Floating image"
+		},
+		{
+			"type": "select",
+			"id": "width_bg",
+			"label": "Width Background",
+			"options": [
+				{
+					"value": "container",
+					"label": "Container"
+				},
+				{
+					"value": "full",
+					"label": "Full"
+				}
+			],
+			"default": "container"
+		},
+		{
+			"type": "text",
+			"id": "border_radius",
+			"label": "Border radius",
+			"default": "0px 0px 0px 0px",
+			"info": "top right bottom left"
+		},
+		{
+			"type": "text",
+			"id": "padding_bg",
+			"label": "Padding content background",
+			"placeholder": "0px 0px 0px 0px",
+			"info":"Screen: desktop | 1200px | 991px | 767px"
+		},
+		{
+			"type": "checkbox",
+			"id": "background_fixed",
+			"label": "Background fixed",
+			"default":false
+		},
+		{
+			"type": "select",
+			"id": "background_size",
+			"label": "Background Size",
+			"options": [
+				{
+					"value": "contain",
+					"label": "Contain"
+				},
+				{
+					"value": "auto",
+					"label": "Auto"
+				},
+				{
+					"value": "cover",
+					"label": "Cover"
+				}
+			],
+			"default": "cover"
+		},
+		{
+			"type": "select",
+			"id": "background_pos",
+			"label": "Background position",
+			"options": [
+				{
+					"value": "left top",
+					"label": "Left Top"
+				},
+				{
+					"value": "left  center",
+					"label": "Left Center"
+				},
+				{
+					"value": "left bottom",
+					"label": "Left Bottom"
+				},
+				{
+					"value": "center top",
+					"label": "Center Top"
+				},
+				{
+					"value": "center center",
+					"label": "Center Center"
+				},
+				{
+					"value": "center bottom",
+					"label": "Center Bottom"
+				},
+				{
+					"value": "right top",
+					"label": "Right Top"
+				},
+				{
+					"value": "right center",
+					"label": "Right Center"
+				},
+				{
+					"value": "right bottom",
+					"label": "Right Bottom"
+				}
+			],
+			"default": "center center"
+		},
+		{
+			"type": "select",
+			"id": "align_content",
+			"label": "Content align",
+			"options": [
+				{
+					"value": "left",
+					"label": "Left"
+				},
+				{
+					"value": "right",
+					"label": "Right"
+				},
+				{
+					"value": "center",
+					"label": "Center"
+				}
+			],
+			"default": "left"
+		},
+        {
+            "type": "header",
+            "content": "Image Overlay"
+        },
+        {
+            "type": "checkbox",
+            "id": "show_overlay",
+            "label": "Show image overlay",
+            "default": false
+        },
+        {
+            "type": "color",
+            "id": "overlay_color",
+            "label": "Overlay color",
+            "default": "#000000"
+        },
+        {
+            "type": "range",
+            "id": "overlay_opacity",
+            "label": "Overlay opacity",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 30,
+            "unit": "%"
+        }
+	],
+	"blocks": [
+		{
+			"type": "@app"
+		},
+		{
+			"type": "title",
+			"name": "Title",
+			"settings": [
+				{
+					"type": "text",
+					"id": "title",
+					"label": "Heading",
+					"default": "Heading"
+				},
+				{
+					"type": "color",
+					"id": "color",
+					"label": "color",
+					"default": "#000"
+				},
+				{
+					"type": "number",
+					"id": "font_size",
+					"label": "Font size",
+					"default": 30,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "line_height",
+					"label": "Line height",
+					"default": 35,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "letter_spacing",
+					"label": "Letter spacing",
+					"default": 0,
+					"info": "px"
+				},
+				{
+					"type": "text",
+					"id": "font_weight",
+					"label": "Font Weight",
+					"default": "300"
+				},
+				{
+					"type": "text",
+					"id": "margin",
+					"label": "Margin",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "select",
+					"id": "align",
+					"label": "Text align",
+					"options": [
+						{
+							"value": "left",
+							"label": "Left"
+						},
+						{
+							"value": "right",
+							"label": "Right"
+						},
+						{
+							"value": "center",
+							"label": "Center"
+						}
+					],
+					"default": "left"
+				},
+				{
+					"type": "header",
+					"content": "==Mobile",
+					"info": "screen < 767px"
+				},
+				{
+					"type": "color",
+					"id": "color_mobi",
+					"label": "color",
+					"default": "#000"
+				},
+				{
+					"type": "number",
+					"id": "font_size_mobi",
+					"label": "Font size",
+					"default": 20,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "line_height_mobi",
+					"label": "Line height",
+					"default": 20,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "letter_spacing_mobi",
+					"label": "Letter spacing",
+					"default": 0,
+					"info": "px"
+				},
+				{
+					"type": "text",
+					"id": "margin_mobi",
+					"label": "Margin",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "select",
+					"id": "align_mobi",
+					"label": "Text align",
+					"options": [
+						{
+							"value": "left",
+							"label": "Left"
+						},
+						{
+							"value": "right",
+							"label": "Right"
+						},
+						{
+							"value": "center",
+							"label": "Center"
+						}
+					],
+					"default": "left"
+				},
+                {
+                    "type": "text",
+                    "id":"horizontal_line",
+                    "label": "Horizontal Line(H|W|MT|MB)",
+                    "default": "5px | 2px | 0 | 0"
+                },
+                {
+                    "type": "checkbox",
+                    "id": "is_horizontal_line",
+                    "label": "Enable Horizontal Line",
+                    "default": false
+                }
+			]
+		},
+		{
+			"type": "sub_title",
+			"name": "Sub Title",
+			"settings": [
+				{
+					"type": "text",
+					"id": "title",
+					"label": "Heading",
+					"default": "Sub Heading"
+				},
+				{
+					"type": "color",
+					"id": "color",
+					"label": "color",
+					"default": "#000"
+				},
+				{
+					"type": "number",
+					"id": "font_size",
+					"label": "Font size",
+					"default": 20,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "line_height",
+					"label": "Line height",
+					"default": 25,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "letter_spacing",
+					"label": "Letter spacing",
+					"default": 0,
+					"info": "px"
+				},
+				{
+					"type": "text",
+					"id": "font_weight",
+					"label": "Font Weight",
+					"default": "300"
+				},
+				{
+					"type": "text",
+					"id": "margin",
+					"label": "Margin",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "select",
+					"id": "align",
+					"label": "Text align",
+					"options": [
+						{
+							"value": "left",
+							"label": "Left"
+						},
+						{
+							"value": "right",
+							"label": "Right"
+						},
+						{
+							"value": "center",
+							"label": "Center"
+						}
+					],
+					"default": "left"
+				},
+				{
+					"type": "header",
+					"content": "==Mobile",
+					"info": "screen < 767px"
+				},
+				{
+					"type": "color",
+					"id": "color_mobi",
+					"label": "color",
+					"default": "#000"
+				},
+				{
+					"type": "number",
+					"id": "font_size_mobi",
+					"label": "Font size",
+					"default": 20,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "line_height_mobi",
+					"label": "Line height",
+					"default": 20,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "letter_spacing_mobi",
+					"label": "Letter spacing",
+					"default": 0,
+					"info": "px"
+				},
+				{
+					"type": "text",
+					"id": "margin_mobi",
+					"label": "Margin",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "select",
+					"id": "align_mobi",
+					"label": "Text align",
+					"options": [
+						{
+							"value": "left",
+							"label": "Left"
+						},
+						{
+							"value": "right",
+							"label": "Right"
+						},
+						{
+							"value": "center",
+							"label": "Center"
+						}
+					],
+					"default": "left"
+				}
+			]
+		},
+		{
+			"type": "descrioption",
+			"name": "Description",
+			"settings": [
+				{
+					"type": "text",
+					"id": "title",
+					"label": "Heading",
+					"default": "Heading"
+				},
+				{
+					"type": "color",
+					"id": "color",
+					"label": "color",
+					"default": "#000"
+				},
+				{
+					"type": "number",
+					"id": "font_size",
+					"label": "Font size",
+					"default": 15,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "line_height",
+					"label": "Line height",
+					"default": 18,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "letter_spacing",
+					"label": "Letter spacing",
+					"default": 0,
+					"info": "px"
+				},
+				{
+					"type": "text",
+					"id": "font_weight",
+					"label": "Font Weight",
+					"default": "300"
+				},
+				{
+					"type": "text",
+					"id": "margin",
+					"label": "Margin",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "select",
+					"id": "align",
+					"label": "Text align",
+					"options": [
+						{
+							"value": "left",
+							"label": "Left"
+						},
+						{
+							"value": "right",
+							"label": "Right"
+						},
+						{
+							"value": "center",
+							"label": "Center"
+						}
+					],
+					"default": "left"
+				},
+				{
+					"type": "header",
+					"content": "==Mobile",
+					"info": "screen < 767px"
+				},
+				{
+					"type": "color",
+					"id": "color_mobi",
+					"label": "color",
+					"default": "#000"
+				},
+				{
+					"type": "number",
+					"id": "font_size_mobi",
+					"label": "Font size",
+					"default": 15,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "line_height_mobi",
+					"label": "Line height",
+					"default": 18,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "letter_spacing_mobi",
+					"label": "Letter spacing",
+					"default": 0,
+					"info": "px"
+				},
+				{
+					"type": "text",
+					"id": "margin_mobi",
+					"label": "Margin",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "select",
+					"id": "align_mobi",
+					"label": "Text align",
+					"options": [
+						{
+							"value": "left",
+							"label": "Left"
+						},
+						{
+							"value": "right",
+							"label": "Right"
+						},
+						{
+							"value": "center",
+							"label": "Center"
+						}
+					],
+					"default": "left"
+				}
+			]
+		},
+		{
+			"type": "button",
+			"name": "Button",
+			"settings": [
+				{
+					"type": "text",
+					"id": "title",
+					"label": "Heading",
+					"default": "Heading"
+				},
+				{
+					"type": "url",
+					"id": "button_link",
+					"label": "Url button"
+				},
+				{
+					"type": "checkbox",
+					"id": "border",
+					"label": "Turn on border",
+					"default": false
+				},
+				{
+					"type": "text",
+					"id": "border_radius",
+					"label": "Border radius",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "number",
+					"id": "border_width",
+					"label": "Border width",
+					"default": 0
+				},
+				{
+					"type": "header",
+					"content": "Color Default"
+				},
+				{
+					"type": "color",
+					"id": "color",
+					"label": "color",
+					"default": "#000"
+				},
+				{
+					"type": "color",
+					"id": "background",
+					"label": "Background",
+					"default": "#fff"
+				},
+				{
+					"type": "color",
+					"id": "border_color",
+					"label": "Border color",
+					"default": "#fff"
+				},
+				{
+					"type": "header",
+					"content": "Color Hover"
+				},
+				{
+					"type": "color",
+					"id": "color_hover",
+					"label": "Color hover",
+					"default": "#fff"
+				},
+				{
+					"type": "color",
+					"id": "background_hover",
+					"label": "Background Hover",
+					"default": "#ed5d43"
+				},
+				{
+					"type": "color",
+					"id": "border_color_hover",
+					"label": "Border color hover",
+					"default": "#fff"
+				},
+				{
+					"type": "number",
+					"id": "font_size",
+					"label": "Font size",
+					"default": 15,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "line_height",
+					"label": "Line height",
+					"default": 45,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "letter_spacing",
+					"label": "Letter spacing",
+					"default": 0,
+					"info": "px"
+				},
+				{
+					"type": "text",
+					"id": "font_weight",
+					"label": "Font Weight",
+					"default": "400"
+				},
+				{
+					"type": "text",
+					"id": "margin",
+					"label": "Margin",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "text",
+					"id": "padding",
+					"label": "Padding",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "select",
+					"id": "align",
+					"label": "Text align",
+					"options": [
+						{
+							"value": "left",
+							"label": "Left"
+						},
+						{
+							"value": "right",
+							"label": "Right"
+						},
+						{
+							"value": "center",
+							"label": "Center"
+						}
+					],
+					"default": "left"
+				},
+				{
+					"type": "header",
+					"content": "==Mobile",
+					"info": "screen < 767px"
+				},
+				{
+					"type": "number",
+					"id": "font_size_mobi",
+					"label": "Font size",
+					"default": 15,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "line_height_mobi",
+					"label": "Line height",
+					"default": 15,
+					"info": "px"
+				},
+				{
+					"type": "number",
+					"id": "letter_spacing_mobi",
+					"label": "Letter spacing",
+					"default": 0,
+					"info": "px"
+				},
+				{
+					"type": "checkbox",
+					"id": "border_mobi",
+					"label": "Turn on border",
+					"default": false
+				},
+				{
+					"type": "text",
+					"id": "border_radius_mobi",
+					"label": "Border radius",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "number",
+					"id": "border_width_mobi",
+					"label": "Border width",
+					"default": 0
+				},
+				{
+					"type": "header",
+					"content": "Color Default"
+				},
+				{
+					"type": "color",
+					"id": "color_mobi",
+					"label": "color",
+					"default": "#000"
+				},
+				{
+					"type": "color",
+					"id": "background_mobi",
+					"label": "Background",
+					"default": "#fff"
+				},
+				{
+					"type": "color",
+					"id": "border_color_mobi",
+					"label": "Border color",
+					"default": "#fff"
+				},
+				{
+					"type": "header",
+					"content": "Color Hover"
+				},
+				{
+					"type": "color",
+					"id": "color_hover_mobi",
+					"label": "Color hover",
+					"default": "#fff"
+				},
+				{
+					"type": "color",
+					"id": "background_hover_mobi",
+					"label": "Background Hover",
+					"default": "#ed5d43"
+				},
+				{
+					"type": "color",
+					"id": "border_color_hover_mobi",
+					"label": "Border color hover",
+					"default": "#fff"
+				},
+				{
+					"type": "text",
+					"id": "margin_mobi",
+					"label": "Margin",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "text",
+					"id": "padding_mobi",
+					"label": "Padding",
+					"default": "0px 0px 0px 0px",
+					"info": "top right bottom left"
+				},
+				{
+					"type": "select",
+					"id": "align_mobi",
+					"label": "Text align",
+					"options": [
+						{
+							"value": "left",
+							"label": "Left"
+						},
+						{
+							"value": "right",
+							"label": "Right"
+						},
+						{
+							"value": "center",
+							"label": "Center"
+						}
+					],
+					"default": "left"
+				},
+                {
+                    "type": "checkbox",
+                    "id": "bg_transparent",
+                    "label": "Button Transparent",
+                    "default": false
+                },
+                {
+                    "type": "checkbox",
+                    "id": "bg_hover",
+                    "label": "Button hover effect remove",
+                    "default": false
+                },
+                {
+                    "type": "image_picker",
+                    "id": "btn_icon",
+                    "label": "Add a button icon"
+                },
+                {
+                    "type": "header",
+                    "content": "Icon Settings"
+                },
+                {
+                    "type": "range",
+                    "id": "icon_width",
+                    "label": "Icon width",
+                    "min": 10,
+                    "max": 100,
+                    "step": 1,
+                    "default": 20,
+                    "unit": "px"
+                },
+                {
+                    "type": "range",
+                    "id": "icon_height",
+                    "label": "Icon height",
+                    "min": 10,
+                    "max": 100,
+                    "step": 1,
+                    "default": 20,
+                    "unit": "px"
+                },
+                {
+                    "type": "range",
+                    "id": "icon_spacing",
+                    "label": "Icon spacing",
+                    "min": 0,
+                    "max": 30,
+                    "step": 1,
+                    "default": 8,
+                    "unit": "px",
+                    "info": "Space between text and icon"
+                },
+                {
+                    "type": "select",
+                    "id": "icon_position",
+                    "label": "Icon position",
+                    "options": [
+                        {
+                            "value": "left",
+                            "label": "Left of text"
+                        },
+                        {
+                            "value": "right",
+                            "label": "Right of text"
+                        }
+                    ],
+                    "default": "right"
+                },
+                {
+                    "type": "header",
+                    "content": "Mobile Icon Settings"
+                },
+                {
+                    "type": "range",
+                    "id": "icon_width_mobi",
+                    "label": "Mobile icon width",
+                    "min": 8,
+                    "max": 60,
+                    "step": 1,
+                    "default": 16,
+                    "unit": "px"
+                },
+                {
+                    "type": "range",
+                    "id": "icon_height_mobi",
+                    "label": "Mobile icon height",
+                    "min": 8,
+                    "max": 60,
+                    "step": 1,
+                    "default": 16,
+                    "unit": "px"
+                },
+                {
+                    "type": "range",
+                    "id": "icon_spacing_mobi",
+                    "label": "Mobile icon spacing",
+                    "min": 0,
+                    "max": 20,
+                    "step": 1,
+                    "default": 6,
+                    "unit": "px"
+                }
+			]
+		}
+	],
+	"presets": [
+		{
+			"name": "Background Image",
+			"category": "3. Image",
+			"blocks": [
+				{
+					"type": "title"
+				}
+			]
+		}
+	]
+}
+{% endschema %}

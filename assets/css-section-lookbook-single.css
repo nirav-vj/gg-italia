@@ -1,0 +1,21 @@
+.lookbook-single .wpbingo-lookbook__contents {
+    position: relative;
+}
+.lookbook-single .wpbingo-lookbook__contents .col-banner {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    padding-top: 9%;
+}
+@media (max-width: 1200px) {
+    .lookbook-single .wpbingo-lookbook__contents .col-banner {
+        padding-top: 3%;
+    }
+}
+@media (max-width: 767px) {
+    .lookbook-single .wpbingo-lookbook__contents .col-banner {
+        margin-top: 30px;
+        position: relative;
+    }
+}

@@ -1,0 +1,196 @@
+<section class="page-account page-account--register">
+	<div class="register-section">
+        <div class="container">
+            <h1 class="register-title">{{ 'customer.register.title' | t }}</h1>
+            <div class="page-account__inner">
+                <div class="register-form-container" data-section-id="login-register" data-section-type='login-register'>
+                    <div class="content-form-register">
+                        <div class="tab-content login-register__tab-content">
+                            <div id="customers-register" role="tabpanel">
+                                <div class="register-form">
+                                    {% form 'create_customer' %}
+                                        {{ form.errors | default_errors }}
+                                        <div class="form-group">
+                                            <label class="d-none" for="firstName">{{ 'customer.register.first_name' | t }}</label>
+                                            <input id="firstName" class="form-control" type="text" name="customer[first_name]"
+                                                   {% if form.first_name %}value="{{ form.first_name }}"{% endif %}
+                                                   placeholder="{{ 'customer.register.first_name' | t }}"
+                                                   autocapitalize="words"
+                                                   autofocus/>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="d-none" for="lastName">{{ 'customer.register.last_name' | t }}</label>
+                                            <input id="lastName" class="form-control" type="text" name="customer[last_name]"
+                                                   {% if form.last_name %}value="{{ form.last_name }}"{% endif %}
+                                                   placeholder="{{ 'customer.register.last_name' | t }}"
+                                                   autocapitalize="words"/>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="d-none" for="registerEmail">{{ 'customer.login.password' | t }}</label>
+                                            <input id="registerEmail" class="form-control{% if form.errors contains 'email' %} is-invalid{% endif %}"
+                                                   type="email" name="customer[email]" placeholder="{{ 'customer.register.email' | t }}"
+                                                    {% if form.email %} value="{{ form.email }}"{% endif %}
+                                                   autocorrect="off" autocapitalize="off" required/>
+                                        </div>
+                                        <div class="form-group form-group--pasword">
+                                            <label class="d-none" for="registerPassword">{{ 'customer.register.email' | t }}</label>
+                                            <input id="registerPassword" class="form-control{% if form.errors contains 'password' %} is-invalid{% endif %}"
+                                                   name="customer[password]" type="password" placeholder="{{ 'customer.register.password' | t }}" required/>
+                                            <a href="javascript:void(0)" class="js-password-toggle password-toggle">
+                                                <span class="text-show-password"><i class="feather-eye"></i></span>
+                                                <span class="text-hide-password"><i class="feather-eye-off"></i></span>
+                                            </a>
+                                        </div>
+                                        <div class="description">{{ 'customer.login.new_customer_desc' | t }}</div>
+                                        <div class="form-button">
+                                            <input type="submit" class="btn btn-primary" value="{{ 'customer.register.submit' | t }}">
+                                        </div>
+                                        <div class="login-account"><a href="{{ routes.account_login_url }}">{{ 'customer.login.sign_in' | t }}</a></div>
+                                    {% endform %}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="gallery">
+        <div class="gallery-item tall">
+            <img src="https://gg-italia.myshopify.com/cdn/shop/files/Villa-Azteca-Image-1.3-Resized_949f8ac4-ea2e-47e4-b4c3-57334b1f0c72_medium.webp?v=1757763992" alt="">
+        </div>
+        <div class="gallery-item short">
+            <img src="https://gg-italia.myshopify.com/cdn/shop/files/LA-ALBAIDA_Marbella_SOLVILLA_62_718e714d-bf4c-431d-b5cb-3ec4219f082b_medium.jpg?v=1757573831" alt="">
+        </div>
+        <div class="gallery-item short">
+            <img src="https://gg-italia.myshopify.com/cdn/shop/files/Untitled_design_57710f1a-c63b-4b45-828c-ca3f1dc47808_medium.jpg?v=1757485681" alt="">
+        </div>
+        <div class="gallery-item short">
+            <img src="https://gg-italia.myshopify.com/cdn/shop/files/Teak-chair_medium.jpg?v=1757478342" alt="">
+        </div>
+        <div class="gallery-item tall">
+            <img src="https://gg-italia.myshopify.com/cdn/shop/files/7_medium.jpg?v=1757073165" alt="">
+        </div>
+        <div class="gallery-item short">
+            <img src="https://gg-italia.myshopify.com/cdn/shop/files/shop1_medium.webp?v=1757066107" alt="">
+        </div>
+    </section>
+</section>
+
+<style>
+ .page-account--register.page-account .register-title{
+		margin: 0 0 80px 0;
+	} 
+	.page-account--register .page-account__inner .register-form-container .form-button input{
+	    width: 100%;
+    padding: 4px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+	font-weight: 400;
+}
+.page-account--register .page-account__inner .register-form-container .login-account a{
+    padding: 4px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 400;
+}
+	.page-account--register .form-control{
+		border-radius: 6px;
+		width: 100%;
+		padding: 10px;
+		min-height: 50px;
+		font-size: 14px;
+		border: 1px solid #ccc;
+	}
+    .page-account--register {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 50px;
+        flex-wrap: wrap;
+        padding: 50px 15px 0;
+    }
+
+    .register-section {
+        flex: 1 1 400px;
+        min-width: 300px;
+        max-width: 500px;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 250px);
+        grid-auto-rows: 170px;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .gallery-item {
+        border-radius: 12px;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .gallery-item.tall {
+        grid-row: span 2;
+    }
+
+    .gallery-item.short {
+        grid-row: span 1;
+    }
+
+    .gallery-item:hover {
+        transform: scale(1.03);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (max-width: 992px) {
+        .gallery {
+            grid-template-columns: repeat(2, 1fr);
+            grid-auto-rows: 130px;
+        }
+    }
+
+    @media (max-width: 700px) {
+        .page-account--register {
+            flex-direction: column;
+            align-items: center;
+            padding: 30px 0;
+        }
+
+        .gallery {
+            grid-template-columns: 1fr;
+            grid-auto-rows: auto;
+            width: 100%;
+            max-width: 320px;
+        }
+
+        .gallery-item {
+            height: auto;
+        }
+
+        .gallery-item.tall,
+        .gallery-item.short {
+            grid-row: auto;
+        }
+    }
+
+    @media (max-width: 767px) {
+    .page-account__inner .register-form-container .description{
+      text-align: center;
+    }
+  }
+</style>

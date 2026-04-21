@@ -1,0 +1,67 @@
+/*=============== SECTION OURTEAM ==============*/
+.wpbingo-section--ourteam .wpbingo-title {
+  margin-bottom: 54px;
+  text-align: center;
+}
+.wpbingo-section--ourteam .wpbingo-title .wpbingo-title__heading{
+  font-size: 24px;
+  color: var(--gray-dark);
+  font-weight: var(--heading-font-weight-bold);
+}
+.wpbingo-section--ourteam .ourteam-card:hover .social-icons {
+  opacity: 1;
+  visibility: visible;
+  -webkit-transform: translateX(0);
+  transform: translateX(0);
+}
+.wpbingo-section--ourteam .info {
+  text-align: center;
+  margin-top: 24px;
+}
+.wpbingo-section--ourteam .ourteam-card__name {
+  color: var(--gray-dark);
+  font-size: calc(var(--font-size-base) + 2px);
+  font-weight: var(--heading-font-weight-medium);
+}
+.wpbingo-section--ourteam .ourteam-card__job {
+  font-size: var(--font-size-base);
+}
+.wpbingo-section--ourteam .ourteam-card__avatar {
+  position: relative;
+  overflow: hidden;
+}
+.wpbingo-section--ourteam .ourteam-card__avatar img{
+  border-radius: 10px;
+}
+.wpbingo-section--ourteam .social-icons {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: rgba(0, 0, 0, .5);
+  padding: 3px 0 14px;
+  transform: translateX(-50%);
+  opacity: 0;
+  visibility: hidden;
+  transition: all .7s;
+  border-radius: 10px;
+  display: block;
+}
+.wpbingo-section--ourteam .social-icons li {
+  margin: 0 0 7px;
+  padding: 0 10px;
+}
+.wpbingo-section--ourteam .social-icons li:last-child{
+  margin: 0;
+}
+.wpbingo-section--ourteam .social-icons li a {
+  font-size: 18px;
+  display: block;
+  text-align: center;
+  border: 0;
+  color: var(--white);
+  fill: var(--white);
+}
+.wpbingo-section--ourteam .social-icons li a:hover {
+  color: var(--white);
+  fill: var(--white);
+}

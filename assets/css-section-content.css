@@ -1,0 +1,16 @@
+.wpbingo-section--content .image-text__image {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+@media (max-width: 767px){
+    .wpbingo-section--content .image-text__image .content-left,
+    .wpbingo-section--content .image-text__image .content-right {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    .wpbingo-section--content .wpbingo-section__inner {
+        padding: 50px 0;
+    }
+}

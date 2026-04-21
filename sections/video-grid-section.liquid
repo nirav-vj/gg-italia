@@ -1,0 +1,102 @@
+<section class="video-grid-section">
+    <div class="video-grid" style="max-width: {{ section.settings.container_width }}; margin: 0 auto; gap: {{ section.settings.grid_gap }};">
+        {% for block in section.blocks %}
+            <div class="video-item">
+                {% if block.settings.video_url contains 'youtube.com/watch?v=' %}
+                    <!-- YouTube Normal Link -->
+                    <iframe
+                            src="https://www.youtube.com/embed/{{ block.settings.video_url | split: 'v=' | last | split: '&' | first }}"
+                            frameborder="0"
+                            allowfullscreen
+                    ></iframe>
+
+                {% elsif block.settings.video_url contains 'youtu.be' %}
+                    <!-- YouTube Short Link -->
+                    <iframe
+                            src="https://www.youtube.com/embed/{{ block.settings.video_url | split: '/' | last }}"
+                            frameborder="0"
+                            allowfullscreen
+                    ></iframe>
+
+                {% elsif block.settings.video_url contains 'vimeo' %}
+                    <!-- Vimeo Embed -->
+                    <iframe
+                            src="https://player.vimeo.com/video/{{ block.settings.video_url | split: '/' | last }}"
+                            frameborder="0"
+                            allowfullscreen
+                    ></iframe>
+
+                {% elsif block.settings.video_url contains '.mp4' %}
+                    <!-- MP4 Video -->
+                    <video controls>
+                        <source src="{{ block.settings.video_url }}" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                {% else %}
+                    <p>⚠️ Unsupported video type: {{ block.settings.video_url }}</p>
+                {% endif %}
+            </div>
+        {% endfor %}
+    </div>
+</section>
+
+{% schema %}
+{
+  "name": "Two Video Grid",
+  "settings": [
+    {
+      "type": "text",
+      "id": "container_width",
+      "label": "Container Width",
+      "default": "1200px"
+    },
+    {
+      "type": "text",
+      "id": "grid_gap",
+      "label": "Grid Gap",
+      "default": "20px"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "video",
+      "name": "Video",
+      "settings": [
+        {
+          "type": "text",
+          "id": "video_url",
+          "label": "Video URL",
+          "default": "https://www.youtube.com/watch?v=ScMzIvxBSi4",
+          "info": "Supports YouTube (normal & short), Vimeo, or direct MP4 link."
+        }
+      ]
+    }
+  ],
+  "max_blocks": 12,
+  "presets": [
+    {
+      "name": "Two Video Grid",
+      "category": "Media",
+      "blocks": [
+        { "type": "video" },
+        { "type": "video" },
+        { "type": "video" }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+.video-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+padding: 20px;
+}
+.video-item iframe,
+.video-item video {
+width: 100%;
+aspect-ratio: 16/9;
+border-radius: 8px;
+}
+{% endstylesheet %}

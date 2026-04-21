@@ -1,0 +1,289 @@
+{% style %}
+    .quote-form-section {
+    background: #f8f9fa;
+    }
+
+    .quote-form-section .form-control,
+    .quote-form-section .form-select {
+    border: 1px solid #35383A;
+    border-radius: 5px;
+    padding: 12px 15px;
+    font-size: 14px;
+    color: #495057;
+    height: 55px;
+    width: 100%;
+    }
+
+    .quote-form-section .col-md-6 { padding-right: 5px !important; padding-left: 5px !important; }
+    .quote-form-section .row { margin-right: -5px !important; margin-left: -5px !important; }
+
+    .quote-form-section .form-control:focus,
+    .quote-form-section .form-select:focus {
+    border-color: #000;
+    box-shadow: 0 0 0 0.2rem rgba(0, 0, 0, 0.1);
+    }
+
+    .quote-form-section .btn-submit {
+    background: transparent;
+    color: #000000;
+    font-size: 16px;
+    border: 2px solid #35383A;
+    padding: 10px 40px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-transform: none;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 30px;
+    }
+
+    .quote-form-section .btn-submit:hover {
+    color: #fff;
+    background: #333;
+    transform: translateY(-2px);
+    }
+
+    .quote-form-section .form-check-input {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    min-width: 20px;
+    height: 20px;
+    border: 1px solid #35383A;
+    border-radius: 4px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    position: relative;
+    }
+
+    .quote-form-section .form-check {
+    display: flex;
+    align-items: center;
+    }
+
+    .quote-form-section .form-check-input:checked {
+    background-color: #000;
+    border-color: #000;
+    }
+
+    .quote-form-section .form-check-input:checked::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 7px;
+    width: 5px;
+    height: 10px;
+    border: solid #fff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    }
+
+    .quote-form-section .form-check-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0,0,0,0.1);
+    }
+
+    .quote-form-section .form-check-label {
+    font-size: 16px;
+    color: #495057;
+    margin-left: 10px;
+    }
+
+    .quote-form-section h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000;
+    letter-spacing: 1px;
+    }
+
+    .quote-form-section p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #6c757d;
+    }
+
+
+    /* Vertical spacing */
+    .quote-form-section .row.g-3,
+    .quote-form-section .mb-3,
+    .quote-form-section .mt-2,
+    .quote-form-section .mt-3 {
+    margin-bottom: {{ section.settings.form_field_spacing }}px !important;
+    }
+
+    /* Horizontal spacing for horizontal layout */
+    .quote-form-section.horizontal .row.g-3 > .col-md-6 {
+    flex: 1 1 calc(50% - {{ section.settings.horizontal_spacing }}px);
+    margin-right: {{ section.settings.horizontal_spacing }}px;
+    }
+
+    .quote-form-section.horizontal .row.g-3 > .col-md-6:last-child {
+    margin-right: 0;
+    }
+    .quote-form-section.horizontal .row.g-3 > .col-md-6 {
+    flex: 1 1 calc(50% - {{ section.settings.horizontal_spacing }}px);
+    margin-right: {{ section.settings.horizontal_spacing }}px;
+    }
+
+    .quote-form-section.horizontal .row.g-3 > .col-md-6:last-child {
+    margin-right: 0;
+    }
+
+    @media (max-width: 767px) {
+    .quote-form-section .col-md-6.new-selected-input { margin-top: 10px !important }
+    .quote-form-section .col-md-6.new-selected-input-2 { margin-bottom: 10px !important }
+    }
+{% endstyle %}
+
+<section class="quote-form-section {% if section.settings.form_layout == 'horizontal' %}horizontal{% endif %}">
+    <div class="container py-5">
+        <div class="mx-auto" style="max-width: 750px;">
+            <h2 class="text-uppercase fw-bold mb-3">{{ section.settings.form_title }}</h2>
+            <p class="mb-4">{{ section.settings.form_description }}</p>
+
+            {% form 'contact', class: 'quote-form', id: 'quoteForm' %}
+                {% if form.posted_successfully? %}
+                    <div class="alert alert-success mb-4" role="alert">
+                        Thank you for your quote request! We'll get back to you soon.
+                    </div>
+                {% endif %}
+
+                {% if form.errors %}
+                    <div class="alert alert-danger mb-4" role="alert">
+                        Please correct the errors below and try again.
+                    </div>
+                {% endif %}
+
+                <div class="mb-3">
+                    <input type="text" name="contact[full_name]" class="form-control {% if form.errors contains 'full_name' %}is-invalid{% endif %}" placeholder="Full name *" required value="{% if form[full_name] %}{{ form[full_name] }}{% elsif customer %}{{ customer.name }}{% endif %}">
+                </div>
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <input type="text" name="contact[company]" class="form-control {% if form.errors contains 'company' %}is-invalid{% endif %}" placeholder="Company *" required value="{{ form[company] }}">
+                    </div>
+                    <div class="col-md-6 new-selected-input">
+                        <select name="contact[profile]" class="form-select {% if form.errors contains 'profile' %}is-invalid{% endif %}" required>
+                            <option value="">Profile *</option>
+                            <option value="interior_designer" {% if form[profile] == 'interior_designer' %}selected{% endif %}>Interior Designer</option>
+                            <option value="architect" {% if form[profile] == 'architect' %}selected{% endif %}>Architect</option>
+                            <option value="contractor" {% if form[profile] == 'contractor' %}selected{% endif %}>Contractor</option>
+                            <option value="private_client" {% if form[profile] == 'private_client' %}selected{% endif %}>Private Client</option>
+                            <option value="other" {% if form[profile] == 'other' %}selected{% endif %}>Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 new-selected-input-2">
+                        <select name="contact[country]" class="form-select {% if form.errors contains 'country' %}is-invalid{% endif %}" required>
+                            <option value="">Country *</option>
+                            <option value="us" {% if form[country] == 'us' %}selected{% endif %}>United States</option>
+                            <option value="uk" {% if form[country] == 'uk' %}selected{% endif %}>United Kingdom</option>
+                            <option value="ca" {% if form[country] == 'ca' %}selected{% endif %}>Canada</option>
+                            <option value="au" {% if form[country] == 'au' %}selected{% endif %}>Australia</option>
+                            <option value="other" {% if form[country] == 'other' %}selected{% endif %}>Other</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <input type="text" name="contact[state]" class="form-control {% if form.errors contains 'state' %}is-invalid{% endif %}" placeholder="Province / State *" required value="{{ form[state] }}">
+                    </div>
+                </div>
+
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 new-selected-input-2">
+                        <input type="text" name="contact[city]" class="form-control {% if form.errors contains 'city' %}is-invalid{% endif %}" placeholder="City *" required value="{{ form[city] }}">
+                    </div>
+                    <div class="col-md-6">
+                        <input type="tel" name="contact[phone]" class="form-control {% if form.errors contains 'phone' %}is-invalid{% endif %}" placeholder="Phone number *" required value="{% if form[phone] %}{{ form[phone] }}{% elsif customer %}{{ customer.phone }}{% endif %}">
+                    </div>
+                </div>
+
+                <div class="mt-3">
+                    <input type="email" name="contact[email]" class="form-control {% if form.errors contains 'email' %}is-invalid{% endif %}" placeholder="Email *" required value="{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}">
+                </div>
+
+                <div class="mt-3">
+                    <textarea name="contact[body]" class="new-form {% if form.errors contains 'body' %}is-invalid{% endif %}" cols="20" placeholder="Comments" style="width: 100%;height:150px; padding:12px; resize: none;border-radius: 5px">{{ form.body }}</textarea>
+                </div>
+
+                <div class="form-check mt-3">
+                    <input class="form-check-input {% if form.errors contains 'privacy' %}is-invalid{% endif %}" type="checkbox" name="contact[privacy_policy]" required id="privacyCheck" {% if form[privacy_policy] %}checked{% endif %}>
+                    <label class="form-check-label" for="privacyCheck">I have read and accept the privacy policy. *</label>
+                </div>
+
+                <div class="form-check mt-2">
+                    <input class="form-check-input" type="checkbox" name="contact[newsletter_subscribe]" id="newsletterCheck" {% if form[newsletter_subscribe] %}checked{% endif %}>
+                    <label class="form-check-label" for="newsletterCheck">I want to subscribe to the newsletter and stay up to date with the latest news and updates.</label>
+                </div>
+
+                <div class="text-center" style="margin-top: 48px;">
+                    <button type="submit" class="btn btn-submit">{{ section.settings.submit_button_text }}</button>
+                </div>
+            {% endform %}
+        </div>
+    </div>
+</section>
+
+{% schema %}
+{
+    "name": "Request a Quote Form",
+    "tag": "section",
+    "class": "quote-form-section",
+    "settings": [
+        {
+            "type": "text",
+            "id": "form_title",
+            "label": "Form Title",
+            "default": "LOOKING FOR A QUOTE?"
+        },
+        {
+            "type": "textarea",
+            "id": "form_description",
+            "label": "Form Description",
+            "default": "Whether you're furnishing a private home, hotel, or commercial space, our team will prepare a customised quote based on your requirements. Fill out the form, and we'll reach out to discuss the details and guide you through the best options for your project."
+        },
+        {
+            "type": "range",
+            "id": "form_field_spacing",
+            "label": "Field Spacing (px)",
+            "min": 0,
+            "max": 50,
+            "step": 2,
+            "default": 16
+        },
+        {
+            "type": "range",
+            "id": "horizontal_spacing",
+            "label": "Horizontal Spacing (px)",
+            "min": 0,
+            "max": 50,
+            "step": 2,
+            "default": 16
+        },
+        {
+            "type": "text",
+            "id": "submit_button_text",
+            "label": "Submit Button Text",
+            "default": "Submit form"
+        },
+        {
+            "type": "select",
+            "id": "form_layout",
+            "label": "Form Layout",
+            "options": [
+                { "value": "vertical", "label": "Vertical" },
+                { "value": "horizontal", "label": "Horizontal" }
+            ],
+            "default": "vertical"
+        }
+    ],
+    "presets": [
+        {
+            "name": "Request a Quote",
+            "category": "Contact"
+        }
+    ]
+}
+{% endschema %}

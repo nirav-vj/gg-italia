@@ -1,0 +1,763 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection_breadcrumb_QB3QFG": {
+      "type": "collection-breadcrumb",
+      "disabled": true,
+      "custom_css": [
+        ".wpbingo-breadcrumbs__title {font-weight: 900;}"
+      ],
+      "name": "Breadcrumb",
+      "settings": {
+        "enable": true,
+        "bgimage": true,
+        "image": "shopify://shop_images/modern-and-stylish-design.jpg",
+        "show_pagetitle": true,
+        "show_breadcrumb": false,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "center",
+        "enable_collection": true,
+        "categories_menu": "",
+        "style_collection": "style_1",
+        "navigation": true,
+        "infinite": true,
+        "columns": 4,
+        "column1440": 4,
+        "column1": 4,
+        "column2": 3,
+        "column3": 1,
+        "column4": 1
+      }
+    },
+    "slideshow_UJXjQP": {
+      "type": "slideshow",
+      "blocks": {
+        "image_GVydRE": {
+          "type": "image",
+          "settings": {
+            "title": "slider_1",
+            "image": "shopify://shop_images/Collections_Page_-_View_All_-_Header_Image.jpg",
+            "size_img": "cover",
+            "pos_img": "center_center",
+            "caption_width": "",
+            "vertical_align": "middle",
+            "horizontal_align": "center",
+            "align": "center",
+            "padding": "0% 0% 0% 0%",
+            "size_img_mobi": "cover",
+            "pos_img_mobi": "center_center",
+            "disable_absolute": true,
+            "vertical_align_mobi": "middle",
+            "horizontal_align_mobi": "left",
+            "align_mobi": "left",
+            "padding_mobi": "0% 0% 0% 0%"
+          }
+        },
+        "title_3LxxnU": {
+          "type": "title",
+          "disabled": true,
+          "settings": {
+            "slide_name": "slider_1",
+            "title": "Outdoor Collections",
+            "heading_tag": "h2",
+            "font": "Montserrat",
+            "color": "#ffffff",
+            "text_uppercase": true,
+            "font_size": 64,
+            "line_height": 25,
+            "letter_spacing": 10,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "effect": "leftright",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 30,
+            "line_height_mobi": 35,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "button_G9jbXk": {
+          "type": "button",
+          "settings": {
+            "slide_name": "",
+            "title": "",
+            "icon_title": "",
+            "font_icon": 14,
+            "pos_icon": 0,
+            "margin_icon": "0px 0px 0px 0px",
+            "button_link": "",
+            "border": false,
+            "border_radius": "0px 0px 0px 0px",
+            "border_width": 0,
+            "color": "#000000",
+            "background": "#ffffff",
+            "border_color": "#ffffff",
+            "color_hover": "#ffffff",
+            "background_hover": "#ed5d43",
+            "border_color_hover": "#ffffff",
+            "font_size": 15,
+            "line_height": 45,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "0px 0px 0px 0px",
+            "padding": "0px 0px 0px 0px",
+            "effect": "leftright",
+            "font_size_mobi": 15,
+            "line_height_mobi": 15,
+            "letter_spacing_mobi": 0,
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "border_mobi": false,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "color_mobi": "#000000",
+            "background_mobi": "#ffffff",
+            "border_color_mobi": "#ffffff",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#ed5d43",
+            "border_color_hover_mobi": "#ffffff",
+            "margin_mobi": "0px 0px 0px 0px",
+            "padding_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "image_GVydRE",
+        "title_3LxxnU",
+        "button_G9jbXk"
+      ],
+      "custom_css": [
+        ".wpbingo-slideshow__item {height: 100%;}"
+      ],
+      "name": "Slideshow",
+      "settings": {
+        "max_width": "",
+        "container_margin": "",
+        "fullwidth": true,
+        "navigation": true,
+        "navigation_bg_transparent": false,
+        "pagination": true,
+        "fade": true,
+        "autoplay": true,
+        "show_line_progress": false,
+        "caption_hide": true,
+        "autoplay_speed": "8000",
+        "min_height_slider": "",
+        "border_arrow": "0px 0px 0px 0px",
+        "border_radius_arrow": "0px 0px 0px 0px",
+        "bg_arrow": "#000000",
+        "border_color_arrow": "#000000",
+        "color_arrow": "#000000",
+        "bg_arrow_hover": "#000000",
+        "border_color_arrow_hover": "#000000",
+        "color_arrow_hover": "#000000",
+        "border_dots": "0px 0px 0px 0px",
+        "border_radius_dots": "0px 0px 0px 0px",
+        "bg_dots": "#000000",
+        "border_color_dots": "#000000",
+        "bg_dots_hover": "#000000",
+        "border_color_dots_hover": "#000000"
+      }
+    },
+    "main": {
+      "type": "collection-page",
+      "disabled": true,
+      "settings": {
+        "st_categories_enable": true,
+        "st_categories_title": "Collection",
+        "st_categories_menu": "",
+        "st_show_count": true,
+        "st_enable_filtering": true,
+        "products_enbale": false,
+        "products_title": "Products",
+        "collection_handle": "amalfi",
+        "products_limit": "3",
+        "sidebar_banner_enable": false,
+        "link": "/",
+        "image": "shopify://shop_images/Teak-chair.jpg",
+        "categories_enable": false,
+        "categories_title": "Collection",
+        "categories_menu": "",
+        "show_count": true,
+        "layput_shop": "simple",
+        "page_item": 20,
+        "numproduct_enable": false
+      }
+    },
+    "all_product_filter_i6bQaL": {
+      "type": "all-product-filter",
+      "disabled": true,
+      "name": "Collection Filter",
+      "settings": {
+        "collections": [
+          "sienna",
+          "sienna-canasta",
+          "como",
+          "zen",
+          "tivoli",
+          "lenny",
+          "laurel",
+          "portside",
+          "karimun",
+          "bellavista",
+          "indah",
+          "amalfi",
+          "stella",
+          "baoli",
+          "moment",
+          "palazzio",
+          "maya",
+          "harp",
+          "momentum",
+          "kuci",
+          "kaoli",
+          "aussie",
+          "moon",
+          "rhea",
+          "ulu"
+        ],
+        "show_collection_name": false,
+        "show_empty_collection": true,
+        "show_heading": true,
+        "show_description": false,
+        "show_product_conter": true,
+        "apply_two_column_mobile": false,
+        "spacing": "10px | 10px",
+        "seo_description": "Dining chairs where aesthetics and modern design is combined with high quality and excellent comfort.",
+        "title_alignment": "center",
+        "description_alignment": "center",
+        "title_margin": "40px | 40px",
+        "description_margin": "10px | 30px",
+        "dropdown_alignment": "start",
+        "image_aspect_ratio": "1 / 1",
+        "stack_product_titles": true
+      }
+    },
+    "featured_title_WG3cWc": {
+      "type": "featured-title",
+      "blocks": {
+        "title_d8DeMP": {
+          "type": "title",
+          "settings": {
+            "title": "OUTDOOR COLLECTIONS",
+            "heading_tag": "h2",
+            "font": "Montserrat , sans-serif",
+            "color": "#36383a",
+            "font_size": 25,
+            "line_height": 25,
+            "letter_spacing": 2.4,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 20,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 10px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        },
+        "title_jfBHcQ": {
+          "type": "title",
+          "settings": {
+            "title": "Enhance your outdoor space with style, quality & comfort",
+            "heading_tag": "h2",
+            "font": "Montserrat, sans-serif",
+            "color": "#35383a",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "10px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#35383a",
+            "font_size_mobi": 14,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_d8DeMP",
+        "title_jfBHcQ"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "80px 0 40px | 80px 0 40px| 80px 0 40px | 40px 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "all_collections_Qak68X": {
+      "type": "all-collections",
+      "blocks": {
+        "collection_RBWnqy": {
+          "type": "collection",
+          "settings": {
+            "collection": "sienna",
+            "image": "shopify://shop_images/Collections_Page_-_Sienna_-_Header_Image_6ccc5903-3e76-465b-8d88-81da55ddb637.jpg"
+          }
+        },
+        "collection_pWnNWP": {
+          "type": "collection",
+          "settings": {
+            "collection": "sienna-canasta",
+            "image": "shopify://shop_images/Collections_Page_-_Sienna_Canasta_-_Header_Image_2ae0cd71-7588-4ccd-9b22-6bd1f7c30cbe.jpg"
+          }
+        },
+        "collection_8Yx8yc": {
+          "type": "collection",
+          "settings": {
+            "collection": "como",
+            "image": "shopify://shop_images/Collections_Page_-_Como_-_Header_Image_1.png"
+          }
+        },
+        "collection_c8pqzV": {
+          "type": "collection",
+          "settings": {
+            "collection": "zen",
+            "image": "shopify://shop_images/Collections_Page_-_Zen_-_Header_Image_1.png"
+          }
+        },
+        "collection_bHkQpg": {
+          "type": "collection",
+          "settings": {
+            "collection": "tivoli",
+            "image": "shopify://shop_images/Collections_Page_-_Tivoli_-_Header_Image.jpg"
+          }
+        },
+        "collection_nJq7Pj": {
+          "type": "collection",
+          "settings": {
+            "collection": "lenny",
+            "image": "shopify://shop_images/Collections_Page_-_Lenny_-_Header_Image_1e61ecfe-6475-499e-87ec-926a2976cd04.jpg"
+          }
+        },
+        "collection_RKeBKb": {
+          "type": "collection",
+          "settings": {
+            "collection": "laurel",
+            "image": "shopify://shop_images/Collections_Page_-_Laurel_-_Header_Image_c053128b-901c-4a80-a0ad-f319b2d13b0c.jpg"
+          }
+        },
+        "collection_x6pfde": {
+          "type": "collection",
+          "settings": {
+            "collection": "portside",
+            "image": "shopify://shop_images/Collections_Page_-_Portside_-_Header_Image_58cc5551-8ed9-4330-ae4a-dd0f3c0f1699.jpg"
+          }
+        },
+        "collection_BFLHGh": {
+          "type": "collection",
+          "settings": {
+            "collection": "karimun",
+            "image": "shopify://shop_images/Collections_Page_-_Karimun_-_Header_Image.jpg"
+          }
+        },
+        "collection_Uhd9c9": {
+          "type": "collection",
+          "settings": {
+            "collection": "bellavista",
+            "image": "shopify://shop_images/Collections_Page_-_Bellavista_-_Header_Image_f739fe20-15db-4452-aaef-96daeeda8a3b.jpg"
+          }
+        },
+        "collection_ABYCRh": {
+          "type": "collection",
+          "settings": {
+            "collection": "indah",
+            "image": "shopify://shop_images/Collections_Page_-_Indah_-_Header_Image_8788b93e-5a1f-44b5-aba1-2db1d5fb4be5.jpg"
+          }
+        },
+        "collection_qUqMEM": {
+          "type": "collection",
+          "settings": {
+            "collection": "amalfi",
+            "image": "shopify://shop_images/Collections_Page_-_Amalfi_-_Header_Image_2.png"
+          }
+        },
+        "collection_qpkUEY": {
+          "type": "collection",
+          "settings": {
+            "collection": "stella",
+            "image": "shopify://shop_images/Collections_Page_-_Stella_-_Header_Image_1.jpg"
+          }
+        },
+        "collection_rfA8YJ": {
+          "type": "collection",
+          "settings": {
+            "collection": "baoli",
+            "image": "shopify://shop_images/Collections_Page_-_Baoli_-_Header_Image_283415f8-85c9-4e00-8e73-d42021a881ea.jpg"
+          }
+        },
+        "collection_XBEt4q": {
+          "type": "collection",
+          "settings": {
+            "collection": "momentum",
+            "image": "shopify://shop_images/Collections_Page_-_Momentum_-_Header_Image_1.png"
+          }
+        },
+        "collection_t9xCWG": {
+          "type": "collection",
+          "settings": {
+            "collection": "moment",
+            "image": "shopify://shop_images/Collections_Page_-_Moment_-_Header_Image_ad0bc870-05ee-482c-b37c-85e5b055f6a5.jpg"
+          }
+        },
+        "collection_rmEmyG": {
+          "type": "collection",
+          "settings": {
+            "collection": "palazzio",
+            "image": "shopify://shop_images/Collections_Page_-_Palazzio_-_Header_Image.jpg"
+          }
+        },
+        "collection_YR3RLW": {
+          "type": "collection",
+          "settings": {
+            "collection": "maya",
+            "image": "shopify://shop_images/Collections_Page_-_Maya_-_Header_Image_1.png"
+          }
+        },
+        "collection_cBbDJg": {
+          "type": "collection",
+          "settings": {
+            "collection": "harp",
+            "image": "shopify://shop_images/Collections_Page_-_Harp_-_Header_Image_1.png"
+          }
+        },
+        "collection_hgAcqQ": {
+          "type": "collection",
+          "settings": {
+            "collection": "aussie",
+            "image": "shopify://shop_images/Collections_Page_-_Aussie_-_Header_Image.jpg"
+          }
+        },
+        "collection_RQdUTk": {
+          "type": "collection",
+          "settings": {
+            "collection": "moon",
+            "image": "shopify://shop_images/Collections_Page_-_Moon_-_Header_Image_1.png"
+          }
+        },
+        "collection_az3rLM": {
+          "type": "collection",
+          "settings": {
+            "collection": "kaoli",
+            "image": "shopify://shop_images/Collections_Page_-_Kaoli_-_Header_Image_1.png"
+          }
+        },
+        "collection_YcUpkA": {
+          "type": "collection",
+          "settings": {
+            "collection": "kuci",
+            "image": "shopify://shop_images/Collections_Page_-_Kuci_-_Header_Image_1.png"
+          }
+        },
+        "collection_4QWzke": {
+          "type": "collection",
+          "settings": {
+            "collection": "rhea",
+            "image": "shopify://shop_images/Product_Info_Page_-_Rhea_-_Carousel_Image_1_1_1.png"
+          }
+        }
+      },
+      "block_order": [
+        "collection_RBWnqy",
+        "collection_pWnNWP",
+        "collection_8Yx8yc",
+        "collection_c8pqzV",
+        "collection_bHkQpg",
+        "collection_nJq7Pj",
+        "collection_RKeBKb",
+        "collection_x6pfde",
+        "collection_BFLHGh",
+        "collection_Uhd9c9",
+        "collection_ABYCRh",
+        "collection_qUqMEM",
+        "collection_qpkUEY",
+        "collection_rfA8YJ",
+        "collection_XBEt4q",
+        "collection_t9xCWG",
+        "collection_rmEmyG",
+        "collection_YR3RLW",
+        "collection_cBbDJg",
+        "collection_hgAcqQ",
+        "collection_RQdUTk",
+        "collection_az3rLM",
+        "collection_YcUpkA",
+        "collection_4QWzke"
+      ],
+      "name": "All Collection",
+      "settings": {
+        "desktop_columns": 3,
+        "tablet_columns": 2,
+        "mobile_columns": 1,
+        "card_image_bg": "#ffffff",
+        "container_margin": "50px 0",
+        "image_aspect_ratio": "3 / 2",
+        "stack_titles": true
+      }
+    },
+    "featured_image_with_text_NB8gEP": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_WwBcpr": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#cfbc7b",
+            "bg_radius": "10px 0 0 10px",
+            "bg_radius_mobile": "20px",
+            "container_bg_radius": "10px",
+            "container_bg_radius_mobile": "20px",
+            "color_title": "#35383a",
+            "font_size_title": 32,
+            "line_height_title": 40,
+            "letter_spacing_title": 4,
+            "font_weight_title": "700",
+            "margin_title": "0 0 0 50px",
+            "color_desc": "#35383a",
+            "font_size_desc": 16,
+            "line_height_desc": 28,
+            "margin_desc": "48px 0 48px 50px",
+            "margin_desc_laptop": "15px 0",
+            "border": true,
+            "border_width": 2,
+            "bg_button": "#ffffff",
+            "color_button": "#000000",
+            "border_color_button": "#35383a",
+            "bg_hover_button": "#000000",
+            "color_hover_button": "#ffffff",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "50px",
+            "font_size_button": 16,
+            "line_height_button": 25,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "12px 65px",
+            "border_2": false,
+            "border_width_2": 2,
+            "bg_button_2": "#000000",
+            "color_button_2": "#ffffff",
+            "border_color_button_2": "#000000",
+            "bg_hover_button_2": "#ffffff",
+            "color_hover_button_2": "#000000",
+            "border_color_hover_button_2": "#000000",
+            "border_radius_2": "50px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 25,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "12px 65px",
+            "font_size_title_mobi": 16,
+            "line_height_title_mobi": 22,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 20,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "50px",
+            "border_width_mobi": 2,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "7px 20px",
+            "border_radius_2_mobi": "50px",
+            "border_width_2_mobi": 2,
+            "font_size_button_2_mobi": 16,
+            "line_height_button_2_mobi": 22,
+            "padding_button_2_mobi": "7px 20px"
+          }
+        }
+      },
+      "block_order": [
+        "css_WwBcpr"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".wpbingo-section--image-text .wpbingo-section__inner {background: #f9f9f9;}",
+        "@media (max-width: 768px) {.title-banner, .wpbingo-section--image-text p, .button_container {text-align: center; }}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "center",
+        "image_position": "left",
+        "padding": "",
+        "margin": "80px 0 0 0",
+        "font_family": "",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "DOWNLOAD OUR  CATALOGUE",
+        "heading_tag": "h2",
+        "desc": "<p>Explore our catalogue by signing in or registering a new account.</p>",
+        "content_font_weight": "300",
+        "button_margin": "0 0 0 50px",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "SIGN IN",
+        "button_link": "https://gg-italia.myshopify.com/account/login",
+        "enable_video": false,
+        "image": "shopify://shop_images/front-banner2.png",
+        "button_2_check": true,
+        "button_2": "REGISTER",
+        "button_2_link": "https://gg-italia.myshopify.com/account/register",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": true,
+        "download_catalogue_label": "DOWNLOAD CATALOGUE",
+        "download_catalogue_link": "shopify://pages/catalogue",
+        "download_catalogue_desc": "<p>Explore our catalogue by clicking the download button below.</p>",
+        "download_catalogue_fullwidth": false
+      }
+    },
+    "featured_image_with_text_pVxeVV": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_rNBmr8": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#cfbc7b",
+            "bg_radius": "10px 0 0 10px",
+            "bg_radius_mobile": "10px 10px 0 0",
+            "container_bg_radius": "10px",
+            "container_bg_radius_mobile": "10px 10px 0 0",
+            "color_title": "#35383a",
+            "font_size_title": 25,
+            "line_height_title": 40,
+            "letter_spacing_title": 4,
+            "font_weight_title": "700",
+            "margin_title": "0 0 0 50px",
+            "color_desc": "#35383a",
+            "font_size_desc": 16,
+            "line_height_desc": 28,
+            "margin_desc": "48px 0 48px 50px",
+            "margin_desc_laptop": "15px 0",
+            "border": true,
+            "border_width": 2,
+            "bg_button": "#35383a",
+            "color_button": "#ffffff",
+            "border_color_button": "#35383a",
+            "bg_hover_button": "#ffffff",
+            "color_hover_button": "#35383a",
+            "border_color_hover_button": "#35383a",
+            "border_radius": "50px",
+            "font_size_button": 16,
+            "line_height_button": 25,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "12px 65px",
+            "border_2": false,
+            "border_width_2": 2,
+            "bg_button_2": "#35383a",
+            "color_button_2": "#ffffff",
+            "border_color_button_2": "#35383a",
+            "bg_hover_button_2": "#ffffff",
+            "color_hover_button_2": "#35383a",
+            "border_color_hover_button_2": "#35383a",
+            "border_radius_2": "50px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 25,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "12px 65px",
+            "font_size_title_mobi": 20,
+            "line_height_title_mobi": 22,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 20,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "50px",
+            "border_width_mobi": 2,
+            "font_size_button_mobi": 14,
+            "line_height_button_mobi": 13,
+            "padding_button_mobi": "10px 20px",
+            "border_radius_2_mobi": "50px",
+            "border_width_2_mobi": 2,
+            "font_size_button_2_mobi": 14,
+            "line_height_button_2_mobi": 13,
+            "padding_button_2_mobi": "10px 20px"
+          }
+        }
+      },
+      "block_order": [
+        "css_rNBmr8"
+      ],
+      "custom_css": [
+        ".wpbingo-section--image-text .wpbingo-section__inner {background: #f9f9f9;}",
+        "@media (max-width: 768px) {.title-banner, .wpbingo-section--image-text p, .button_container {text-align: center; }}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "center",
+        "image_position": "left",
+        "padding": "",
+        "margin": "50px 0 0 0 | 50px 0 0 0 | 50px 0 0 0 | 20px 0 0 0",
+        "font_family": "",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "GET INSPIRED!",
+        "heading_tag": "h2",
+        "desc": "<p>Request our catalogue and explore our newest collections and designs.</p>",
+        "content_font_weight": "300",
+        "button_margin": "0 0 0 50px",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "REQUEST OUR CATALOGUE",
+        "button_link": "shopify://pages/catalogue",
+        "enable_video": false,
+        "image": "shopify://shop_images/front-banner2.png",
+        "button_2_check": false,
+        "button_2": "",
+        "button_2_link": "",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": false,
+        "download_catalogue_label": "",
+        "download_catalogue_link": "",
+        "download_catalogue_desc": "",
+        "download_catalogue_fullwidth": false
+      }
+    }
+  },
+  "order": [
+    "collection_breadcrumb_QB3QFG",
+    "slideshow_UJXjQP",
+    "main",
+    "all_product_filter_i6bQaL",
+    "featured_title_WG3cWc",
+    "all_collections_Qak68X",
+    "featured_image_with_text_NB8gEP",
+    "featured_image_with_text_pVxeVV"
+  ]
+}

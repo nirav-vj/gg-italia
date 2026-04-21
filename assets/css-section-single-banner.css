@@ -1,0 +1,46 @@
+/*================ SECTION BANNER ==========*/
+.wpbingo-section--single-banner .wpbingo-button a {
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+  transition: all 0.2s ease;
+}
+.wpbingo-section--single-banner .wpbingo-section__content {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	margin: 0 -15px;
+}
+.wpbingo-section--single-banner .wpbingo-section__content .section__content {
+	padding: 0 15px;
+	width: 41.7%;
+  display: flex;
+  justify-content: center;
+}
+.wpbingo-section--single-banner .wpbingo-section__content .content-image {
+	padding: 0 15px;
+	width: 58.3%;
+}
+.wpbingo-section--single-banner .wpbingo-section__content .content-image img{
+  border-radius: 20px;
+}
+@media (max-width: 1199px) {
+	.wpbingo-section--single-banner .wpbingo-section__content {
+    margin: 0 -7.5px;
+  }
+  .wpbingo-section--single-banner .wpbingo-section__content .section__content {
+    padding: 0 7.5px;
+  }
+  .wpbingo-section--single-banner .wpbingo-section__content .content-image {
+    padding: 0 7.5px;
+  }
+}
+@media (max-width: 767px) {
+  .wpbingo-section--single-banner .wpbingo-section__content .section__content {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+  .wpbingo-section--single-banner .wpbingo-section__content .content-image {
+    width: 100%;
+  }
+}

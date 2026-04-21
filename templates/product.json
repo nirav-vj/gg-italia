@@ -1,0 +1,977 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-template": {
+      "type": "product-template",
+      "blocks": {
+        "f8ae0d1a-50de-4376-8f6b-868c274e1ce2": {
+          "type": "title",
+          "settings": {
+            "product_title_margin": "0 0 0px",
+            "title_size": 32,
+            "title_color": "#35383a",
+            "stack_titles": true,
+            "title_transform": "uppercase"
+          }
+        },
+        "brand_text_DwtYLD": {
+          "type": "brand_text",
+          "settings": {
+            "brand_text_content": "by G&G Italia",
+            "brand_text_margin": "5px 0 30px",
+            "brand_text_size": 16,
+            "brand_text_color": "#35383a",
+            "brand_text_weight": "400"
+          }
+        },
+        "new_description_peWi7E": {
+          "type": "new_description",
+          "settings": {
+            "new_description_margin": "0 0 30px",
+            "new_description_size": 16,
+            "new_description_color": "#35383a",
+            "new_description_line_height": 25,
+            "description_limit": 350
+          }
+        },
+        "technical_information_cGm8hz": {
+          "type": "technical_information",
+          "settings": {
+            "technical_info_margin": "20px 0 0 0",
+            "technical_title": "Technical Information",
+            "title_color": "#35383a",
+            "title_size": 16,
+            "title_line_height": 36
+          }
+        },
+        "information_buttons_3PB8ar": {
+          "type": "information_buttons",
+          "settings": {
+            "button_1_text": "DOWNLOAD PRODUCT SHEET",
+            "button_1_link": "",
+            "button_1_text_color": "#36383a",
+            "button_1_bg_color": "#ffffff",
+            "button_1_border_color": "#000000",
+            "button_2_text": "",
+            "button_2_link": "",
+            "scroll_target_id": "product_material_tab_container",
+            "button_2_text_color": "#ffffff",
+            "button_2_bg_color": "#36383a",
+            "button_2_border_color": "#000000",
+            "button_padding": 10,
+            "button_border_radius": 36,
+            "button_font_weight": 600,
+            "buttons_gap": "10px",
+            "open_new_tab": true
+          }
+        },
+        "505a99c5-19bc-4c99-a9a8-61b58bd03a3c": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "a3c3adcb-cf66-4d15-9b30-4210264db1c0": {
+          "type": "price",
+          "disabled": true,
+          "settings": {
+            "product_price_margin": "15px 0 17px",
+            "price_size": 20,
+            "price_color": "#000000",
+            "price_color_sale": "#000000"
+          }
+        },
+        "7909a512-72ea-4c42-aed7-62d1fe355160": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {
+            "product_vendor_margin": ""
+          }
+        },
+        "a064944a-4bd2-4106-95e4-16c1de990486": {
+          "type": "border",
+          "disabled": true,
+          "settings": {
+            "border_color": "#e9e9e9",
+            "border_height": 1,
+            "border_space": "15px 0"
+          }
+        },
+        "2dc0c0a9-9b28-436c-b3c3-d2a50fcb2269": {
+          "type": "product_real_time",
+          "disabled": true,
+          "settings": {
+            "product_real_time_margin": "0 0 15px",
+            "product_real_time_count": "30-40",
+            "product_real_time_change": "5000",
+            "product_real_time_text": "people are viewing this right now",
+            "real_time_color": "#000000"
+          }
+        },
+        "8968ec05-64b2-407d-972c-fc0e22724280": {
+          "type": "product_count_sale",
+          "disabled": true,
+          "settings": {
+            "product_count_sale_margin": "0 0 20px",
+            "product_sale_count": "30-40",
+            "product_sale_time": "5-20",
+            "product_count_sale_text": "sold in last",
+            "product_count_sale_unit": "hours",
+            "count_sale_color": "#f11e1e"
+          }
+        },
+        "082a27dc-21c3-4f13-8119-690ae1b6666c": {
+          "type": "inventory",
+          "disabled": true,
+          "settings": {
+            "product_inventory_margin": "0 0 20px",
+            "inventory_size": 16,
+            "inventory_color": "#108043",
+            "inventory_outstock_color": "#e52828"
+          }
+        },
+        "short_description_Jc4VWj": {
+          "type": "short_description",
+          "disabled": true,
+          "settings": {
+            "description_margin": "0 0 20px",
+            "description_size": 14,
+            "description_color": "#646464"
+          }
+        },
+        "a0be298e-fc53-45b9-8f68-f924b91f5d58": {
+          "type": "countdowns",
+          "disabled": true,
+          "settings": {
+            "product_countdowns_margin": "",
+            "product_countdown_title": "Hurry up!Sale ends in :",
+            "product_countdown_day": "Days",
+            "product_countdown_hour": "Hours",
+            "product_countdown_min": "Mins",
+            "product_countdown_sec": "Secs"
+          }
+        },
+        "61dc1536-4060-4a7b-8978-6b15781156e7": {
+          "type": "form_atc",
+          "disabled": true,
+          "settings": {
+            "product_available_enable": true,
+            "product_selector": "color-checkbox",
+            "total_product_solid": 80,
+            "quantity_enabled": false,
+            "quantity_selector": "text",
+            "atc_button_color": "#000000",
+            "enable_payment_button": false,
+            "payment_button_color": "#000000",
+            "payment_text_color": "#ffffff",
+            "show_back_in_stock": true,
+            "back_in_stock_title": "Notify me when available",
+            "back_in_stock_title_form": "Back in stock alert",
+            "back_in_stock_content": "We will send you a notification as soon as this product is available again.",
+            "bis_color": "#ffffff",
+            "bis_text_color": "#000000",
+            "bis_hover_color": "#000000",
+            "bis_text_hover_color": "#ffffff"
+          }
+        },
+        "b46e544a-3024-4b16-a177-ad395195c8cb": {
+          "type": "ask-share",
+          "disabled": true,
+          "settings": {
+            "product_ask-share_margin": "0 0 15px",
+            "social_ask_a_question": true,
+            "ask_a_question_title": "Question",
+            "delivery_return": false,
+            "delivery_return_title": "Shipping info",
+            "delivery_return_heading": "Shipping info",
+            "delivery_return_content": "<p><b>Return Policy:</b> We will gladly accept returns for any reason within 30 days of receipt of delivery.</p>\n\n<p><b>Availability:</b> Ships anywhere in the United States</p>\n\n<p><b>Processing Time:</b> Allow 3-4 business days processing time for your order to ship.</p>",
+            "social_sharing_products": true,
+            "product_share_title": "Share"
+          }
+        },
+        "20c3a9e0-91de-4ae5-afdb-d78348eb3802": {
+          "type": "estimated_delivery",
+          "disabled": true,
+          "settings": {
+            "product_estimated_delivery_margin": "",
+            "estimated_delivery_title": "DELIVERY:",
+            "estimated_delivery_day": 5,
+            "estimated_delivery_day_preorder": 10
+          }
+        },
+        "0edcb572-7ba9-4350-b207-f666123c2642": {
+          "type": "buy_more",
+          "disabled": true,
+          "settings": {
+            "product_buy_more_margin": "",
+            "product_buy_more_color": "#f6f6f6",
+            "buy_more_title": "Buy More Save More!",
+            "buy_more_collection": "chair",
+            "buy_more_content": "5 item(s) get <span>10% OFF</span>\n<p>on each product</p>",
+            "buy_more_quatily": 5
+          }
+        },
+        "38e369aa-e4b4-48f8-b4a2-ec2268e6b30c": {
+          "type": "pick_up",
+          "disabled": true,
+          "settings": {
+            "product_pick_up_margin": ""
+          }
+        },
+        "a378b890-dfc9-4a91-9a2f-cd6520734e2d": {
+          "type": "buy_with",
+          "disabled": true,
+          "settings": {
+            "product_buy_with_margin": "",
+            "buy_it_with_title": "BUY IT WITH",
+            "buy_it_with_button": "VIEW PRODUCT"
+          }
+        },
+        "67aec254-2684-477e-aa65-3b8ecbd11df1": {
+          "type": "trust_barget",
+          "disabled": true,
+          "settings": {
+            "product_trust_barget_margin": "",
+            "trust_barget_bg": "#f6f6f6",
+            "trust_barget_title": ""
+          }
+        },
+        "eafb8b9a-9ab0-471f-a1bb-d5f3da8d1d8b": {
+          "type": "buy_together",
+          "disabled": true,
+          "settings": {
+            "product_buy_together_margin": "",
+            "buy_together_title": "Frequently Bought Together"
+          }
+        },
+        "add7c43b-dc39-42d7-a1f6-cd2dd708c569": {
+          "type": "policy",
+          "disabled": true,
+          "settings": {
+            "product_policy_margin": "0",
+            "border_policy_width": "1px 1px 0px 1px",
+            "border_policy_color": "#e9e9e9",
+            "padding_policy": "45px 20px 15px",
+            "type_image_policy": "svg",
+            "svg_policy": "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\" width=\"1em\" height=\"1em\" x=\"0\" y=\"0\" viewbox=\"0 0 48 48\" style=\"enable-background:new 0 0 512 512\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:svgjs=\"http://svgjs.com/svgjs\" xml:space=\"preserve\"><g><path d=\"m41.211 37.288a4.112 4.112 0 1 1 4.109-4.112 4.114 4.114 0 0 1 -4.109 4.112zm0-6.724a2.612 2.612 0 1 0 2.609 2.612 2.613 2.613 0 0 0 -2.609-2.612z\" data-original=\"#000000\"></path><path d=\"m19.542 37.288a4.112 4.112 0 1 1 4.108-4.112 4.115 4.115 0 0 1 -4.108 4.112zm0-6.724a2.612 2.612 0 1 0 2.608 2.612 2.614 2.614 0 0 0 -2.608-2.612z\" data-original=\"#000000\"></path><path d=\"m46.621 33.926h-2.051a.75.75 0 0 1 0-1.5h1.839v-3.977a3.16 3.16 0 0 0 -.4-1.536l-4.06-7.279a.4.4 0 0 0 -.349-.205h-5.533v13h1.786a.75.75 0 0 1 0 1.5h-2.536a.75.75 0 0 1 -.75-.75v-14.5a.75.75 0 0 1 .75-.75h6.283a1.9 1.9 0 0 1 1.66.974l4.059 7.28a4.662 4.662 0 0 1 .589 2.266v4.19a1.289 1.289 0 0 1 -1.287 1.287z\" data-original=\"#000000\"></path><path d=\"m16.183 33.926h-7.191a.75.75 0 0 1 -.75-.75v-5.768a.75.75 0 0 1 1.5 0v5.018h6.441a.75.75 0 0 1 0 1.5z\" data-original=\"#000000\"></path><path d=\"m8.992 24.747a.75.75 0 0 1 -.75-.75v-5.036a.75.75 0 0 1 1.5 0v5.039a.75.75 0 0 1 -.75.747z\" data-original=\"#000000\"></path><path d=\"m35.317 33.926h-12.417a.75.75 0 0 1 0-1.5h11.667v-19.621h-24.825v3.089a.75.75 0 0 1 -1.5 0v-3.227a1.364 1.364 0 0 1 1.363-1.362h25.1a1.364 1.364 0 0 1 1.362 1.362v20.509a.75.75 0 0 1 -.75.75z\" data-original=\"#000000\"></path><path d=\"m11.957 28.158h-9.519a.75.75 0 0 1 0-1.5h9.519a.75.75 0 0 1 0 1.5z\" data-original=\"#000000\"></path><path d=\"m19.542 24.747h-13.283a.75.75 0 0 1 0-1.5h13.283a.75.75 0 0 1 0 1.5z\" data-original=\"#000000\"></path><path d=\"m5.846 20.787h-5.187a.75.75 0 1 1 0-1.5h5.187a.75.75 0 0 1 0 1.5z\" data-original=\"#000000\"></path><path d=\"m14.163 16.644h-9.156a.75.75 0 1 1 0-1.5h9.156a.75.75 0 0 1 0 1.5z\" data-original=\"#000000\"></path></g></svg>",
+            "title_policy": "Free Shipping",
+            "desc_policy": "Free worldwide shipping and returns"
+          }
+        },
+        "554d9977-6c29-4fb9-ab1e-eba6b65027fa": {
+          "type": "policy",
+          "disabled": true,
+          "settings": {
+            "product_policy_margin": "",
+            "border_policy_width": "0px 1px 0px 1px",
+            "border_policy_color": "#e9e9e9",
+            "padding_policy": "20px",
+            "type_image_policy": "svg",
+            "svg_policy": "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\" width=\"1em\" height=\"1em\" x=\"0\" y=\"0\" viewbox=\"0 0 64 64\" style=\"enable-background:new 0 0 512 512\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:svgjs=\"http://svgjs.com/svgjs\" xml:space=\"preserve\"><g><g><path d=\"m53.66064 10.1084c-5.019-.291-10.707-3.60059-12.91943-5.00879a7.00106 7.00106 0 0 0 -3.77295-1.09961h-9.936a6.9585 6.9585 0 0 0 -3.75296 1.08594c-2.2153 1.41306-7.91114 4.73047-12.94043 5.02246a2.99793 2.99793 0 0 0 -2.81739 2.99414l.00052 19.18555a18.508 18.508 0 0 0 1.15134 6.52441 34.73215 34.73215 0 0 0 21.26074 20.835 6.2473 6.2473 0 0 0 4.13233 0 34.72748 34.72748 0 0 0 21.2583-20.83008 18.52552 18.52552 0 0 0 1.15329-6.53422l.00049-19.17675a3.00024 3.00024 0 0 0 -2.81785-2.99805zm.81736 22.1748c-.277 8.6248-7.10807 20.37314-21.07484 25.4778a4.24121 4.24121 0 0 1 -2.8055-.00021 32.75936 32.75936 0 0 1 -20.05176-19.65044 16.52092 16.52092 0 0 1 -1.0239-5.82226l-.00052-19.18555a.99648.99648 0 0 1 .9336-.998c5.30029-.30664 10.98388-3.47265 13.89941-5.333a4.96953 4.96953 0 0 1 2.67774-.77154h9.936a5.00726 5.00726 0 0 1 2.69824.78613c2.91211 1.8545 8.58789 5.01172 13.87842 5.31836a.99876.99876 0 0 1 .9336 1.002z\" data-original=\"#000000\"></path><path d=\"m32 16.12109a15.89664 15.89664 0 0 0 -15.87891 15.87891c.87194 21.06559 30.88909 21.05945 31.75785-.00012a15.89666 15.89666 0 0 0 -15.87894-15.87879zm0 29.75782a13.89435 13.89435 0 0 1 -13.87891-13.87891c.762-18.41231 26.9986-18.407 27.75784.0001a13.89436 13.89436 0 0 1 -13.87893 13.87881z\" data-original=\"#000000\"></path><path d=\"m34.94775 28.05273a1 1 0 0 0 2 0 4.95651 4.95651 0 0 0 -3.94775-4.84625v-1.95548a1 1 0 0 0 -2 0v1.9555a4.95843 4.95843 0 0 0 .00014 9.69153l-.00014 5.81102a2.94377 2.94377 0 0 1 -1.94775-2.76178 1.00019 1.00019 0 0 0 -2 .00006 4.95649 4.95649 0 0 0 3.94775 4.84619v1.95548a1 1 0 0 0 2 0v-1.9555a4.95843 4.95843 0 0 0 -.00014-9.69153l.00014-5.81097a2.94377 2.94377 0 0 1 1.94775 2.76173zm-5.8955 0a2.94377 2.94377 0 0 1 1.94775-2.76173v5.52259a2.9432 2.9432 0 0 1 -1.94775-2.76086zm5.8955 7.89454a2.94377 2.94377 0 0 1 -1.94775 2.76178v-5.52259a2.9432 2.9432 0 0 1 1.94775 2.76081z\" data-original=\"#000000\"></path></g></g></svg>",
+            "title_policy": "Secure Payment",
+            "desc_policy": "Payment information is processed  securely."
+          }
+        },
+        "8f085d18-e67b-4589-8a07-3fa828b9d2df": {
+          "type": "policy",
+          "disabled": true,
+          "settings": {
+            "product_policy_margin": "0 0 50px",
+            "border_policy_width": "0px 1px 1px 1px",
+            "border_policy_color": "#e9e9e9",
+            "padding_policy": "15px 20px 45px",
+            "type_image_policy": "svg",
+            "svg_policy": "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\" width=\"1em\" height=\"1em\" x=\"0\" y=\"0\" viewbox=\"0 0 560 560\" style=\"enable-background:new 0 0 512 512\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:svgjs=\"http://svgjs.com/svgjs\" xml:space=\"preserve\"><g><path d=\"m462.5-5.582031h-400c-34.511719.011719-62.484375 27.988281-62.5 62.5v233.371093c.015625 34.511719 27.988281 62.492188 62.5 62.5h400c34.511719-.007812 62.484375-27.988281 62.5-62.5v-233.371093c-.015625-34.511719-27.988281-62.488281-62.5-62.5zm-400 25h400c18.003906.046875 33.453125 12.824219 36.875 30.496093l-236.875 132.003907-236.875-132.003907c3.421875-17.671874 18.871094-30.449218 36.875-30.496093zm400 308.25h-400c-20.683594-.0625-37.441406-16.816407-37.5-37.5v-212l231.375 128.996093c1.875 1.03125 3.980469 1.59375 6.125 1.628907 2.152344.023437 4.265625-.539063 6.125-1.628907l231.375-128.996093v212c-.015625 20.703125-16.796875 37.480469-37.5 37.5zm0 0\" data-original=\"#000000\"></path></g></svg>",
+            "title_policy": "Contact Us",
+            "desc_policy": "Need to contact us ? Just send us an  e-mail at info@yourstore.com"
+          }
+        },
+        "product_tab_nTtpPW": {
+          "type": "product_tab",
+          "disabled": true,
+          "settings": {
+            "product_product_tab_margin": "",
+            "product_tab_selector": "description",
+            "tab_title": "Description",
+            "tab_content": "",
+            "tab_metafields": ""
+          }
+        },
+        "product_tab_W4iHzn": {
+          "type": "product_tab",
+          "disabled": true,
+          "settings": {
+            "product_product_tab_margin": "",
+            "product_tab_selector": "review",
+            "tab_title": "Review",
+            "tab_content": "",
+            "tab_metafields": ""
+          }
+        },
+        "product_tab_7qxi8q": {
+          "type": "product_tab",
+          "disabled": true,
+          "settings": {
+            "product_product_tab_margin": "",
+            "product_tab_selector": "custom",
+            "tab_title": "Shipping",
+            "tab_content": "<p>For orders placed before 7am AEDT, we endeavour to process the same business day. Orders placed after 11am AEDT will be processed the next business day.</p>\n<p>During sale events and new collection launches, there may be a slighly longer processing time.</p>\n<p>All Auguste orders are hand-picked and packed with love from Byron Bay, Australie.</p>",
+            "tab_metafields": ""
+          }
+        },
+        "product_tab_mtNURN": {
+          "type": "product_tab",
+          "disabled": true,
+          "settings": {
+            "product_product_tab_margin": "",
+            "product_tab_selector": "custom",
+            "tab_title": "Return",
+            "tab_content": "<p>You can choose between a refund or a credit note on full priced items.</p>\n<ul>\n<li>Item(s) must be returned in their original condition and packaging: unworn, unwashed and with all tags attached.</li>\n<li>Earrings cannot be returned due to health and safety reasons.</li>\n<li>Return shipping methods and associated costs are the responsibility of the customer.</li>\n<li>Sale items can not be refunded for change of mind.</li>\n</ul>",
+            "tab_metafields": ""
+          }
+        }
+      },
+      "block_order": [
+        "f8ae0d1a-50de-4376-8f6b-868c274e1ce2",
+        "brand_text_DwtYLD",
+        "new_description_peWi7E",
+        "technical_information_cGm8hz",
+        "information_buttons_3PB8ar",
+        "505a99c5-19bc-4c99-a9a8-61b58bd03a3c",
+        "a3c3adcb-cf66-4d15-9b30-4210264db1c0",
+        "7909a512-72ea-4c42-aed7-62d1fe355160",
+        "a064944a-4bd2-4106-95e4-16c1de990486",
+        "2dc0c0a9-9b28-436c-b3c3-d2a50fcb2269",
+        "8968ec05-64b2-407d-972c-fc0e22724280",
+        "082a27dc-21c3-4f13-8119-690ae1b6666c",
+        "short_description_Jc4VWj",
+        "a0be298e-fc53-45b9-8f68-f924b91f5d58",
+        "61dc1536-4060-4a7b-8978-6b15781156e7",
+        "b46e544a-3024-4b16-a177-ad395195c8cb",
+        "20c3a9e0-91de-4ae5-afdb-d78348eb3802",
+        "0edcb572-7ba9-4350-b207-f666123c2642",
+        "38e369aa-e4b4-48f8-b4a2-ec2268e6b30c",
+        "a378b890-dfc9-4a91-9a2f-cd6520734e2d",
+        "67aec254-2684-477e-aa65-3b8ecbd11df1",
+        "eafb8b9a-9ab0-471f-a1bb-d5f3da8d1d8b",
+        "add7c43b-dc39-42d7-a1f6-cd2dd708c569",
+        "554d9977-6c29-4fb9-ab1e-eba6b65027fa",
+        "8f085d18-e67b-4589-8a07-3fa828b9d2df",
+        "product_tab_nTtpPW",
+        "product_tab_W4iHzn",
+        "product_tab_7qxi8q",
+        "product_tab_mtNURN"
+      ],
+      "custom_css": [
+        ".mySwiper2 {background: transparent;}",
+        ".lookbook-card {height: 100%;}",
+        ".product-single .bwp-single-image {max-width: 770px;}",
+        "@media (max-width: 1270px) {.product-single .bwp-single-image {max-width: 590px; }}",
+        "@media (max-width: 770px) {.product-single .bwp-single-image {max-width: 100%; } .product-single__title, .product-tech-info p {font-size: 20px !important; }}"
+      ],
+      "settings": {
+        "gallery_width": "700px",
+        "main_height": "380px",
+        "bg_section": "#ffffff",
+        "padding_section": "50px 0px 80px 0px",
+        "product_button_wishlist": false,
+        "product_button_compare": false,
+        "show_sticky_cart": false,
+        "media_layout": "thumbnails",
+        "position_thumbnails": "bottom",
+        "thumbnail_count": 5,
+        "enable_video_looping": false,
+        "show_sidebar": false,
+        "position_sidebar": "left",
+        "heading_sidebar": "Top rate products",
+        "collection_sidebar": "bathroom",
+        "collection_limit": 4
+      }
+    },
+    "17728678576fd90c2f": {
+      "type": "apps",
+      "blocks": {
+        "octilo_3d_product_configurator_3d_app_preview_hMPgL7": {
+          "type": "shopify://apps/octilo-3d-product-configurator/blocks/3d-app-preview/019ba69c-042d-7ba2-9b68-c255ee7e22e2",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "octilo_3d_product_configurator_3d_app_preview_hMPgL7"
+      ],
+      "settings": {}
+    },
+    "custom_slideshow_qqAcjf": {
+      "type": "custom-slideshow",
+      "blocks": {
+        "image_c69mBz": {
+          "type": "image",
+          "settings": {
+            "block_image": "shopify://shop_images/Product_Info_Page_-_Parasol_-_Carousel_Image_1.jpg"
+          }
+        },
+        "image_dMh9g3": {
+          "type": "image",
+          "settings": {
+            "block_image": "shopify://shop_images/Product_Info_Page_-_Parasol_-_Carousel_Image_2_b78962d4-5290-401d-8d1e-d2d6da4242ac.jpg"
+          }
+        },
+        "image_XE9Hx3": {
+          "type": "image",
+          "settings": {
+            "block_image": "shopify://shop_images/Product_Info_Page_-_Parasol_-_Carousel_Image_3.jpg"
+          }
+        },
+        "image_fCcFGj": {
+          "type": "image",
+          "settings": {
+            "block_image": "shopify://shop_images/Product_Info_Page_-_Parasol_-_Carousel_Image_4.jpg"
+          }
+        },
+        "image_h9GRFN": {
+          "type": "image",
+          "settings": {
+            "block_image": "shopify://shop_images/Product_Info_Page_-_Parasol_-_Carousel_Image_5.jpg"
+          }
+        },
+        "image_prYMmV": {
+          "type": "image",
+          "settings": {
+            "block_image": "shopify://shop_images/Product_Info_Page_-_Parasol_-_Carousel_Image_6.jpg"
+          }
+        },
+        "image_794iNF": {
+          "type": "image",
+          "settings": {
+            "block_image": "shopify://shop_images/Product_Info_Page_-_Parasol_-_Carousel_Image_7.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_c69mBz",
+        "image_dMh9g3",
+        "image_XE9Hx3",
+        "image_fCcFGj",
+        "image_h9GRFN",
+        "image_prYMmV",
+        "image_794iNF"
+      ],
+      "name": "Fullscreen Slideshow",
+      "settings": {
+        "background_color": "#f3f3f3",
+        "custom_class": "custom-slideshow",
+        "custom_max_width": "1200px",
+        "height_desktop": "675px",
+        "height_laptop_sm": "650px",
+        "height_laptop": "580px",
+        "height_tablet": "500px",
+        "height_mobile": "300px",
+        "progress_bar_line_width": "300px",
+        "custom_padding": "50px 0",
+        "container_margin": "0",
+        "show_arrows": true,
+        "show_pagination": false,
+        "show_progress_line": true,
+        "use_collection_images_on_products": true,
+        "use_collection_images_on_collection": false,
+        "progress_line_color": "#ffffff",
+        "autoplay_delay": 5000
+      }
+    },
+    "featured_background_image_yE3cR8": {
+      "type": "featured-background-image",
+      "blocks": {
+        "title_ezTLt7": {
+          "type": "title",
+          "settings": {
+            "title": "{{ product.title }}",
+            "color": "#ffffff",
+            "font_size": 50,
+            "line_height": 35,
+            "letter_spacing": 5,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 30,
+            "line_height_mobi": 35,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "left",
+            "horizontal_line": "5px | 2px | 0 | 0",
+            "is_horizontal_line": false
+          }
+        }
+      },
+      "block_order": [
+        "title_ezTLt7"
+      ],
+      "disabled": true,
+      "name": "Background Image",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "bg_color": "rgba(0,0,0,0)",
+        "padding": "300px 0",
+        "margin": "",
+        "bg_image": "shopify://shop_images/d19529df80bec9119d6459007db699ee64263ec7_1.jpg",
+        "width_bg": "full",
+        "border_radius": "0px 0px 0px 0px",
+        "padding_bg": "",
+        "background_fixed": false,
+        "background_size": "cover",
+        "background_pos": "center center",
+        "align_content": "center",
+        "show_overlay": true,
+        "overlay_color": "#000000",
+        "overlay_opacity": 4
+      }
+    },
+    "breadcrumb": {
+      "type": "product-breadcrumb",
+      "disabled": true,
+      "settings": {
+        "color_breadcrumb": "#000000",
+        "text_align": "left"
+      }
+    },
+    "featured_title_rr78kt": {
+      "type": "featured-title",
+      "blocks": {
+        "title_TGKKqq": {
+          "type": "title",
+          "settings": {
+            "title": "PRODUCT CONFIGURATION",
+            "heading_tag": "h2",
+            "font": "Montserrat , sans-serif",
+            "color": "#36383a",
+            "font_size": 30,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 20,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 20px 0px",
+            "align_mobi": "left",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_TGKKqq"
+      ],
+      "disabled": true,
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "50px 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "buy-together": {
+      "type": "buy-together",
+      "disabled": true,
+      "settings": {
+        "bundler_title": "Frequently Bought Together",
+        "bundler_margin": "60px 0 0"
+      }
+    },
+    "product-tab": {
+      "type": "product-information",
+      "blocks": {
+        "14602642-3bec-4b7c-ba2a-595627cccceb": {
+          "type": "tab_description",
+          "settings": {
+            "title_description": "Description"
+          }
+        },
+        "81d03f48-fab1-46ad-85e1-22a1c518009a": {
+          "type": "tab_review",
+          "settings": {
+            "title_review": "Review"
+          }
+        },
+        "35ba8ad6-8d45-4c06-818d-4fe29a1bdf75": {
+          "type": "tab_custom",
+          "settings": {
+            "title_custom": "Shipping",
+            "content_custom": "<p>For orders placed before 7am AEDT, we endeavour to process the same business day. Orders placed after 11am AEDT will be processed the next business day.</p>\n<p>During sale events and new collection launches, there may be a slighly longer processing time.</p>\n<p>All Auguste orders are hand-picked and packed with love from Byron Bay, Australie.</p>"
+          }
+        },
+        "1c519445-14ba-4b4f-a8df-6bf711832c78": {
+          "type": "tab_custom",
+          "settings": {
+            "title_custom": "Return",
+            "content_custom": "<p>You can choose between a refund or a credit note on full priced items.</p>\n<ul>\n<li>Item(s) must be returned in their original condition and packaging: unworn, unwashed and with all tags attached.</li>\n<li>Earrings cannot be returned due to health and safety reasons.</li>\n<li>Return shipping methods and associated costs are the responsibility of the customer.</li>\n<li>Sale items can not be refunded for change of mind.</li>\n</ul>"
+          }
+        }
+      },
+      "block_order": [
+        "14602642-3bec-4b7c-ba2a-595627cccceb",
+        "81d03f48-fab1-46ad-85e1-22a1c518009a",
+        "35ba8ad6-8d45-4c06-818d-4fe29a1bdf75",
+        "1c519445-14ba-4b4f-a8df-6bf711832c78"
+      ],
+      "disabled": true,
+      "settings": {
+        "margin": "50px 0 60px",
+        "tab_layout": "tab"
+      }
+    },
+    "product_material_tabs_888rJF": {
+      "type": "product-material-tabs",
+      "disabled": true,
+      "name": "Product Material Tabs",
+      "settings": {
+        "top_image": "shopify://shop_images/Lucid_Origin_ecofriendly_furniture_website_background_sustaina_3.jpg",
+        "top_image_margin": "45px 0 50px",
+        "button_1_link": "#"
+      }
+    },
+    "176312163424852295": {
+      "type": "apps",
+      "disabled": true,
+      "settings": {}
+    },
+    "featured_image_with_text_PF8wWg": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_7RWBCF": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#f9f9f9",
+            "bg_radius": "10px 0 0 10px",
+            "bg_radius_mobile": "10px 10px 0 0",
+            "container_bg_radius": "10px",
+            "container_bg_radius_mobile": "10px 10px 0 0",
+            "color_title": "#35383a",
+            "font_size_title": 25,
+            "line_height_title": 40,
+            "letter_spacing_title": 4,
+            "font_weight_title": "700",
+            "margin_title": "0 0 0 50px",
+            "color_desc": "#35383a",
+            "font_size_desc": 16,
+            "line_height_desc": 28,
+            "margin_desc": "48px 0 48px 50px",
+            "margin_desc_laptop": "15px 0",
+            "border": true,
+            "border_width": 2,
+            "bg_button": "#ffffff",
+            "color_button": "#000000",
+            "border_color_button": "#35383a",
+            "bg_hover_button": "#000000",
+            "color_hover_button": "#ffffff",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "50px",
+            "font_size_button": 16,
+            "line_height_button": 25,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "12px 65px",
+            "border_2": false,
+            "border_width_2": 2,
+            "bg_button_2": "#000000",
+            "color_button_2": "#ffffff",
+            "border_color_button_2": "#000000",
+            "bg_hover_button_2": "#ffffff",
+            "color_hover_button_2": "#000000",
+            "border_color_hover_button_2": "#000000",
+            "border_radius_2": "50px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 25,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "12px 65px",
+            "font_size_title_mobi": 20,
+            "line_height_title_mobi": 22,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 20,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "50px",
+            "border_width_mobi": 2,
+            "font_size_button_mobi": 15,
+            "line_height_button_mobi": 19,
+            "padding_button_mobi": "7px 15px",
+            "border_radius_2_mobi": "50px",
+            "border_width_2_mobi": 2,
+            "font_size_button_2_mobi": 16,
+            "line_height_button_2_mobi": 22,
+            "padding_button_2_mobi": "7px 20px"
+          }
+        }
+      },
+      "block_order": [
+        "css_7RWBCF"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1310px",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "center",
+        "image_position": "left",
+        "padding": "",
+        "margin": "50px 0 0 0",
+        "font_family": "'Montserrat', sans-serif",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "AVAILABLE FOR QUICK-SHIP",
+        "heading_tag": "h2",
+        "desc": "<p>This product is in stock and ready for quick delivery. Download our stock brochure to explore the available configurations and enjoy a smooth, hassle-free experience from start to finish.</p>",
+        "content_font_weight": "300",
+        "button_margin": "0 0 0 50px",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "DOWNLOAD OUR STOCK BROCHURE",
+        "button_link": "https://gg-italia.myshopify.com/account/login",
+        "enable_video": false,
+        "image": "shopify://shop_images/front-banner2.png",
+        "button_2_check": false,
+        "button_2": "",
+        "button_2_link": "https://gg-italia.myshopify.com/account/register",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": false,
+        "download_catalogue_label": "DOWNLOAD CATALOGUE",
+        "download_catalogue_link": "",
+        "download_catalogue_desc": "<p>Explore our catalogue by clicking the download button below.</p>",
+        "download_catalogue_fullwidth": false
+      }
+    },
+    "product_form_bWJFTr": {
+      "type": "product-form",
+      "disabled": true,
+      "name": "Request a Quote",
+      "settings": {
+        "form_title": "LOOKING FOR A QUOTE?",
+        "form_description": "Whether you're furnishing a private home, hotel, or commercial space, our team will prepare a customised quote based on your requirements. Fill out the form, and we'll reach out to discuss the details and guide you through the best options for your project.",
+        "form_field_spacing": 16,
+        "horizontal_spacing": 16,
+        "submit_button_text": "Submit form",
+        "form_layout": "vertical"
+      }
+    },
+    "custom_collection_3LJr9i": {
+      "type": "custom-collection",
+      "blocks": {
+        "collection_xwiT6Q": {
+          "type": "collection",
+          "settings": {
+            "collection": "zen",
+            "custom_title": "{{ product.title }}",
+            "subtitle": ""
+          }
+        },
+        "collection_Xreh7z": {
+          "type": "collection",
+          "settings": {
+            "collection": "zen",
+            "custom_title": "{{ product.title }}",
+            "subtitle": ""
+          }
+        },
+        "collection_VhU883": {
+          "type": "collection",
+          "settings": {
+            "collection": "zen",
+            "custom_title": "{{ product.title }}",
+            "subtitle": ""
+          }
+        },
+        "collection_jbqQnD": {
+          "type": "collection",
+          "settings": {
+            "collection": "zen",
+            "custom_title": "{{ product.title }}",
+            "subtitle": ""
+          }
+        },
+        "collection_QdtAKp": {
+          "type": "collection",
+          "settings": {
+            "collection": "zen",
+            "custom_title": "{{ product.title }}",
+            "subtitle": ""
+          }
+        },
+        "collection_wdtkXX": {
+          "type": "collection",
+          "settings": {
+            "collection": "zen",
+            "custom_title": "{{ product.title }}",
+            "subtitle": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_xwiT6Q",
+        "collection_Xreh7z",
+        "collection_VhU883",
+        "collection_jbqQnD",
+        "collection_QdtAKp",
+        "collection_wdtkXX"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".collection-item.simple-style .collection-image-wrapper img {border-radius: 10px;}"
+      ],
+      "name": "Collection Grid",
+      "settings": {
+        "heading": "COLLECTION",
+        "desktop_cols": 3,
+        "collection_name": true,
+        "laptop_cols": 3,
+        "tablet_cols": 2,
+        "mobile_cols": 1,
+        "enable_card_style": false
+      }
+    },
+    "1763121666a49687c6": {
+      "type": "apps",
+      "blocks": {
+        "surecust_forms_lock_custom_form_GYGaQU": {
+          "type": "shopify://apps/surecust-forms-lock/blocks/custom-form/11b1d95b-f9a2-49ad-9a53-3d6a172a070d",
+          "settings": {
+            "formid": "17624082935335",
+            "title": "LOOKING FOR A QUOTE?",
+            "subtitle": "Whether you're furnishing a private home, hotel, or commercial space, our team will prepare a customised quote based on your requirements. Fill out the form, and we'll reach out to discuss the details and guide you through the best options for your project.",
+            "selectproduct": "",
+            "fieldradius": 0,
+            "buttonback": "#000000",
+            "buttoncolor": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "surecust_forms_lock_custom_form_GYGaQU"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".onst-registration-form .onst-registration-form-container {padding: 0 !important; max-width: 950px !important;}"
+      ],
+      "settings": {}
+    },
+    "product_quote_gi3QMJ": {
+      "type": "product-quote",
+      "name": "Product Quote",
+      "settings": {
+        "title": "LOOKING FOR A QUOTE?",
+        "description": "Whether you're furnishing a private home, hotel, or commercial space, our team will prepare a customised quote based on your requirements. Fill out the form, and we'll reach out to discuss the details and guide you through the best options for your project.",
+        "country_options": "Afghanistan,Albania,Algeria,Andorra,Angola,Antigua and Barbuda,Argentina,Armenia,Australia,Austria,Azerbaijan,Bahamas,Bahrain,Bangladesh,Barbados,Belarus,Belgium,Belize,Benin,Bhutan,Bolivia,Bosnia and Herzegovina,Botswana,Brazil,Brunei,Bulgaria,Burkina Faso,Burundi,Cabo Verde,Cambodia,Cameroon,Canada,Central African Republic,Chad,Chile,China,Colombia,Comoros,Democratic Republic of the Congo,Republic of the Congo,Costa Rica,Croatia,Cuba,Cyprus,Czechia,Denmark,Djibouti,Dominica,Dominican Republic,Ecuador,Egypt,El Salvador,Equatorial Guinea,Eritrea,Estonia,Eswatini,Ethiopia,Fiji,Finland,France,Gabon,Gambia,Georgia,Germany,Ghana,Greece,Grenada,Guatemala,Guinea,Guinea-Bissau,Guyana,Haiti,Honduras,Hungary,Iceland,India,Indonesia,Iran,Iraq,Ireland,Israel,Italy,Jamaica,Japan,Jordan,Kazakhstan,Kenya,Kiribati,Kuwait,Kyrgyzstan,Laos,Latvia,Lebanon,Lesotho,Liberia,Libya,Liechtenstein,Lithuania,Luxembourg,Madagascar,Malawi,Malaysia,Maldives,Mali,Malta,Marshall Islands,Mauritania,Mauritius,Mexico,Micronesia,Moldova,Monaco,Mongolia,Montenegro,Morocco,Mozambique,Myanmar,Namibia,Nauru,Nepal,Netherlands,New Zealand,Nicaragua,Niger,Nigeria,North Korea,North Macedonia,Norway,Oman,Pakistan,Palau,Palestine,Panama,Papua New Guinea,Paraguay,Peru,Philippines,Poland,Portugal,Qatar,Romania,Russia,Rwanda,Saint Kitts and Nevis,Saint Lucia,Saint Vincent and the Grenadines,Samoa,San Marino,São Tomé and Príncipe,Saudi Arabia,Senegal,Serbia,Seychelles,Sierra Leone,Singapore,Slovakia,Slovenia,Solomon Islands,Somalia,South Africa,South Korea,South Sudan,Spain,Sri Lanka,Sudan,Suriname,Sweden,Switzerland,Syria,Taiwan,Tajikistan,Tanzania,Thailand,Timor-Leste,Togo,Tonga,Trinidad and Tobago,Tunisia,Turkey,Turkmenistan,Tuvalu,Uganda,Ukraine,United Arab Emirates,United Kingdom,United States,Uruguay,Uzbekistan,Vanuatu,Vatican City,Venezuela,Vietnam,Yemen,Zambia,Zimbabwe",
+        "industry_options": "Interior designer, Developer, Press, Architect, Store, Hotel Buyer, Private Home",
+        "webhook_1": "https://hook.eu2.make.com/84zz8rn7pheh7b8lq0tpi7bui41y959b",
+        "webhook_2": "https://hook.eu2.make.com/wa18s46fj7tyrpy8h3mx6rax9oba28hx"
+      }
+    },
+    "collection_grid_fALrUF": {
+      "type": "collection-grid",
+      "custom_css": [
+        ".cf-collection-section .container {max-width: 1310px;}",
+        "@media (max-width: 500px) {.cf-collection-section {padding: 0 0 50px 0; }}"
+      ],
+      "name": "Dynamic Collection Grid",
+      "settings": {
+        "title": "{{ product.metafields.custom.collection_name.value }} COLLECTION",
+        "apply_two_column_mobile": true,
+        "square_image": false,
+        "image_aspect_ratio": "3 / 2",
+        "stack_titles": true
+      }
+    },
+    "rich_text_6DVQjj": {
+      "type": "rich-text",
+      "custom_css": [
+        "section {background: #f9f9f9;}",
+        ".richtext-section {margin-bottom: -60px !important;}",
+        "@media (max-width: 768px) {.richtext-section h2, p {text-align: center !important; }}"
+      ],
+      "name": "Rich Text Only",
+      "settings": {
+        "container_width": "1310px",
+        "container_padding": "20px",
+        "use_collection_metafields": false,
+        "make_collection_name_capitialize_in_content": true,
+        "container_padding_mobile": "15px 10px",
+        "container_padding_tablet": "18px 15px",
+        "heading": "{{ product.metafields.custom.collection_name.value }} COLLECTION: OUTDOOR LIVING REDEFINED WITH G&G ITALIA",
+        "heading_tag": "h2",
+        "heading_font_weight": "700",
+        "heading_font_size": "25px",
+        "heading_line_height": "40px",
+        "heading_letter_spacing": "0px",
+        "heading_color": "#36383a",
+        "heading_padding": "41px 0 10px 0",
+        "heading_alignment": "left",
+        "heading_font_size_mobile": "25px",
+        "heading_font_size_tablet": "28px",
+        "heading_line_height_mobile": "1.3",
+        "heading_line_height_tablet": "1.25",
+        "heading_letter_spacing_mobile": "0px",
+        "heading_letter_spacing_tablet": "0px",
+        "heading_padding_mobile": "8px 0",
+        "heading_padding_tablet": "9px 0",
+        "heading_alignment_mobile": "left",
+        "heading_alignment_tablet": "center",
+        "content": "<p>Designed by G&G Italia, the {{ product.metafields.custom.collection_name.value }} Collection blends timeless elegance with modern outdoor living. With its sleek design, ergonomic comfort, and long-lasting materials, it creates refined spaces perfect for poolside lounging, garden gatherings, or serene patios.<br/><br/></p>",
+        "content_font_size": "16px",
+        "content_font_weight": "400",
+        "content_line_height": "36px",
+        "content_letter_spacing": "0px",
+        "content_color": "#35383a",
+        "content_alignment": "left",
+        "content_padding": "0 0 0px",
+        "content_font_size_mobile": "14px",
+        "content_font_size_tablet": "15px",
+        "content_line_height_mobile": "1.6",
+        "content_line_height_tablet": "1.55",
+        "content_letter_spacing_mobile": "0px",
+        "content_letter_spacing_tablet": "0px",
+        "content_alignment_mobile": "left",
+        "content_alignment_tablet": "left",
+        "content_padding_mobile": "8px 0",
+        "content_padding_tablet": "9px 0"
+      }
+    }
+  },
+  "order": [
+    "product-template",
+    "17728678576fd90c2f",
+    "custom_slideshow_qqAcjf",
+    "featured_background_image_yE3cR8",
+    "breadcrumb",
+    "featured_title_rr78kt",
+    "buy-together",
+    "product-tab",
+    "product_material_tabs_888rJF",
+    "176312163424852295",
+    "featured_image_with_text_PF8wWg",
+    "product_form_bWJFTr",
+    "custom_collection_3LJr9i",
+    "1763121666a49687c6",
+    "product_quote_gi3QMJ",
+    "collection_grid_fALrUF",
+    "rich_text_6DVQjj"
+  ]
+}

@@ -1,0 +1,47 @@
+/*============== SECTION NEWSLETTER =============*/
+
+.wpbingo-section--newsletter .newsletter-form__wrap {
+  display: flex;
+  border: 1px solid var(--gray-dark);
+  border-radius: 100px;
+  height: 62px;
+  padding: 12px;
+}
+.wpbingo-section--newsletter .newsletter-form__wrap input {
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  padding: 0 10px;
+  font-size: var(--font-size-base);
+  background: transparent;
+  height: auto;
+}
+.wpbingo-section--newsletter .newsletter-form__wrap input::placeholder {
+  color: var(--text-color);
+}
+.wpbingo-section--newsletter .newsletter-form__wrap .newsletter-form__submit {
+  border: 1px solid var(--gray-dark);
+  border-radius: 100px;
+  background: var(--theme-color);
+  font-size: var(--font-size-base);
+  text-transform: capitalize;
+  color: var(--white);
+  cursor: pointer;
+  padding: 0 25px;
+  text-wrap: nowrap;
+  margin-left: 10px;
+  font-weight: var(--heading-font-weight-bold);
+}
+.wpbingo-section--newsletter .newsletter-form__wrap .newsletter-form__submit:hover {
+  background-color: transparent;
+  color: var(--gray-dark);
+}
+@media (max-width: 1200px){
+  .wpbingo-section--newsletter .wpbingo-section__content {
+    flex-direction: column;
+  }
+  .wpbingo-section--newsletter .wpbingo-section__content .section__content{
+    flex-direction: column;
+    margin-bottom: 30px;
+  }
+}

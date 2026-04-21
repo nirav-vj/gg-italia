@@ -1,0 +1,407 @@
+{% comment %}
+    Section: Flexible Collections Grid
+{% endcomment %}
+
+<section class="new-collections-section-{{ section.id }}"
+ style="--desktop-cols: {{ section.settings.desktop_columns }};
+         --tablet-cols: {{ section.settings.tablet_columns }};
+         --mobile-cols: {{ section.settings.mobile_columns }};"
+>
+    <div class="container">
+        <div class="collections-grid">
+            {% for block in section.blocks %}
+                {% assign image = block.settings.image %}
+                {% assign image_2 = block.settings.image_2 %}
+                {% assign title = block.settings.title %}
+                {% assign bold_title = block.settings.bold_title %}
+                {% assign link = block.settings.link %}
+
+                <a href="{{ link | default: '#' }}" class="collection-card {% if image_2 != blank %}has-secondary-image{% endif %}">
+                    <div class="image-container">
+                        {% if image != blank %}
+                            <img src="{{ image | img_url: '800x' }}" alt="{{ title | escape }}" class="primary-image">
+                        {% endif %}
+                        {% if image_2 != blank %}
+                            <img src="{{ image_2 | img_url: '800x' }}" alt="{{ title | escape }}" class="secondary-image">
+                        {% endif %}
+                    </div>
+
+                    <div class="collection-container">
+                        {% if bold_title != blank %}
+                            <strong class="collection-bold-title">{{ bold_title }}</strong>
+                        {% endif %}
+
+                        {% if title != blank %}
+                            <div class="collection-title">{{ title }}</div>
+                        {% endif %}    
+                    </div> 
+                </a>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<style>
+    {% assign aspect_ratio_settings = section.settings.aspect_ratio | split: "|" %}
+    
+    {%- if aspect_ratio_settings[0] != blank -%}
+        .new-collections-section-{{ section.id }} .image-container {
+            aspect-ratio: {{ aspect_ratio_settings[0] }};
+        }
+    {%- endif -%}
+    
+    {%- if aspect_ratio_settings[1] != blank -%}
+        @media (max-width: 1200px) {
+            .new-collections-section-{{ section.id }} .image-container {
+                aspect-ratio: {{ aspect_ratio_settings[1] }};
+            }
+        }
+    {%- endif -%}
+    
+    {%- if aspect_ratio_settings[2] != blank -%}
+        @media (max-width: 991px) {
+            .new-collections-section-{{ section.id }} .image-container {
+                aspect-ratio: {{ aspect_ratio_settings[2] }};
+            }
+        }
+    {%- endif -%}
+    
+    {%- if aspect_ratio_settings[3] != blank -%}
+        @media (max-width: 767px) {
+            .new-collections-section-{{ section.id }} .image-container {
+                aspect-ratio: {{ aspect_ratio_settings[3] }};
+            }
+        }
+    {%- endif -%}
+
+    .new-collections-section-{{ section.id }} .collections-grid {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+    }
+
+    .new-collections-section-{{ section.id }} .collection-card {
+        display: block;
+        border-radius: 10px;
+        overflow: hidden;
+        background: transparent;
+        text-decoration: none;
+    }
+    .new-collections-section-{{ section.id }} .collection-container{
+        display: flex;
+        gap: 10px;
+    }
+    .new-collections-section-{{ section.id }} .image-container {
+        position: relative;
+        width: 100%;
+    }
+    .new-collections-section-{{ section.id }} .collection-card img {
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    will-change: opacity, transform;
+    backface-visibility: hidden;
+    pointer-events: none;
+}
+
+/* Scale ONLY the image on hover */
+.new-collections-section-{{ section.id }} .collection-card:hover .primary-image,
+.new-collections-section-{{ section.id }} .collection-card:hover .secondary-image {
+    transform: scale(1.08);
+}
+.new-collections-section-{{ section.id }} .image-container {
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+
+    .new-collections-section-{{ section.id }} .collection-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+        display: block;
+        background: {{ section.settings.card_image_bg }};
+    }
+
+    .new-collections-section-{{ section.id }} .secondary-image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        opacity: 0;
+        transition-delay: 0.05s;
+    }
+
+    /* Only apply hover effects if the card has a secondary image */
+    .new-collections-section-{{ section.id }} .collection-card.has-secondary-image:hover .secondary-image {
+        opacity: 1;
+    }
+
+    .new-collections-section-{{ section.id }} .collection-card.has-secondary-image:hover .primary-image {
+        opacity: 0;
+    }
+
+    .new-collections-section-{{ section.id }} .collection-title {
+        padding: 12px 0;
+        font-weight: 600;
+        font-size: 16px;
+        color: #848990;
+        text-transform: uppercase;
+        line-height:19px;
+
+    }
+        .new-collections-section-{{ section.id }} .collection-bold-title {
+        padding: 12px 0;
+        font-weight: 600;
+        font-size: 16px;
+        color: #000000;
+        line-height:19px;
+    }
+
+    {% if section.settings.text_overlay %}
+    .new-collections-section-{{ section.id }} .collection-card {
+        position: relative;
+    }
+    .new-collections-section-{{ section.id }} .collection-container{
+        position: absolute;
+        bottom: 10px;
+        left: 20px;
+    }
+    .new-collections-section-{{ section.id }} .collection-title{
+        Padding: 0 !important
+    }
+    {% endif %}
+
+    @media (min-width: 769px) {
+        .new-collections-section-{{ section.id }} .collection-card {
+            flex: 1 1 calc(100% / var(--desktop-cols) - 20px);
+            max-width: calc(100% / var(--desktop-cols) - 20px);
+        }
+    }
+
+    {% if section.settings.enable_figma_mobile %}
+    @media (max-width: 768px) {
+        .new-collections-section-{{ section.id }} .collections-grid {
+            gap: 15px !important;
+            justify-content: center !important;
+            padding: 0 10px;
+        }
+        .new-collections-section-{{ section.id }} .collection-card {
+            flex: 1 1 calc(50% - 8px) !important;
+            max-width: calc(50% - 8px) !important;
+            margin-bottom: 25px;
+            background: transparent !important;
+        }
+        .new-collections-section-{{ section.id }} .image-container {
+            background: #f1f2f3 !important;
+            border-radius: 10px !important;
+            aspect-ratio: 1 / 1 !important;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .new-collections-section-{{ section.id }} .image-container img {
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: cover !important;
+            background: transparent !important;
+            border-radius: 0 !important;
+        }
+        .new-collections-section-{{ section.id }} .collection-container {
+            position: static !important;
+            justify-content: flex-start !important;
+            padding-top: 12px !important;
+        }
+        .new-collections-section-{{ section.id }} .collection-title {
+            text-align: left !important;
+            padding: 0 !important;
+            font-size: 16px !important;
+            color: #35383a !important;
+            font-family: 'Montserrat', sans-serif !important;
+            text-transform: uppercase !important;
+            font-weight: 600 !important;
+            letter-spacing: normal !important;
+        }
+        .new-collections-section-{{ section.id }} .collection-bold-title {
+            display: none !important;
+        }
+    }
+    {% else %}
+    @media (max-width: 768px) {
+        .new-collections-section-{{ section.id }} .collection-card {
+            flex: 1 1 calc(100% / var(--tablet-cols) - 20px);
+            max-width: calc(100% / var(--tablet-cols) - 20px);
+        }
+            {% if section.settings.text_overlay %}
+                .new-collections-section-{{ section.id }} .collection-card {
+                    position: unset;
+                }
+                .new-collections-section-{{ section.id }} .collection-container{
+                    position: unset;
+                }
+                .new-collections-section-{{ section.id }} .collection-title{
+                    Padding: 20px !important
+                }
+            {% endif %}
+    }
+
+    @media (max-width: 500px) {
+        .new-collections-section-{{ section.id }} .collection-card {
+            flex: 1 1 calc(100% / var(--mobile-cols) - 20px);
+            max-width: calc(100% / var(--mobile-cols) - 20px);
+        }
+    {% if section.settings.shrink_card_in_mobile %}
+        .new-collections-section-{{ section.id }} .image-container {
+            aspect-ratio: 2 / 1;
+        }
+    {% endif %}
+    }
+    {% endif %}
+
+    @media (max-width: 700px) {
+        .new-collections-section-{{ section.id }} .image-container {
+            margin: auto;
+        }
+        .new-collections-section-{{ section.id }} .collection-container{
+            justify-content: center;
+        }
+        .new-collections-section-{{ section.id }} .collection-title,
+        .new-collections-section-{{ section.id }} .collection-bold-title{
+            font-size: 16px;
+        }
+    }
+
+    {% if section.settings.stack_titles %}
+    .new-collections-section-{{ section.id }} .collection-container {
+        flex-direction: column !important;
+        gap: 0px !important;
+        padding : 12px 0px !important;
+    }
+    .new-collections-section-{{ section.id }} .collection-title,
+    .new-collections-section-{{ section.id }} .collection-bold-title {
+        padding: 0 !important;
+    }
+    .new-collections-section-{{ section.id }} .collection-title {
+        text-transform: capitalize !important;
+    }
+    .new-collections-section-{{ section.id }} .collection-bold-title {
+        display: block !important;
+    }
+    {% endif %}
+</style>
+
+{% schema %}
+{
+    "name": "Flexible Collections Grid",
+    "settings": [
+        {
+            "type": "range",
+            "id": "desktop_columns",
+            "label": "Desktop Columns",
+            "min": 1,
+            "max": 12,
+            "step": 1,
+            "default": 3
+        },
+        {
+            "type": "range",
+            "id": "tablet_columns",
+            "label": "Tablet Columns",
+            "min": 1,
+            "max": 4,
+            "step": 1,
+            "default": 2
+        },
+        {
+            "type": "range",
+            "id": "mobile_columns",
+            "label": "Mobile Columns",
+            "min": 1,
+            "max": 4,
+            "step": 1,
+            "default": 1
+        },
+        {
+            "type": "text",
+            "id": "aspect_ratio",
+            "label": "Aspect Ratio",
+            "placeholder": "3/2 | 3/2 | 2/2 | 1/1",
+            "default": "3/2",
+            "info": "Screen: desktop | 1200px | 991px | 767px"
+        },
+        {
+            "type": "color",
+            "id": "card_image_bg",
+            "label": "Background color (Image)",
+            "default": "#ffffff"
+        },
+        {
+            "type": "checkbox",
+            "id": "shrink_card_in_mobile",
+            "label": "Shrink card in mobile",
+            "default": false
+        },
+        {
+            "type": "checkbox",
+            "id": "text_overlay",
+            "label": "Text overlay on image",
+            "default": false
+        },
+        {
+            "type": "checkbox",
+            "id": "enable_figma_mobile",
+            "label": "Enable Figma Layout (Mobile)",
+            "default": false,
+            "info": "Force 2 columns and centered titles below images on mobile."
+        },
+        {
+            "type": "checkbox",
+            "id": "stack_titles",
+            "label": "Stack Titles & Capitalize",
+            "default": false,
+            "info": "Puts the collection title on a second line and capitalizes it instead of uppercase."
+        }
+    ],
+    "blocks": [
+        {
+            "type": "card",
+            "name": "Card",
+            "settings": [
+                {
+                    "type": "image_picker",
+                    "id": "image",
+                    "label": "Card Image"
+                },
+                {
+                    "type": "image_picker",
+                    "id": "image_2",
+                    "label": "Card Image 2"
+                },
+                {
+                    "type": "text",
+                    "id": "bold_title",
+                    "label": "Card Bold Title",
+                },
+                {
+                    "type": "text",
+                    "id": "title",
+                    "label": "Card Title",
+                    "default": "Collection Title"
+                },
+                {
+                    "type": "url",
+                    "id": "link",
+                    "label": "Card Link"
+                }
+            ]
+        }
+    ],
+    "max_blocks": 12,
+    "presets": [
+        {
+            "name": "Flexible Collections Grid",
+            "category": "Custom Sections"
+        }
+    ]
+}
+{% endschema %}

@@ -1,0 +1,530 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "bgimage": true,
+        "image": "shopify://shop_images/Lucid_Origin_A_beautifully_styled_outdoor_furniture_setup_in_a_3.jpg",
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#ffffff",
+        "align_breadcrumb": "center"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "enable": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "slideshow_wDVmGW": {
+      "type": "slideshow",
+      "blocks": {
+        "image_g7F896": {
+          "type": "image",
+          "settings": {
+            "title": "slider_1",
+            "image": "shopify://shop_images/Lucid_Origin_A_beautifully_styled_outdoor_furniture_setup_in_a_2.jpg",
+            "size_img": "cover",
+            "pos_img": "center_center",
+            "caption_width": "",
+            "vertical_align": "middle",
+            "horizontal_align": "center",
+            "align": "center",
+            "padding": "0% 0% 0% 0%",
+            "size_img_mobi": "cover",
+            "pos_img_mobi": "center_center",
+            "disable_absolute": true,
+            "vertical_align_mobi": "middle",
+            "horizontal_align_mobi": "left",
+            "align_mobi": "left",
+            "padding_mobi": "0% 0% 0% 0%"
+          }
+        },
+        "title_JaqEYH": {
+          "type": "title",
+          "settings": {
+            "slide_name": "slider_1",
+            "title": "About G&G Italia",
+            "font": "Montserrat",
+            "color": "#ffffff",
+            "text_uppercase": true,
+            "font_size": 64,
+            "line_height": 25,
+            "letter_spacing": 10,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "effect": "leftright",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 30,
+            "line_height_mobi": 35,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "desc_EprWpn": {
+          "type": "desc",
+          "settings": {
+            "slide_name": "slider_1",
+            "title": "Redefining Luxury Outdoor Furniture with Italian Craftsmanship and Mediterranean Elegance",
+            "color": "#ffffff",
+            "font_size": 21,
+            "line_height": 70,
+            "letter_spacing": 0,
+            "font_weight": "300",
+            "margin": "20px 0px 0px 0px",
+            "effect": "leftright",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 30,
+            "line_height_mobi": 35,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "image_g7F896",
+        "title_JaqEYH",
+        "desc_EprWpn"
+      ],
+      "disabled": true,
+      "name": "Slideshow",
+      "settings": {
+        "max_width": "",
+        "container_margin": "",
+        "fullwidth": true,
+        "navigation": true,
+        "navigation_bg_transparent": false,
+        "pagination": true,
+        "fade": true,
+        "autoplay": true,
+        "show_line_progress": false,
+        "caption_hide": true,
+        "autoplay_speed": "8000",
+        "min_height_slider": "",
+        "border_arrow": "0px 0px 0px 0px",
+        "border_radius_arrow": "0px 0px 0px 0px",
+        "bg_arrow": "#000000",
+        "border_color_arrow": "#000000",
+        "color_arrow": "#000000",
+        "bg_arrow_hover": "#000000",
+        "border_color_arrow_hover": "#000000",
+        "color_arrow_hover": "#000000",
+        "border_dots": "0px 0px 0px 0px",
+        "border_radius_dots": "0px 0px 0px 0px",
+        "bg_dots": "#000000",
+        "border_color_dots": "#000000",
+        "bg_dots_hover": "#000000",
+        "border_color_dots_hover": "#000000"
+      }
+    },
+    "featured_title_QyyDGK": {
+      "type": "featured-title",
+      "blocks": {
+        "title_MtpPwE": {
+          "type": "title",
+          "settings": {
+            "title": "OUR STORY",
+            "font": "Montserrat , sans-serif",
+            "color": "#36383a",
+            "font_size": 24,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "700",
+            "margin": "0px 0px 10px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 24,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 10px 0px",
+            "align_mobi": "left",
+            "width_mobi": 100
+          }
+        },
+        "title_NaCGia": {
+          "type": "title",
+          "settings": {
+            "title": "Where Italian Craftsmanship Meets the Mediterranean Sun",
+            "font": "Montserrat, sans-serif",
+            "color": "#35383a",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#35383a",
+            "font_size_mobi": 14,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "left",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_MtpPwE",
+        "title_NaCGia"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "50px 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_image_with_text_FUUn3E": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_dR7FFA": {
+          "type": "css",
+          "settings": {
+            "bg_content": "rgba(0,0,0,0)",
+            "bg_radius": "20px",
+            "bg_radius_mobile": "20px",
+            "container_bg_radius": "20px",
+            "container_bg_radius_mobile": "20px",
+            "color_title": "#000000",
+            "font_size_title": 30,
+            "line_height_title": 33,
+            "letter_spacing_title": 0,
+            "font_weight_title": "700",
+            "margin_title": "0px 0px 30px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 26,
+            "margin_desc": "0px 0px 0px 0px",
+            "margin_desc_laptop": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "border_2": false,
+            "border_width_2": 0,
+            "bg_button_2": "",
+            "color_button_2": "#000000",
+            "border_color_button_2": "#dddddd",
+            "bg_hover_button_2": "",
+            "color_hover_button_2": "#000000",
+            "border_color_hover_button_2": "#dddddd",
+            "border_radius_2": "0px 0px 0px 0px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 22,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "0px 0px 0px 0px",
+            "font_size_title_mobi": 22,
+            "line_height_title_mobi": 30,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 30px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 17,
+            "line_height_desc_mobi": 28,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px",
+            "border_radius_2_mobi": "0px 0px 0px 0px",
+            "border_width_2_mobi": 0,
+            "font_size_button_2_mobi": 16,
+            "line_height_button_2_mobi": 22,
+            "padding_button_2_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_dR7FFA"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1240px",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "right",
+        "padding": "",
+        "margin": "20px 0 50px 0",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "",
+        "desc": "<p>Welcome to G&G Italia, a global leader in luxury outdoor furniture based in the heart of Marbella, Spain. Born from a passion for Italian artistry and the vibrant outdoor lifestyle of the Mediterranean, we design and manufacture exquisite pieces that transform gardens, terraces, and poolscapes into timeless experiences of comfort and elegance.</p><p>With offices in Mexico, the USA, and the Dominican Republic, we bring European sophistication and unparalleled quality to discerning clients, architects, and designers across the globe.</p>",
+        "content_font_weight": "300",
+        "button_margin": "0",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "",
+        "button_link": "",
+        "image": "shopify://shop_images/front-banner2.png",
+        "button_2_check": false,
+        "button_2": "Learn more",
+        "button_2_link": "",
+        "button_2_fullwidth": false
+      }
+    },
+    "philosophy_DMhJyN": {
+      "type": "philosophy",
+      "blocks": {
+        "pillar_gKBYmy": {
+          "type": "pillar",
+          "settings": {
+            "pillar_icon": "<svg version=\"1.1\" id=\"Layer_1\" xmlns=\"http://www.w3.org/2000/svg\" x=\"0px\" y=\"0px\" viewbox=\"0 0 30 30\" style=\"enable-background:new 0 0 390 390;\" width=\"30\" height=\"30\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xml:space=\"preserve\"><g><path d=\"M14.994 0C6.712 0.003 0 6.718 0 15c0 8.284 6.716 15 15 15h0.016c0.744 -0.001 1.292 -0.706 1.113 -1.428a8.838 8.838 0 0 1 -0.257 -2.138c0.003 -1.692 0.49 -3.276 1.329 -4.622l-2.316 -2.316c-1.092 -0.038 -2.113 -0.481 -2.889 -1.258 -0.444 -0.444 -1.083 -1.343 -1.503 -4.012 -0.211 -1.342 -0.268 -2.517 -0.27 -2.566l-0.063 -1.349 1.349 0.063c0.049 0.002 1.224 0.059 2.566 0.27 2.669 0.42 3.568 1.059 4.012 1.503 0.779 0.779 1.22 1.807 1.258 2.889l2.934 2.934a8.738 8.738 0 0 1 2.359 -0.338c1.265 -0.007 2.468 0.251 3.557 0.724 0.691 0.299 1.477 -0.131 1.601 -0.873a15.077 15.077 0 0 0 0.205 -2.511C29.984 6.725 23.24 -0.003 14.994 0M6.004 20.464a1.715 1.715 0 0 1 -0.645 0.125c-0.686 0 -1.335 -0.411 -1.607 -1.086 -0.356 -0.887 0.074 -1.895 0.962 -2.252 0.887 -0.356 1.895 0.075 2.251 0.962 0.356 0.887 -0.074 1.895 -0.961 2.251m1.21 -9.238c-0.3 0.615 -0.916 0.973 -1.557 0.973 -0.255 0 -0.513 -0.056 -0.757 -0.175 -0.859 -0.418 -1.217 -1.455 -0.798 -2.314h-0.001c0.419 -0.859 1.455 -1.216 2.315 -0.798 0.859 0.419 1.216 1.455 0.798 2.314m4.153 11.772c0.456 0 0.902 0.185 1.224 0.507 0.322 0.322 0.507 0.768 0.507 1.224 0 0.455 -0.185 0.902 -0.507 1.224a1.744 1.744 0 0 1 -1.224 0.506c-0.455 0 -0.902 -0.185 -1.224 -0.506 -0.322 -0.322 -0.507 -0.768 -0.507 -1.224 0 -0.456 0.185 -0.902 0.507 -1.224 0.322 -0.322 0.768 -0.507 1.224 -0.507m1.187 -16.301c-0.164 0.048 -0.328 0.072 -0.492 0.072 -0.747 0 -1.436 -0.488 -1.658 -1.241 -0.271 -0.917 0.252 -1.879 1.169 -2.15 0.917 -0.271 1.879 0.253 2.15 1.169 0.271 0.917 -0.252 1.879 -1.169 2.15m9.307 0.337c-0.327 0.533 -0.895 0.827 -1.478 0.827 -0.308 0 -0.621 -0.083 -0.902 -0.255 -0.815 -0.5 -1.071 -1.565 -0.572 -2.38 0.499 -0.815 1.565 -1.071 2.38 -0.572s1.071 1.565 0.572 2.38m4.559 7.214c-0.322 0.322 -0.768 0.507 -1.224 0.507s-0.902 -0.185 -1.224 -0.507c-0.322 -0.322 -0.507 -0.768 -0.507 -1.224 0 -0.455 0.185 -0.902 0.507 -1.224 0.322 -0.322 0.768 -0.507 1.224 -0.507s0.902 0.185 1.224 0.507c0.322 0.322 0.507 0.768 0.507 1.224 0 0.456 -0.185 0.902 -0.507 1.224\"></path><path d=\"M19.125 16.557a4.319 4.319 0 0 1 -1.039 1.681c-0.473 0.473 -1.051 0.828 -1.681 1.039L24.765 27.635c0.744 0.744 1.949 0.744 2.692 0l0.027 -0.027c0.744 -0.744 0.744 -1.949 0 -2.692z\"></path><path d=\"M17.216 13.016c-1.202 -1.202 -5.766 -1.414 -5.766 -1.414s0.212 4.564 1.414 5.766c0.687 0.687 1.618 0.981 2.514 0.882 0.671 -0.074 1.323 -0.368 1.837 -0.882s0.808 -1.166 0.882 -1.837c0.099 -0.896 -0.195 -1.827 -0.882 -2.514\"></path></g></svg>",
+            "pillar_title": "Italian Design Heritage",
+            "pillar_text": "Our collections embody the essence of Italian design—featuring minimalist lines, refined finishes, and impeccable attention to detail."
+          }
+        },
+        "pillar_mxDNKg": {
+          "type": "pillar",
+          "settings": {
+            "pillar_icon": "<svg width=\"30px\" height=\"30px\" viewbox=\"0 0 0.9 0.9\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"m0.45 0.75 -0.275 -0.343c-0.012 -0.016 -0.019 -0.023 -0.02 -0.033s0.002 -0.019 0.008 -0.038l0.028 -0.084c0.017 -0.05 0.025 -0.074 0.044 -0.088S0.281 0.15 0.333 0.15h0.234c0.052 0 0.078 0 0.098 0.014 0.02 0.014 0.028 0.039 0.044 0.088l0.028 0.084c0.006 0.019 0.009 0.028 0.008 0.038 -0.002 0.009 -0.008 0.017 -0.02 0.033zm0 0 0.131 -0.412M0.45 0.75 0.319 0.337m0.412 0.037 -0.15 -0.037m0 0L0.525 0.188m0.056 0.15h-0.263M0.375 0.188 0.319 0.337m0 0 -0.15 0.037\" stroke=\"#222222\" stroke-linecap=\"round\" stroke-width=\"0.0375\"></path></svg>",
+            "pillar_title": "Uncompromising Quality",
+            "pillar_text": "Skilled artisans meticulously produce each piece using premium, weather-resistant materials built to withstand sun, moisture, and time."
+          }
+        },
+        "pillar_9wB6rP": {
+          "type": "pillar",
+          "settings": {
+            "pillar_icon": "<svg width=\"30px\" height=\"30px\" viewbox=\"0 0 0.9 0.9\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><title>/svg/ic-leave</title>\n<desc>Created with Sketch.</desc><defs></defs><g id=\"Page-1\" stroke=\"none\" stroke-width=\"1\" fill=\"none\" fill-rule=\"evenodd\"><g id=\"ic-leave\" fill-rule=\"nonzero\" fill=\"#4A4A4A\"><path d=\"m0.47 0.511 0.048 -0.048a0.037 0.037 0 0 1 0.053 0.053l-0.102 0.102V0.701c0.092 -0.017 0.162 -0.096 0.162 -0.19 0 -0.107 -0.199 -0.345 -0.199 -0.345s-0.199 0.237 -0.199 0.345c0 0.095 0.07 0.173 0.162 0.19v-0.287a0.037 0.037 0 0 1 0.075 0zm0 0.274v0.042a0.037 0.037 0 0 1 -0.075 0v-0.042C0.257 0.767 0.15 0.652 0.15 0.511c0 -0.054 0.025 -0.115 0.069 -0.189q0.02 -0.034 0.045 -0.07a1.95 1.95 0 0 1 0.105 -0.139L0.432 0.037l0.063 0.076q0.003 0.003 0.009 0.011 0.011 0.013 0.024 0.03c0.024 0.031 0.049 0.064 0.072 0.098 0.017 0.024 0.032 0.048 0.045 0.07 0.044 0.074 0.069 0.135 0.069 0.189 0 0.141 -0.107 0.256 -0.245 0.274\" id=\"leave\"></path></g></g></svg>",
+            "pillar_title": "Responsible Luxury",
+            "pillar_text": "We embrace sustainable practices, from eco-conscious manufacturing to recyclable materials, ensuring our furniture honors the planet."
+          }
+        }
+      },
+      "block_order": [
+        "pillar_gKBYmy",
+        "pillar_mxDNKg",
+        "pillar_9wB6rP"
+      ],
+      "name": "Philosophy Section",
+      "settings": {
+        "section_title": "OUR PHILOSOPHY",
+        "section_subtitle": "The Art of Outdoor Living Built on Three Core Pillars",
+        "container_max_width": 1240,
+        "section_background_color": "#f9f9f9",
+        "section_padding_top": 60,
+        "section_padding_right": 0,
+        "section_padding_bottom": 60,
+        "section_padding_left": 0,
+        "section_padding_top_mobile": 60,
+        "section_padding_right_mobile": 15,
+        "section_padding_bottom_mobile": 60,
+        "section_padding_left_mobile": 15,
+        "font_family": "'Montserrat', sans-serif",
+        "heading_color": "#000000",
+        "heading_font_size": 24,
+        "heading_font_size_mobile": 24,
+        "heading_font_weight": "700",
+        "heading_margin_bottom": 10,
+        "heading_line_height": 1.2,
+        "heading_text_transform": "none",
+        "subtitle_color": "#000000",
+        "subtitle_font_size": 16,
+        "subtitle_font_size_mobile": 14,
+        "subtitle_font_weight": "400",
+        "subtitle_margin_bottom": 50,
+        "subtitle_line_height": 1.6,
+        "subtitle_text_transform": "none",
+        "pillars_gap": 30,
+        "card_width": 350,
+        "card_width_mobile": 320,
+        "card_background_color": "#ffffff",
+        "card_border_color": "rgba(0,0,0,0)",
+        "card_border_width": 0,
+        "card_border_radius": 12,
+        "card_box_shadow": "0 6px 18px rgba(0,0,0,0.08)",
+        "card_padding_top": 30,
+        "card_padding_right": 20,
+        "card_padding_bottom": 30,
+        "card_padding_left": 20,
+        "card_padding_top_mobile": 25,
+        "card_padding_right_mobile": 10,
+        "card_padding_bottom_mobile": 25,
+        "card_padding_left_mobile": 10,
+        "card_hover_lift": 10,
+        "card_hover_duration": 0.3,
+        "card_heading_color": "#000000",
+        "card_heading_font_size": 20,
+        "card_heading_font_size_mobile": 18,
+        "card_heading_font_weight": "600",
+        "card_heading_margin_bottom": 15,
+        "card_heading_line_height": 1.3,
+        "card_heading_text_transform": "none",
+        "card_text_color": "#4b4b4b",
+        "card_text_font_size": 15,
+        "card_text_font_size_mobile": 14,
+        "card_text_font_weight": "400",
+        "card_text_line_height": 1.6,
+        "card_text_text_transform": "none"
+      }
+    },
+    "why_choose_AaP6rb": {
+      "type": "why-choose",
+      "blocks": {
+        "feature_BNXMgc": {
+          "type": "feature",
+          "settings": {
+            "feature_title": "Timeless Italian Design",
+            "feature_description": "Elegant, sophisticated collections inspired by Italy's rich design heritage."
+          }
+        },
+        "feature_b9EbNj": {
+          "type": "feature",
+          "settings": {
+            "feature_title": "Bespoke Creations",
+            "feature_description": "Tailored designs and configurations to suit your unique space and style."
+          }
+        },
+        "feature_jfkMmy": {
+          "type": "feature",
+          "settings": {
+            "feature_title": "Sustainable Choice",
+            "feature_description": "A commitment to responsible manufacturing and product longevity."
+          }
+        },
+        "feature_cWVgJg": {
+          "type": "feature",
+          "settings": {
+            "feature_title": "Superior Materials",
+            "feature_description": "Crafted to resist corrosion, fading, and moisture for long-lasting appeal."
+          }
+        },
+        "feature_8QjYXb": {
+          "type": "feature",
+          "settings": {
+            "feature_title": "Global Presence",
+            "feature_description": "Personalized service from our bases in Spain, USA, Mexico, and the Caribbean."
+          }
+        },
+        "feature_credbD": {
+          "type": "feature",
+          "settings": {
+            "feature_title": "Handcrafted Excellence",
+            "feature_description": "Each piece meticulously crafted by skilled artisans with attention to detail."
+          }
+        }
+      },
+      "block_order": [
+        "feature_BNXMgc",
+        "feature_b9EbNj",
+        "feature_jfkMmy",
+        "feature_cWVgJg",
+        "feature_8QjYXb",
+        "feature_credbD"
+      ],
+      "name": "Why Choose Us Section",
+      "settings": {
+        "section_title": "WHY CHOOSE GG-ITALIA?",
+        "section_subtitle": "Experience the difference of true Italian craftsmanship",
+        "container_max_width": 1200,
+        "grid_max_width": 1200,
+        "columns_desktop": 2,
+        "columns_tablet": 2,
+        "grid_gap": 30,
+        "grid_gap_tablet": 20,
+        "grid_gap_mobile": 15,
+        "section_background_color": "#ffffff",
+        "section_padding_top": 80,
+        "section_padding_right": 0,
+        "section_padding_bottom": 80,
+        "section_padding_left": 0,
+        "section_padding_top_mobile": 60,
+        "section_padding_right_mobile": 10,
+        "section_padding_bottom_mobile": 60,
+        "section_padding_left_mobile": 10,
+        "heading_color": "#000000",
+        "heading_font_size": 24,
+        "heading_font_size_tablet": 24,
+        "heading_font_size_mobile": 24,
+        "heading_font_weight": "700",
+        "heading_margin_bottom": 10,
+        "heading_line_height": 1.2,
+        "heading_text_transform": "uppercase",
+        "subtitle_color": "#000000",
+        "subtitle_font_size": 18,
+        "subtitle_font_size_tablet": 16,
+        "subtitle_font_size_mobile": 16,
+        "subtitle_font_weight": "400",
+        "subtitle_line_height": 1.5,
+        "subtitle_text_transform": "none",
+        "header_margin_bottom": 50,
+        "card_background_color": "#ffffff",
+        "card_hover_background": "#f8f8f8",
+        "card_border_color": "#e0e0e0",
+        "card_border_width": 1,
+        "card_border_radius": 8,
+        "card_padding": 25,
+        "card_box_shadow": "0 2px 10px rgba(0,0,0,0.05)",
+        "card_hover_shadow": "0 5px 20px rgba(0,0,0,0.1)",
+        "card_hover_lift": 3,
+        "card_hover_duration": 0.3,
+        "checkbox_color": "#000000",
+        "checkbox_background": "#000000",
+        "checkmark_color": "#ffffff",
+        "checkbox_size": 20,
+        "checkbox_border_width": 2,
+        "checkbox_border_radius": 4,
+        "checkmark_size": 14,
+        "checkbox_margin_top": 2,
+        "feature_title_color": "#000000",
+        "feature_title_font_size": 18,
+        "feature_title_font_size_mobile": 17,
+        "feature_title_font_weight": "600",
+        "feature_title_margin_bottom": 8,
+        "feature_title_line_height": 1.3,
+        "feature_title_text_transform": "none",
+        "feature_text_color": "#666666",
+        "feature_text_font_size": 15,
+        "feature_text_font_size_mobile": 14,
+        "feature_text_font_weight": "400",
+        "feature_text_line_height": 1.6,
+        "content_gap": 14,
+        "content_gap_mobile": 12
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "slideshow_wDVmGW",
+    "featured_title_QyyDGK",
+    "featured_image_with_text_FUUn3E",
+    "philosophy_DMhJyN",
+    "why_choose_AaP6rb"
+  ]
+}

@@ -1,0 +1,272 @@
+<section class="custom-featured-products section-{{ section.id }}">
+  <div class="container">
+    {% if section.settings.title != blank %}
+      <div class="section-header">
+        <h2 class="section-title">{{ section.settings.title }}</h2>
+      </div>
+    {% endif %}
+
+    <div class="products-grid">
+      {% for block in section.blocks %}
+        {% assign product = all_products[block.settings.product] %}
+        {% assign image = block.settings.image | default: product.featured_image %}
+        {% assign title = block.settings.product_name | default: product.title %}
+        {% assign description = block.settings.product_description | default: product.type %}
+        {% assign link = block.settings.link | default: product.url | default: '#' %}
+{% if product != blank and image != blank %}
+        <div class="product-item" {{ block.shopify_attributes }}>
+          <a href="{{ link }}" class="product-link">
+            <div class="image-wrapper">
+              {% if image != blank %}
+                <img
+                  src="{{ image | image_url: width: 600 }}"
+                  alt="{{ image.alt | default: title }}"
+                  loading="lazy"
+                  width="100%"
+                  height="100%">
+              {% else %}
+                {{ 'product-1' | placeholder_svg_tag: 'placeholder-svg' }}
+              {% endif %}
+            </div>
+            <div class="product-info {% if section.settings.stack_titles %}stacked-titles{% endif %}">
+              <span class="product-name">
+                {% if section.settings.stack_titles %}
+                  {{ title | upcase }}
+                {% else %}
+                  {{ title }}
+                {% endif %}
+              </span>
+              <span class="product-description">
+                {% if section.settings.stack_titles %}
+                  {{ description | capitalize }}
+                {% else %}
+                  {{ description }}
+                {% endif %}
+              </span>
+            </div>
+          </a>
+        </div>
+        {%  endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<style>
+  .section-{{ section.id }} {
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+    background-color: {{ section.settings.bg_color }};
+  }
+
+  .section-{{ section.id }}
+  .container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 15px;
+  }
+
+  .section-{{ section.id }}
+  .section-header {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .section-{{ section.id }}
+  .section-title {
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #333;
+    margin: 0;
+  }
+
+  .section-{{ section.id }}
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+  }
+
+  .section-{{ section.id }}
+  .product-item {
+    text-align: left;
+  }
+
+  .section-{{ section.id }}
+  .image-wrapper {
+    background-color: #F3F3F3;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 12px;
+    aspect-ratio: {{ section.settings.image_aspect_ratio | default: '1/1' }};
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .section-{{ section.id }}
+  .image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+  }
+
+  .section-{{ section.id }}.product-link:hover .image-wrapper img {
+    transform: scale(1.05);
+  }
+
+  .section-{{ section.id }}
+  .product-link {
+    text-decoration: none;
+    color: #000;
+  }
+
+  .section-{{ section.id }}
+  .product-info {
+    font-size: 16px;
+    text-transform: uppercase;
+    line-height: 19px;
+    color: #35383A;
+  }
+
+  .section-{{ section.id }}
+  .product-name {
+    font-weight: 600;
+    margin-right: 5px;
+  }
+
+  .section-{{ section.id }}
+  .product-description {
+    font-weight: 600;
+    color: #848990;
+  }
+
+  /* Placeholder Style */
+  .section-{{ section.id }} .placeholder-svg {
+    width: 100%;
+    height: 100%;
+    background-color: #e1e1e1;
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .section-{{ section.id }} .products-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (max-width: 600px) {
+    .section-{{ section.id }} .products-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .section-{{ section.id }}
+    .section-header {
+      margin-bottom: 40px;
+    }
+  }
+
+    .section-{{ section.id }} .product-info.stacked-titles {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  .section-{{ section.id }} .product-info.stacked-titles .product-name,
+  .section-{{ section.id }} .product-info.stacked-titles .product-description {
+    display: block !important;
+    margin: 0 !important;
+  }.section-{{ section.id }} .product-info.stacked-titles .product-description {
+  text-transform: capitalize !important;
+  }
+</style>
+
+{% schema %}
+  {
+    "name": "Custom Featured Products",
+    "tag": "section",
+    "class": "section",
+    "settings": [
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Section Title",
+        "default": "FEATURED PRODUCTS"
+      }, {
+        "type": "color",
+        "id": "bg_color",
+        "label": "Background Color",
+        "default": "#ffffff"
+      }, {
+        "type": "range",
+        "id": "padding_top",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "label": "Padding Top",
+        "default": 60
+      }, {
+        "type": "range",
+        "id": "padding_bottom",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "label": "Padding Bottom",
+        "default": 60
+      },
+      {
+        "type": "text",
+        "id": "image_aspect_ratio",
+        "label": "Image Aspect Ratio",
+        "default": "1 / 1"        
+      },
+      {
+        "type": "checkbox",
+        "id": "stack_titles",
+        "label": "Stack Titles & Capitalize",
+        "default": true
+      }
+    ],
+    "blocks": [
+      {
+        "type": "section",
+        "name": "Product Item",
+        "settings": [
+          {
+            "type": "product",
+            "id": "product",
+            "label": "Product"
+          },
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image (Override)"
+          },
+          {
+            "type": "text",
+            "id": "product_name",
+            "label": "Product Name (Override)"
+          },
+          {
+            "type": "text",
+            "id": "product_description",
+            "label": "Product Description (Override)"
+          }, {
+            "type": "url",
+            "id": "link",
+            "label": "Link (Override)"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Custom Featured Products",
+        "blocks": []
+      }
+    ]
+  }
+{% endschema %}

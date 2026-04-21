@@ -1,0 +1,176 @@
+{% layout 'theme' %}
+{% assign search_type = request.query_string | split: 'type=' | last | split: '&' | first %}
+{% paginate search.results by 50 %}
+
+<section class="container py-5">
+    <h1 class="text-center mb-5 display-6 fw-bold search_heading">
+        Search results for “{{ search.terms | escape }}”
+    </h1>
+
+    {% if search.results_count > 0 %}
+        <div class="row g-3 g-sm-4">
+            {% for item in search.results %}
+                {% if item.object_type == 'product' %}
+                    <div class="col-6 col-md-4 col-lg-3 search_card">
+                        <div class="cf-collection-item">
+                            <a href="{{ item.url }}" class="cf-collection-link">
+                                {% if item.featured_image %}
+                                    <div class="cf-image-wrap is-square">
+                                        <img
+                                            src="{{ item.featured_image | image_url: width: 800 }}"
+                                            alt="{{ item.title | escape }}"
+                                            class="cf-main-image"
+                                            loading="lazy"
+                                        >
+                                    </div>
+                                {% else %}
+                                    <div class="cf-image-wrap is-square d-flex align-items-center justify-content-center">
+                                        <span class="text-muted small">No Image</span>
+                                    </div>
+                                {% endif %}
+
+                                <h3 class="cf-product-title">
+                                    {% if item.metafields.custom.collection_name != blank %}
+                                        <strong>{{ item.metafields.custom.collection_name | upcase }}</strong>
+                                        <span>{{ item.title | upcase | replace: item.metafields.custom.collection_name, "" }}</span>
+                                    {% else %}
+                                        <strong>{{ item.title | upcase }}</strong>
+                                    {% endif %}
+                                </h3>
+                            </a>
+                        </div>
+                    </div>
+
+                {% elsif item.object_type == 'article' %}
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="card border-0 shadow-sm h-100 rounded-3 article-card">
+                            <a href="{{ item.url }}" class="text-decoration-none text-dark">
+                                {% if item.image %}
+                                {{ item.image | image_url: width: 600 | image_tag:
+                                    class: 'card-img-top rounded-top',
+                                    alt: item.title
+                                }}
+                                {% endif %}
+                            </a>
+                            <div class="card-body">
+                            <a href="{{ item.url }}" class="text-decoration-none text-dark">
+                                <h5 class="card-title fs-6 fw-semibold mb-2">
+                                {{ item.title }}
+                                </h5>
+
+                                <p class="card-text text-muted small">
+                                {{ item.excerpt | strip_html | truncate: 120 }}
+                                </p>
+                            </a>
+                            </div>
+                        </div>
+                    </div>
+
+                {% elsif item.object_type == 'page' %}
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="card border-0 shadow-sm h-100 rounded-3">
+                            <div class="card-body text-center">
+                                <a href="{{ item.url }}" class="text-decoration-none text-dark">
+                                    <h5 class="card-title fs-6 fw-semibold">{{ item.title }}</h5>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                {% endif %}
+            {% endfor %}
+        </div>
+    {% else %}
+        <p class="text-center text-muted fs-5 mt-5">
+            No results found for “{{ search.terms | escape }}”.
+        </p>
+    {% endif %}
+</section>
+{% endpaginate %}
+
+
+<style>
+    /* ✅ Search Card Styling matching Collection Grid */
+    .cf-collection-item {
+        text-align: center;
+        background: transparent;
+        overflow: hidden;
+    }
+
+    .cf-image-wrap {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        border-radius: 8px;
+        background: #F3F3F3;
+        display: block;
+    }
+
+    .cf-image-wrap.is-square {
+        aspect-ratio: 1 / 1;
+    }
+
+    .cf-image-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .cf-collection-item:hover .cf-image-wrap img {
+        transform: scale(1.06);
+    }
+
+    .cf-product-title {
+        font-size: 16px;
+        font-weight: 500;
+        margin: 15px 0 8px 0;
+        color: #848990;
+        font-family: "Montserrat", sans-serif;
+        text-align: left;
+        line-height: 1.2;
+    }
+
+    .cf-product-title strong {
+        font-weight: 800;
+        color: #35383A;
+        display: block;
+        margin-bottom: 2px;
+    }
+
+    .cf-product-title span {
+        font-weight: 500;
+        color: #848990;
+        text-transform: uppercase;
+    }
+
+    .search_card {
+        padding-bottom: 30px;
+    }
+    @media (max-width: 575.98px) {
+        .row {
+            margin-left: -6px;
+            margin-right: -6px;
+        }
+        .row > [class*='col-'] {
+            padding-left: 6px;
+            padding-right: 6px;
+            padding-bottom:12px;
+        }
+        .search_heading {
+            font-size: 25px;
+        }
+        .cf-product-title {
+            font-size: 13px !important;
+            font-weight: 700 !important;
+        }
+        .cf-product-title strong {
+            display: inline !important;
+            margin-bottom: 0;
+        }
+        .cf-product-title span {
+            display: inline !important;
+            margin-left: 2px;
+        }
+    }
+</style>

@@ -1,0 +1,582 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "settings": {
+        "enable": true,
+        "bgimage": true,
+        "image": "shopify://shop_images/bg-breadcrumb_2d6b0309-5c33-4c5e-b6ce-76160d129203.webp",
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "center"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "enable": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "featured_video_gEACtB": {
+      "type": "featured-video",
+      "name": "Video",
+      "settings": {
+        "max_width": "",
+        "fullwidth": true,
+        "full_height": false,
+        "hide_if_no_video": false,
+        "padding": "",
+        "margin": "0 0 50px 0",
+        "image": "shopify://shop_images/maxresdefault.webp",
+        "enable_overlay": false,
+        "overlay_opacity": 30,
+        "video_url": "https://youtu.be/DFsvRyMMPQg",
+        "title_button": "Play"
+      }
+    },
+    "image_text_section_e8xaEb": {
+      "type": "image-text-section",
+      "name": "Image and Text Section",
+      "settings": {
+        "image": "shopify://shop_images/Quick-dry-foam-FGG-Italia-Luxury-Outdoor-Furniture.jpg",
+        "full_width": true,
+        "image_width": 50,
+        "image_position": "right",
+        "heading": "what is UQD?",
+        "heading_tag": "h2",
+        "text": "<p>Urecel QuickDry is produced by a sophisticated process called Hydro-Blast Reticulation.This is what gives Urecel QuickDry its unique porous open-cell structure – and why it completely outperforms closed-cell, non-reticulated, regular foams.</p><p><br/>Wide, open cells provide optimal drainage and circulate air… Urecel QuickDry is the advanced, high-performance foam designed specifically for outdoor cushion and outdoor foam. It’s the best you can buy.</p>",
+        "link": "",
+        "link_text": "READ MORE"
+      }
+    },
+    "image_text_section_AJBYaX": {
+      "type": "image-text-section",
+      "name": "Image and Text Section",
+      "settings": {
+        "image": "shopify://shop_images/fabric-2.jpg",
+        "full_width": true,
+        "image_width": 50,
+        "image_position": "left",
+        "heading": "",
+        "heading_tag": "h2",
+        "text": "<p>The large, open pores in Urecel QuickDry allow water to drain very rapidly and fresh air to circulate freely and continuously. Urecel QuickDry is the perfect seating solution for customers in climates with regular rainfall and high humidity.</p>",
+        "link": "",
+        "link_text": "READ MORE"
+      }
+    },
+    "featured_image_with_text_wRnAze": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_rWf6tg": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "bg_radius": "20px",
+            "bg_radius_mobile": "20px",
+            "container_bg_radius": "20px",
+            "container_bg_radius_mobile": "20px",
+            "color_title": "#000000",
+            "font_size_title": 32,
+            "line_height_title": 40,
+            "letter_spacing_title": 0,
+            "font_weight_title": "200",
+            "margin_title": "0px 0px 40px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 24,
+            "margin_desc": "0px 0px 0px 0px",
+            "margin_desc_laptop": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "border_2": false,
+            "border_width_2": 0,
+            "bg_button_2": "",
+            "color_button_2": "#000000",
+            "border_color_button_2": "#dddddd",
+            "bg_hover_button_2": "",
+            "color_hover_button_2": "#000000",
+            "border_color_hover_button_2": "#dddddd",
+            "border_radius_2": "0px 0px 0px 0px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 22,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "0px 0px 0px 0px",
+            "font_size_title_mobi": 30,
+            "line_height_title_mobi": 40,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 25,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px",
+            "border_radius_2_mobi": "0px 0px 0px 0px",
+            "border_width_2_mobi": 0,
+            "font_size_button_2_mobi": 16,
+            "line_height_button_2_mobi": 22,
+            "padding_button_2_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_rWf6tg"
+      ],
+      "disabled": true,
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "right",
+        "padding": "",
+        "margin": "80px 0 |50px 0 |50px 0 | 30px 0",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "what is UQD?",
+        "heading_tag": "h2",
+        "desc": "<p>Urecel QuickDry is produced by a sophisticated process called Hydro-Blast Reticulation.This is what gives Urecel QuickDry its unique porous open-cell structure – and why it completely outperforms closed-cell, non-reticulated, regular foams.</p><p><br/>Wide, open cells provide optimal drainage and circulate air… Urecel QuickDry is the advanced, high-performance foam designed specifically for outdoor cushion and outdoor foam. It’s the best you can buy.</p>",
+        "content_font_weight": "300",
+        "button_margin": "0",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "",
+        "button_link": "",
+        "image": "shopify://shop_images/Quick-dry-foam-FGG-Italia-Luxury-Outdoor-Furniture.jpg",
+        "button_2_check": false,
+        "button_2": "Learn more",
+        "button_2_link": "",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": false,
+        "download_catalogue_label": "DOWNLOAD CATALOGUE",
+        "download_catalogue_link": "",
+        "download_catalogue_desc": "<p>Explore our catalogue by clicking the download button below.</p>",
+        "download_catalogue_fullwidth": false
+      }
+    },
+    "featured_image_with_text_GzrQyP": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_9a3WGK": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "bg_radius": "20px",
+            "bg_radius_mobile": "20px",
+            "container_bg_radius": "20px",
+            "container_bg_radius_mobile": "20px",
+            "color_title": "#000000",
+            "font_size_title": 32,
+            "line_height_title": 40,
+            "letter_spacing_title": 0,
+            "font_weight_title": "200",
+            "margin_title": "0px 0px 40px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 24,
+            "margin_desc": "0px 0px 0px 0px",
+            "margin_desc_laptop": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "border_2": false,
+            "border_width_2": 0,
+            "bg_button_2": "",
+            "color_button_2": "#000000",
+            "border_color_button_2": "#dddddd",
+            "bg_hover_button_2": "",
+            "color_hover_button_2": "#000000",
+            "border_color_hover_button_2": "#dddddd",
+            "border_radius_2": "0px 0px 0px 0px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 22,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "0px 0px 0px 0px",
+            "font_size_title_mobi": 30,
+            "line_height_title_mobi": 40,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 25,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px",
+            "border_radius_2_mobi": "0px 0px 0px 0px",
+            "border_width_2_mobi": 0,
+            "font_size_button_2_mobi": 16,
+            "line_height_button_2_mobi": 22,
+            "padding_button_2_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_9a3WGK"
+      ],
+      "disabled": true,
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "left",
+        "padding": "",
+        "margin": "80px 0 |50px 0 |50px 0 | 30px 0",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "",
+        "heading_tag": "h2",
+        "desc": "<p>The large, open pores in Urecel QuickDry allow water to drain very rapidly and fresh air to circulate freely and continuously. Urecel QuickDry is the perfect seating solution for customers in climates with regular rainfall and high humidity.</p>",
+        "content_font_weight": "300",
+        "button_margin": "0",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "",
+        "button_link": "",
+        "image": "shopify://shop_images/fabric-2.jpg",
+        "button_2_check": false,
+        "button_2": "Learn more",
+        "button_2_link": "",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": false,
+        "download_catalogue_label": "DOWNLOAD CATALOGUE",
+        "download_catalogue_link": "",
+        "download_catalogue_desc": "<p>Explore our catalogue by clicking the download button below.</p>",
+        "download_catalogue_fullwidth": false
+      }
+    },
+    "featured_title_egPV6b": {
+      "type": "featured-title",
+      "blocks": {
+        "title_z9bqPn": {
+          "type": "title",
+          "settings": {
+            "title": "WHY URECEL QUICKDRY?",
+            "heading_tag": "h2",
+            "font": "",
+            "color": "#000000",
+            "font_size": 30,
+            "line_height": 45,
+            "letter_spacing": 0,
+            "font_weight": "300",
+            "margin": "0px 0px 0px 0px",
+            "align": "left",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 24,
+            "line_height_mobi": 28,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_z9bqPn"
+      ],
+      "name": "Title",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "50px 0 0 0",
+        "margin": "0 0 30px 0",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_banner_aFxeqV": {
+      "type": "featured-banner",
+      "blocks": {
+        "image_UiGfwj": {
+          "type": "image",
+          "settings": {
+            "title": "ANTI MICROBIAL",
+            "image": "shopify://shop_images/anti-microbiaL.jpg",
+            "url": "",
+            "content_position": "unset",
+            "vertical_position": "middle",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 15px",
+            "width_image": "25% | 25% | 25% | 100%",
+            "rounded_corner": true
+          }
+        },
+        "title_emhpTC": {
+          "type": "title",
+          "settings": {
+            "banner_name": "ANTI MICROBIAL",
+            "title": "ANTI MICROBIAL",
+            "font": "",
+            "color": "#000000",
+            "font_size": 18,
+            "line_height": 25,
+            "letter_spacing": 2,
+            "font_weight": "200",
+            "margin": "0",
+            "color_mobi": "#000000",
+            "font_size_mobi": 14,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "image_3dHxHE": {
+          "type": "image",
+          "settings": {
+            "title": "VOLATILE ORGANIC COMPOUND",
+            "image": "shopify://shop_images/non-volitile-organic-compound.jpg",
+            "url": "",
+            "content_position": "unset",
+            "vertical_position": "middle",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 15px",
+            "width_image": "25% | 25% | 25% | 100%",
+            "rounded_corner": true
+          }
+        },
+        "title_7daw33": {
+          "type": "title",
+          "settings": {
+            "banner_name": "VOLATILE ORGANIC COMPOUND",
+            "title": "VOLATILE ORGANIC COMPOUND",
+            "font": "",
+            "color": "#000000",
+            "font_size": 18,
+            "line_height": 25,
+            "letter_spacing": 2,
+            "font_weight": "200",
+            "margin": "0",
+            "color_mobi": "#000000",
+            "font_size_mobi": 14,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "image_NgW4RP": {
+          "type": "image",
+          "settings": {
+            "title": "ENVIRONMENTALLY FRIENDLY",
+            "image": "shopify://shop_images/environmentally-friendly.jpg",
+            "url": "",
+            "content_position": "unset",
+            "vertical_position": "middle",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 15px",
+            "width_image": "25% | 25% | 25% | 100%",
+            "rounded_corner": true
+          }
+        },
+        "title_JdG8W6": {
+          "type": "title",
+          "settings": {
+            "banner_name": "ENVIRONMENTALLY FRIENDLY",
+            "title": "ENVIRONMENTALLY FRIENDLY",
+            "font": "",
+            "color": "#000000",
+            "font_size": 18,
+            "line_height": 25,
+            "letter_spacing": 2,
+            "font_weight": "200",
+            "margin": "0",
+            "color_mobi": "#000000",
+            "font_size_mobi": 14,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "image_CQ7yka": {
+          "type": "image",
+          "settings": {
+            "title": "HIGH DURABILITY",
+            "image": "shopify://shop_images/High-durability.jpg",
+            "url": "",
+            "content_position": "unset",
+            "vertical_position": "middle",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 15px",
+            "width_image": "25% | 25% | 25% | 100%",
+            "rounded_corner": true
+          }
+        },
+        "title_AkTQyP": {
+          "type": "title",
+          "settings": {
+            "banner_name": "HIGH DURABILITY",
+            "title": "HIGH DURABILITY",
+            "font": "",
+            "color": "#000000",
+            "font_size": 18,
+            "line_height": 25,
+            "letter_spacing": 2,
+            "font_weight": "200",
+            "margin": "0",
+            "color_mobi": "#000000",
+            "font_size_mobi": 14,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "image_UiGfwj",
+        "title_emhpTC",
+        "image_3dHxHE",
+        "title_7daw33",
+        "image_NgW4RP",
+        "title_JdG8W6",
+        "image_CQ7yka",
+        "title_AkTQyP"
+      ],
+      "name": "Banner",
+      "settings": {
+        "max_width": "1100px",
+        "horizontal_container": "center",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "",
+        "effect": "none"
+      }
+    },
+    "featured_title_KPyjwy": {
+      "type": "featured-title",
+      "blocks": {
+        "title_HLrtHN": {
+          "type": "title",
+          "settings": {
+            "title": "HOW TO CLEAN QUICKDRY CUSHION ?",
+            "heading_tag": "h2",
+            "font": "",
+            "color": "#000000",
+            "font_size": 30,
+            "line_height": 45,
+            "letter_spacing": 0,
+            "font_weight": "300",
+            "margin": "0px 0px 0px 0px",
+            "align": "left",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 24,
+            "line_height_mobi": 28,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_HLrtHN"
+      ],
+      "name": "Title",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "60px 0 30px 0",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_video_H8TPhB": {
+      "type": "featured-video",
+      "name": "Video",
+      "settings": {
+        "max_width": "",
+        "fullwidth": true,
+        "full_height": false,
+        "hide_if_no_video": false,
+        "padding": "",
+        "margin": "",
+        "image": "shopify://shop_images/Untitled_design_ebc1b21e-d5cd-48d9-abd7-fea70a1dea7a.jpg",
+        "enable_overlay": false,
+        "overlay_opacity": 30,
+        "video_url": "https://youtu.be/pIVB-GKgPtk",
+        "title_button": "Play"
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "featured_video_gEACtB",
+    "image_text_section_e8xaEb",
+    "image_text_section_AJBYaX",
+    "featured_image_with_text_wRnAze",
+    "featured_image_with_text_GzrQyP",
+    "featured_title_egPV6b",
+    "featured_banner_aFxeqV",
+    "featured_title_KPyjwy",
+    "featured_video_H8TPhB"
+  ]
+}

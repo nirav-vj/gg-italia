@@ -1,0 +1,1210 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "settings": {
+        "enable": false,
+        "bgimage": false,
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "left"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "enable": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "video_with_image_P77gCH": {
+      "type": "video-with-image",
+      "name": "Video / Image Section",
+      "settings": {
+        "image": "shopify://shop_images/View-All_Header-Image.jpg",
+        "full_width": true,
+        "video_text": false,
+        "max_width": 1200,
+        "height_desktop": "93vh",
+        "height_laptop": "80vh",
+        "height_tablet": "60vh",
+        "height_mobile": "30vh",
+        "desktop_margin": "",
+        "mobile_margin": "",
+        "overlay_text": "",
+        "overlay_opacity": 0,
+        "text_font_size": 56,
+        "text_font_size_mobile": 22,
+        "text_font_weight": "700",
+        "text_transform": "uppercase",
+        "text_line_height": 1.3,
+        "text_letter_spacing": 0,
+        "text_align": "center"
+      }
+    },
+    "featured_video_WA8BQg": {
+      "type": "featured-video",
+      "disabled": true,
+      "name": "Video",
+      "settings": {
+        "max_width": "",
+        "fullwidth": true,
+        "full_height": false,
+        "hide_if_no_video": false,
+        "padding": "",
+        "margin": "",
+        "image": "shopify://shop_images/Untitled_design_3.jpg",
+        "enable_overlay": false,
+        "overlay_opacity": 30,
+        "video_url": "https://youtu.be/IBrEiSzifZA",
+        "title_button": "Play"
+      }
+    },
+    "featured_title_Vz7qKQ": {
+      "type": "featured-title",
+      "blocks": {
+        "title_hYh6wt": {
+          "type": "title",
+          "settings": {
+            "title": "PROJECTS",
+            "heading_tag": "h2",
+            "font": "Montserrat , sans-serif",
+            "color": "#36383a",
+            "font_size": 25,
+            "line_height": 25,
+            "letter_spacing": 2.4,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#36383a",
+            "font_size_mobi": 20,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 10px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        },
+        "title_PDcBFp": {
+          "type": "title",
+          "settings": {
+            "title": "Discover our furniture in the most desirable locations",
+            "heading_tag": "h2",
+            "font": "Montserrat, sans-serif",
+            "color": "#35383a",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "10px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#35383a",
+            "font_size_mobi": 14,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_hYh6wt",
+        "title_PDcBFp"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "80px 0 40px | 80px 0 40px| 80px 0 40px | 40px 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_banner_e8raWK": {
+      "type": "featured-banner",
+      "blocks": {
+        "image_TLeRyy": {
+          "type": "image",
+          "settings": {
+            "title": "banner_1",
+            "image": "shopify://shop_images/1.jpg",
+            "url": "shopify://pages/villa-azteca",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "left",
+            "text_align": "left",
+            "border_radius_content": "0",
+            "padding_content": "0 0 0 50px",
+            "padding_image": "1px",
+            "width_image": "35% | 45% | 45% | 100%",
+            "rounded_corner": false
+          }
+        },
+        "title_mCYhCJ": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_1",
+            "title": "EXTERIOR PROJECTS",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 3,
+            "font_weight": "500",
+            "margin": "0px 0px 0px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 16,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "title_FgMf47": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_1",
+            "title": "Villa Azteca",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 30,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "15px 0px 15px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 19,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "10px 0px 20px 0px"
+          }
+        },
+        "image_d6fjfi": {
+          "type": "image",
+          "settings": {
+            "title": "banner_2",
+            "image": "shopify://shop_images/2.jpg",
+            "url": "shopify://pages/villa-herrojo-21",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "left",
+            "text_align": "left",
+            "border_radius_content": "",
+            "padding_content": "0 0 0 50px",
+            "padding_image": "1px",
+            "width_image": "35% | 45% | 45% | 100%",
+            "rounded_corner": false
+          }
+        },
+        "title_3JtcyW": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_2",
+            "title": "EXTERIOR PROJECTS",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 3,
+            "font_weight": "500",
+            "margin": "0px 0px 0px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 14,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "title_4f6xpC": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_2",
+            "title": "Villa Herrojo 21",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 30,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "15px 0px 15px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 18,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "10px 0px 20px 0px"
+          }
+        },
+        "image_xbbErU": {
+          "type": "image",
+          "settings": {
+            "title": "banner_3",
+            "image": "shopify://shop_images/3.jpg",
+            "url": "shopify://pages/villa-lunara",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "left",
+            "text_align": "left",
+            "border_radius_content": "0",
+            "padding_content": "0 0 0 50px",
+            "padding_image": "1px",
+            "width_image": "35% | 45% | 45% | 100%",
+            "rounded_corner": false
+          }
+        },
+        "title_6jjiNK": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_3",
+            "title": "EXTERIOR PROJECTS",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 3,
+            "font_weight": "500",
+            "margin": "0px 0px 0px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 14,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "title_tmEedt": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_3",
+            "title": "Villa Lunara",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 30,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "15px 0px 15px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 18,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "10px 0px 20px 0px"
+          }
+        },
+        "image_r8EaAM": {
+          "type": "image",
+          "settings": {
+            "title": "banner_4",
+            "image": "shopify://shop_images/4.jpg",
+            "url": "shopify://pages/villa-marbella-club-3",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "left",
+            "text_align": "left",
+            "border_radius_content": "0",
+            "padding_content": "0 0 0 50px",
+            "padding_image": "1px",
+            "width_image": "35% | 45% | 45% | 100%",
+            "rounded_corner": false
+          }
+        },
+        "title_d6QWMD": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_4",
+            "title": "EXTERIOR PROJECTS",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 3,
+            "font_weight": "500",
+            "margin": "0px 0px 0px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 14,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "title_Rf8aRK": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_4",
+            "title": "Villa Marbella Club 3",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 30,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "15px 0px 15px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 18,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "10px 0px 20px 0px"
+          }
+        },
+        "image_9aF3YH": {
+          "type": "image",
+          "settings": {
+            "title": "banner_5",
+            "image": "shopify://shop_images/5.jpg",
+            "url": "shopify://pages/villa-padierna",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "left",
+            "text_align": "left",
+            "border_radius_content": "0",
+            "padding_content": "0 0 0 50px",
+            "padding_image": "1px",
+            "width_image": "35% | 45% | 45% | 100%",
+            "rounded_corner": false
+          }
+        },
+        "title_7jFkmf": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_5",
+            "title": "Outdoor Furniture",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 3,
+            "font_weight": "500",
+            "margin": "0px 0px 0px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 14,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "title_zk6aLN": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_5",
+            "title": "Villa Padierna",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 30,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "15px 0px 15px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 18,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "10px 0px 20px 0px"
+          }
+        },
+        "image_G3eD6E": {
+          "type": "image",
+          "settings": {
+            "title": "banner_6",
+            "image": "shopify://shop_images/6.jpg",
+            "url": "shopify://pages/villa-armida",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "left",
+            "text_align": "left",
+            "border_radius_content": "0",
+            "padding_content": "0 0 0 50px",
+            "padding_image": "1px",
+            "width_image": "35% | 45% | 45% | 100%",
+            "rounded_corner": false
+          }
+        },
+        "title_wPzYzz": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_6",
+            "title": "INTERIOR | EXTERIOR",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 3,
+            "font_weight": "500",
+            "margin": "0px 0px 0px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 14,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "title_QUcQWX": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_6",
+            "title": "Villa Armida",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 30,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "15px 0px 15px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 18,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "10px 0px 20px 0px"
+          }
+        },
+        "image_qWDQ3n": {
+          "type": "image",
+          "settings": {
+            "title": "banner_7",
+            "image": "shopify://shop_images/7.jpg",
+            "url": "shopify://pages/puente-romano",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "left",
+            "text_align": "left",
+            "border_radius_content": "0",
+            "padding_content": "0 0 0 50px",
+            "padding_image": "1px",
+            "width_image": "35% | 45% | 45% | 100%",
+            "rounded_corner": false
+          }
+        },
+        "title_L7eGJB": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_7",
+            "title": "Interior | Exterior",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 3,
+            "font_weight": "500",
+            "margin": "0px 0px 0px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 14,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "title_gnfBJN": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_7",
+            "title": "Puento Romano Suites",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 30,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "15px 0px 15px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 18,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "10px 0px 20px 0px"
+          }
+        },
+        "image_ej9qqr": {
+          "type": "image",
+          "settings": {
+            "title": "banner_8",
+            "image": "shopify://shop_images/8.jpg",
+            "url": "shopify://pages/villa-can-escobar",
+            "content_position": "absolute",
+            "vertical_position": "bottom",
+            "horizontal_position": "left",
+            "text_align": "left",
+            "border_radius_content": "0",
+            "padding_content": "0 0 0 50px",
+            "padding_image": "1px",
+            "width_image": "35% | 45% | 45% | 100%",
+            "rounded_corner": false
+          }
+        },
+        "title_XJTwJK": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_8",
+            "title": "INTERIOR | EXTERIOR",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 3,
+            "font_weight": "500",
+            "margin": "0px 0px 0px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 14,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px"
+          }
+        },
+        "title_mdDTRc": {
+          "type": "title",
+          "settings": {
+            "banner_name": "banner_8",
+            "title": "Villa Can Escobar",
+            "font": "",
+            "color": "#ffffff",
+            "font_size": 30,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "15px 0px 15px 0px",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 18,
+            "line_height_mobi": 18,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "10px 0px 20px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "image_TLeRyy",
+        "title_mCYhCJ",
+        "title_FgMf47",
+        "image_d6fjfi",
+        "title_3JtcyW",
+        "title_4f6xpC",
+        "image_xbbErU",
+        "title_6jjiNK",
+        "title_tmEedt",
+        "image_r8EaAM",
+        "title_d6QWMD",
+        "title_Rf8aRK",
+        "image_9aF3YH",
+        "title_7jFkmf",
+        "title_zk6aLN",
+        "image_G3eD6E",
+        "title_wPzYzz",
+        "title_QUcQWX",
+        "image_qWDQ3n",
+        "title_L7eGJB",
+        "title_gnfBJN",
+        "image_ej9qqr",
+        "title_XJTwJK",
+        "title_mdDTRc"
+      ],
+      "disabled": true,
+      "name": "Banner",
+      "settings": {
+        "max_width": "",
+        "horizontal_container": "center",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "50px 0 100px 0",
+        "effect": "grow"
+      }
+    },
+    "featured_background_image_Ep8MiG": {
+      "type": "featured-background-image",
+      "blocks": {
+        "title_Nnr3YK": {
+          "type": "title",
+          "disabled": true,
+          "settings": {
+            "title": "Your Next Project",
+            "color": "#000000",
+            "font_size": 45,
+            "line_height": 35,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "color_mobi": "#000000",
+            "font_size_mobi": 25,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "horizontal_line": "5px | 2px | 0 | 0",
+            "is_horizontal_line": false
+          }
+        },
+        "descrioption_PTMBxQ": {
+          "type": "descrioption",
+          "settings": {
+            "title": "Our Project Team can deliver turn key projects includinginterior design, project management and supply of indoor and outdoor furniture, fixtures, fittings and accessories.",
+            "color": "#000000",
+            "font_size": 16,
+            "line_height": 35,
+            "letter_spacing": 0,
+            "font_weight": "300",
+            "margin": "30px 180px",
+            "align": "center",
+            "color_mobi": "#000000",
+            "font_size_mobi": 15,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "20px 0",
+            "align_mobi": "center"
+          }
+        },
+        "button_PzHzYB": {
+          "type": "button",
+          "settings": {
+            "title": "CONTACT US FOR YOUR NEXT PROJECT",
+            "button_link": "",
+            "border": true,
+            "border_radius": "50px",
+            "border_width": 2,
+            "color": "#000000",
+            "background": "#ffffff",
+            "border_color": "#000000",
+            "color_hover": "#ffffff",
+            "background_hover": "#000000",
+            "border_color_hover": "#000000",
+            "font_size": 15,
+            "line_height": 45,
+            "letter_spacing": 1,
+            "font_weight": "600",
+            "margin": "0px 0px 0px 0px",
+            "padding": "2px 50px",
+            "align": "center",
+            "font_size_mobi": 14,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 1,
+            "border_mobi": false,
+            "border_radius_mobi": "7px",
+            "border_width_mobi": 0,
+            "color_mobi": "#000000",
+            "background_mobi": "#ffffff",
+            "border_color_mobi": "#000000",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#000000",
+            "border_color_hover_mobi": "#000000",
+            "margin_mobi": "0px 0px 0px 0px",
+            "padding_mobi": "10px 50px",
+            "align_mobi": "center",
+            "bg_transparent": false,
+            "bg_hover": false,
+            "icon_width": 20,
+            "icon_height": 20,
+            "icon_spacing": 8,
+            "icon_position": "right",
+            "icon_width_mobi": 16,
+            "icon_height_mobi": 16,
+            "icon_spacing_mobi": 6
+          }
+        }
+      },
+      "block_order": [
+        "title_Nnr3YK",
+        "descrioption_PTMBxQ",
+        "button_PzHzYB"
+      ],
+      "disabled": true,
+      "name": "Background Image",
+      "settings": {
+        "max_width": "1000px",
+        "fullwidth": false,
+        "bg_color": "#edf4f8",
+        "padding": "",
+        "margin": "100px 0",
+        "width_bg": "container",
+        "border_radius": "0px 0px 0px 0px",
+        "padding_bg": "",
+        "background_fixed": false,
+        "background_size": "cover",
+        "background_pos": "center center",
+        "align_content": "center",
+        "show_overlay": false,
+        "overlay_color": "#000000",
+        "overlay_opacity": 29
+      }
+    },
+    "video_grid_perzLB": {
+      "type": "video-grid",
+      "blocks": {
+        "video_item_rdhhai": {
+          "type": "video_item",
+          "settings": {
+            "title": "",
+            "caption": "",
+            "video_url": "https://youtu.be/fMS5zx8iuPs",
+            "mp4_url": ""
+          }
+        },
+        "video_item_4LcdGL": {
+          "type": "video_item",
+          "settings": {
+            "title": "",
+            "caption": "",
+            "video_url": "https://youtu.be/kWHIqg22zVQ",
+            "mp4_url": ""
+          }
+        },
+        "video_item_tmxbic": {
+          "type": "video_item",
+          "settings": {
+            "title": "",
+            "caption": "",
+            "video_url": "https://youtu.be/PWDngh5ZYQg",
+            "mp4_url": ""
+          }
+        },
+        "video_item_UUGVBg": {
+          "type": "video_item",
+          "settings": {
+            "title": "",
+            "caption": "",
+            "video_url": "https://youtu.be/YO1WITdL1E8",
+            "mp4_url": ""
+          }
+        },
+        "video_item_Q4ER8A": {
+          "type": "video_item",
+          "settings": {
+            "title": "",
+            "caption": "",
+            "video_url": "https://youtu.be/ppnW9hMRp3o",
+            "mp4_url": ""
+          }
+        },
+        "video_item_HnWBbP": {
+          "type": "video_item",
+          "settings": {
+            "title": "",
+            "caption": "",
+            "video_url": "https://youtu.be/yfb7xyvUBb4",
+            "mp4_url": ""
+          }
+        },
+        "video_item_iQc3pw": {
+          "type": "video_item",
+          "settings": {
+            "title": "",
+            "caption": "",
+            "video_url": "https://youtu.be/y8VapmzJfgc",
+            "mp4_url": ""
+          }
+        },
+        "video_item_RJdDn6": {
+          "type": "video_item",
+          "settings": {
+            "title": "",
+            "caption": "",
+            "video_url": "https://youtu.be/RDk9jc1AR1k",
+            "mp4_url": ""
+          }
+        },
+        "video_item_YXHNf6": {
+          "type": "video_item",
+          "settings": {
+            "title": "",
+            "caption": "",
+            "video_url": "https://youtu.be/z2qyfcKO_mo",
+            "mp4_url": ""
+          }
+        },
+        "video_item_6Wmf7R": {
+          "type": "video_item",
+          "settings": {
+            "title": "",
+            "caption": "",
+            "video_url": "https://youtu.be/a2RfyoKdXjY",
+            "mp4_url": ""
+          }
+        },
+        "video_item_34jN9H": {
+          "type": "video_item",
+          "settings": {
+            "title": "",
+            "caption": "",
+            "video_url": "https://youtu.be/xx5q8IGQ5iI",
+            "mp4_url": ""
+          }
+        },
+        "video_item_g84dJF": {
+          "type": "video_item",
+          "settings": {
+            "title": "",
+            "caption": "",
+            "video_url": "https://youtu.be/a82d3oVYcBY",
+            "mp4_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_item_rdhhai",
+        "video_item_4LcdGL",
+        "video_item_tmxbic",
+        "video_item_UUGVBg",
+        "video_item_Q4ER8A",
+        "video_item_HnWBbP",
+        "video_item_iQc3pw",
+        "video_item_RJdDn6",
+        "video_item_YXHNf6",
+        "video_item_6Wmf7R",
+        "video_item_34jN9H",
+        "video_item_g84dJF"
+      ],
+      "disabled": true,
+      "name": "Video grid",
+      "settings": {
+        "heading": "",
+        "subheading": "",
+        "fullwidth": false,
+        "max_width": "1550px",
+        "cols_mobile": 1,
+        "cols_tablet": 2,
+        "cols_desktop": 3,
+        "header_align": "center",
+        "gap": "40px",
+        "radius": "",
+        "shadow": true,
+        "hover_raise": true,
+        "aspect_ratio": "",
+        "autoplay": false,
+        "muted": true,
+        "loop": false,
+        "playsinline": true,
+        "show_controls": true,
+        "hover_play": true
+      }
+    },
+    "request_catalogue_4J94Lz": {
+      "type": "request-catalogue",
+      "disabled": true,
+      "name": "Request Catalogue",
+      "settings": {
+        "padding": "0 0 50px 0",
+        "bottom_image": "shopify://shop_images/sienna-lifestyle-coll.jpg",
+        "top_image": "shopify://shop_images/Sienna-Collection1a-745x1024.jpg",
+        "blue_heading": "G&G ITALIA COLLECTIONS",
+        "black_heading": "REQUEST A CATALOGUE",
+        "paragraph1": "Our 2026 G & G Italia catalogue showcases our collections of luxury outdoor furniture which comes in a range of finishes, including teak, powdercoated aluminium and weaves.",
+        "paragraph2": "With environmentally friendly fabrics, our range of weather and UV-resistant collections are available in a wide range of colours.",
+        "link_text": "See all collections",
+        "link_url": "shopify://collections",
+        "button_text": "REQUEST A CATALOGUE",
+        "button_url": ""
+      }
+    },
+    "project_grid_3fdbTN": {
+      "type": "project-grid",
+      "blocks": {
+        "project_Vm9Eh6": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/Villa-Lunara-Footer-Image.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/villa-lunara",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Herrojo 21</p>",
+            "project_name": "Villa Lunara",
+            "project_location": "Marbella, Spain"
+          }
+        },
+        "project_gecrVz": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/4040-Header-Image.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/4040-island-estates-dr",
+            "image_height": 400,
+            "text": "<p>Your text here</p>",
+            "project_name": "4040 Island Estates Dr",
+            "project_location": "Miami, USA"
+          }
+        },
+        "project_edGNz4": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/Villa-Azteca-Hero-Image-Resized.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/villa-azteca",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Marbella Club 3</p>",
+            "project_name": "Villa Azteca",
+            "project_location": "Marbella, Spain"
+          }
+        },
+        "project_aeEhXL": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/Puente-Romano-Header-Image.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/puente-romano",
+            "image_height": 400,
+            "text": "<p>Your text here</p>",
+            "project_name": "Puente Romano Suites",
+            "project_location": "Nobu, Marbella, Spain"
+          }
+        },
+        "project_cUQyVg": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/Villa-MC3-Header-Image.png",
+            "image_width": 600,
+            "link": "shopify://pages/villa-marbella-club-3",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Lunara</p>",
+            "project_name": "Villa Marbella Club 3",
+            "project_location": "Marbella, Spain"
+          }
+        },
+        "project_gmCNNb": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/Villa-Herrojo21-Hero-Image_688b31fa-0506-4619-95e1-318cf45558f5.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/villa-herrojo-21",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Marbella Club 3</p>",
+            "project_name": "Villa Herrojo 21",
+            "project_location": "Marbella, Spain"
+          }
+        },
+        "project_HRjYk8": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/The-Orient-Image-4.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/the-orient-jakarta",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Marbella Club 3</p>",
+            "project_name": "The Orient Jakarta",
+            "project_location": "Barcelo, Jakarta, Indonesia"
+          }
+        },
+        "project_rVJNVz": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/0ad075a50b666b19cec4639b6b88f68573f99355.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/villa-armida",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Lunara</p>",
+            "project_name": "Villa Armida",
+            "project_location": "Marbella, Spain"
+          }
+        },
+        "project_PYjQpH": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/Villa-CanEscobar-Header-Image.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/villa-can-escobar",
+            "image_height": 400,
+            "text": "<p>Your text here</p>",
+            "project_name": "Villa Can Escobar",
+            "project_location": "Ibiza, Spain"
+          }
+        },
+        "project_pqWVNN": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/Villa-Aloha-Header-Image.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/villa-aloha",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Marbella Club 3</p>",
+            "project_name": "Villa Aloha",
+            "project_location": "Marbella, Spain"
+          }
+        },
+        "project_nbHGnV": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/Villa-Padierna-Image-3.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/villa-padierna",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Lunara</p>",
+            "project_name": "Villa Padierna",
+            "project_location": "Marbella, Spain"
+          }
+        }
+      },
+      "block_order": [
+        "project_Vm9Eh6",
+        "project_gecrVz",
+        "project_edGNz4",
+        "project_aeEhXL",
+        "project_cUQyVg",
+        "project_gmCNNb",
+        "project_HRjYk8",
+        "project_rVJNVz",
+        "project_PYjQpH",
+        "project_pqWVNN",
+        "project_nbHGnV"
+      ],
+      "custom_css": [
+        ".project-grid-text {width: 100%; text-align: start;}",
+        ".project-grid-text.not-available-text {padding: 20px 0 5px !important;}"
+      ],
+      "name": "Project Grid",
+      "settings": {
+        "max_width": "1440px",
+        "padding": "0 15px",
+        "full_width": false,
+        "effects": "none",
+        "show_project_name": true,
+        "aspect_ratio": "3/2",
+        "use_block_image_dimensions": false,
+        "use_grid": true,
+        "grid_columns": "3 | 3 | 2 | 1",
+        "stack_titles": true,
+        "text_position": "bottom",
+        "text_size": 16,
+        "text_weight": "normal",
+        "text_color": "#000000",
+        "text_margin": "0",
+        "text_padding": "0"
+      }
+    },
+    "featured_image_with_text_yaEGMG": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_6jBgDn": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#cfbc7b",
+            "bg_radius": "10px 0 0 10px",
+            "bg_radius_mobile": "20px",
+            "container_bg_radius": "10px",
+            "container_bg_radius_mobile": "20px",
+            "color_title": "#35383a",
+            "font_size_title": 25,
+            "line_height_title": 40,
+            "letter_spacing_title": 2,
+            "font_weight_title": "700",
+            "margin_title": "0 0 0 50px",
+            "color_desc": "#35383a",
+            "font_size_desc": 16,
+            "line_height_desc": 28,
+            "margin_desc": "48px 0 48px 50px",
+            "margin_desc_laptop": "15px 0",
+            "border": true,
+            "border_width": 2,
+            "bg_button": "#35383a",
+            "color_button": "#ffffff",
+            "border_color_button": "#35383a",
+            "bg_hover_button": "#ffffff",
+            "color_hover_button": "#35383a",
+            "border_color_hover_button": "#35383a",
+            "border_radius": "50px",
+            "font_size_button": 16,
+            "line_height_button": 25,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "12px 65px",
+            "border_2": false,
+            "border_width_2": 2,
+            "bg_button_2": "#000000",
+            "color_button_2": "#ffffff",
+            "border_color_button_2": "#000000",
+            "bg_hover_button_2": "#ffffff",
+            "color_hover_button_2": "#000000",
+            "border_color_hover_button_2": "#000000",
+            "border_radius_2": "50px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 25,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "12px 65px",
+            "font_size_title_mobi": 20,
+            "line_height_title_mobi": 22,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 20,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "50px",
+            "border_width_mobi": 2,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "7px 20px",
+            "border_radius_2_mobi": "50px",
+            "border_width_2_mobi": 2,
+            "font_size_button_2_mobi": 16,
+            "line_height_button_2_mobi": 22,
+            "padding_button_2_mobi": "7px 20px"
+          }
+        }
+      },
+      "block_order": [
+        "css_6jBgDn"
+      ],
+      "custom_css": [
+        ".wpbingo-section--image-text .wpbingo-section__inner {background: #f9f9f9;}",
+        "@media (max-width: 768px) {.title-banner, .wpbingo-section--image-text p, .button_container {text-align: center; }}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "center",
+        "image_position": "left",
+        "padding": "",
+        "margin": "80px 0 50px 0 |80px 0 50px 0 |80px 0 50px 0 |30px 0 50px 0",
+        "font_family": "",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "ARE YOU A  PROFESSIONAL ?",
+        "heading_tag": "h2",
+        "desc": "<p>Register to get access to our professional library of 3D models, technical sheets and high-resolution imagery.</p>",
+        "content_font_weight": "300",
+        "button_margin": "0 0 0 50px",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "",
+        "button": "REGISTER NOW",
+        "button_link": "https://gg-italia.myshopify.com/account/register",
+        "enable_video": false,
+        "image": "shopify://shop_images/Project-register-now.png",
+        "button_2_check": false,
+        "button_2": "REGISTER",
+        "button_2_link": "https://gg-italia.myshopify.com/account/register",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": true,
+        "download_catalogue_label": "DOWNLOAD CATALOGUE",
+        "download_catalogue_link": "shopify://pages/catalogue",
+        "download_catalogue_desc": "<p>Explore our catalogue by clicking the download button below.</p>",
+        "download_catalogue_fullwidth": false
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "video_with_image_P77gCH",
+    "featured_video_WA8BQg",
+    "featured_title_Vz7qKQ",
+    "featured_banner_e8raWK",
+    "featured_background_image_Ep8MiG",
+    "video_grid_perzLB",
+    "request_catalogue_4J94Lz",
+    "project_grid_3fdbTN",
+    "featured_image_with_text_yaEGMG"
+  ]
+}

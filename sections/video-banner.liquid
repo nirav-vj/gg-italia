@@ -1,0 +1,904 @@
+{% schema %}
+{
+  "name": "Video Banner",
+  "tag": "section",
+  "class": "video-banner-section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Layout Options"
+    },
+    {
+      "type": "checkbox",
+      "id": "full_width",
+      "label": "Enable full width container",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "content_position",
+      "label": "Content Position",
+      "options": [
+        {
+          "value": "top-left",
+          "label": "Top Left"
+        },
+        {
+          "value": "top-center",
+          "label": "Top Center"
+        },
+        {
+          "value": "top-right",
+          "label": "Top Right"
+        },
+        {
+          "value": "center-left",
+          "label": "Center Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "center-right",
+          "label": "Center Right"
+        },
+        {
+          "value": "bottom-left",
+          "label": "Bottom Left"
+        },
+        {
+          "value": "bottom-center",
+          "label": "Bottom Center"
+        },
+        {
+          "value": "bottom-right",
+          "label": "Bottom Right"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "range",
+      "id": "content_width",
+      "label": "Content Width",
+      "min": 30,
+      "max": 100,
+      "step": 5,
+      "default": 80,
+      "unit": "%"
+    },
+    {
+      "type": "header",
+      "content": "Background Options"
+    },
+    {
+      "type": "color",
+      "id": "content_bg_color",
+      "label": "Content Background Color",
+      "default": "transparent"
+    },
+    {
+      "type": "range",
+      "id": "content_padding",
+      "label": "Content Padding",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_margin",
+      "label": "Content Margin",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 0,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_border_radius",
+      "label": "Content Border Radius",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 0,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Heading Options"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Welcome to Our Store"
+    },
+    {
+      "type": "select",
+      "id": "heading_tag",
+      "label": "Heading Tag",
+      "default": "h2",
+      "options": [
+        { "value": "h1", "label": "h1" },
+        { "value": "h2", "label": "h2" },
+        { "value": "h3", "label": "h3" },
+        { "value": "h4", "label": "h4" },
+        { "value": "h5", "label": "h5" },
+        { "value": "h6", "label": "h6" }
+      ]
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#000000"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading Size",
+      "options": [
+        {
+          "value": "small",
+          "label": "Small"
+        },
+        {
+          "value": "medium",
+          "label": "Medium"
+        },
+        {
+          "value": "large",
+          "label": "Large"
+        },
+        {
+          "value": "x-large",
+          "label": "Extra Large"
+        }
+      ],
+      "default": "large"
+    },
+    {
+      "type": "select",
+      "id": "heading_weight",
+      "label": "Heading Font Weight",
+      "options": [
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "bold",
+          "label": "Bold"
+        },
+        {
+          "value": "bolder",
+          "label": "Bolder"
+        },
+        {
+          "value": "lighter",
+          "label": "Lighter"
+        }
+      ],
+      "default": "bold"
+    },
+    {
+      "type": "range",
+      "id": "heading_margin_bottom",
+      "label": "Heading Margin Bottom",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Description Options"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Add your descriptive text here to tell your customers more about your brand or products."
+    },
+    {
+      "type": "color",
+      "id": "description_color",
+      "label": "Description Color",
+      "default": "#333333"
+    },
+    {
+      "type": "select",
+      "id": "description_size",
+      "label": "Description Size",
+      "options": [
+        {
+          "value": "small",
+          "label": "Small"
+        },
+        {
+          "value": "medium",
+          "label": "Medium"
+        },
+        {
+          "value": "large",
+          "label": "Large"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "type": "range",
+      "id": "description_margin_bottom",
+      "label": "Description Margin Bottom",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 30,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Button 1 Options"
+    },
+    {
+      "type": "text",
+      "id": "button_1_text",
+      "label": "Button 1 Text",
+      "default": "Shop Now"
+    },
+    {
+      "type": "url",
+      "id": "button_1_link",
+      "label": "Button 1 Link"
+    },
+    {
+      "type": "color",
+      "id": "button_1_bg_color",
+      "label": "Button 1 Background Color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "button_1_text_color",
+      "label": "Button 1 Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_1_border_color",
+      "label": "Button 1 Border Color",
+      "default": "#000000"
+    },
+    {
+      "type": "select",
+      "id": "button_1_style",
+      "label": "Button 1 Style",
+      "options": [
+        {
+          "value": "solid",
+          "label": "Solid"
+        },
+        {
+          "value": "outline",
+          "label": "Outline"
+        },
+        {
+          "value": "ghost",
+          "label": "Ghost"
+        }
+      ],
+      "default": "solid"
+    },
+    {
+      "type": "range",
+      "id": "button_1_border_radius",
+      "label": "Button 1 Border Radius",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 0,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "button_1_padding",
+      "label": "Button 1 Padding",
+      "min": 5,
+      "max": 30,
+      "step": 1,
+      "default": 10,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Button 2 Options"
+    },
+    {
+      "type": "text",
+      "id": "button_2_text",
+      "label": "Button 2 Text",
+      "default": "Learn More"
+    },
+    {
+      "type": "url",
+      "id": "button_2_link",
+      "label": "Button 2 Link"
+    },
+    {
+      "type": "color",
+      "id": "button_2_bg_color",
+      "label": "Button 2 Background Color",
+      "default": "transparent"
+    },
+    {
+      "type": "color",
+      "id": "button_2_text_color",
+      "label": "Button 2 Text Color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "button_2_border_color",
+      "label": "Button 2 Border Color",
+      "default": "#000000"
+    },
+    {
+      "type": "select",
+      "id": "button_2_style",
+      "label": "Button 2 Style",
+      "options": [
+        {
+          "value": "solid",
+          "label": "Solid"
+        },
+        {
+          "value": "outline",
+          "label": "Outline"
+        },
+        {
+          "value": "ghost",
+          "label": "Ghost"
+        }
+      ],
+      "default": "outline"
+    },
+    {
+      "type": "range",
+      "id": "button_2_border_radius",
+      "label": "Button 2 Border Radius",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 0,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "button_2_padding",
+      "label": "Button 2 Padding",
+      "min": 5,
+      "max": 30,
+      "step": 1,
+      "default": 10,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Video Options"
+    },
+    {
+      "type": "video",
+      "id": "uploaded_video",
+      "label": "Upload a video"
+    },
+    {
+      "type": "text",
+      "id": "youtube_url",
+      "label": "YouTube video URL",
+      "default": "https://www.youtube.com/watch?v=VIDEO_ID",
+      "info": "If provided, this will override the uploaded video"
+    },
+    {
+      "type": "checkbox",
+      "id": "autoplay",
+      "label": "Autoplay video",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "mute",
+      "label": "Mute video",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "loop",
+      "label": "Loop video",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_controls",
+      "label": "Show video controls",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "video_quality",
+      "label": "YouTube Video Quality",
+      "options": [
+        {
+          "value": "default",
+          "label": "Default"
+        },
+        {
+          "value": "hqdefault",
+          "label": "High Quality"
+        },
+        {
+          "value": "sddefault",
+          "label": "Standard Definition"
+        },
+        {
+          "value": "maxresdefault",
+          "label": "Maximum Resolution"
+        }
+      ],
+      "default": "maxresdefault",
+      "info": "Select the quality for YouTube thumbnail (does not affect actual playback quality)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Video Banner",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}
+
+{% style %}
+.video-banner {
+  padding: 2rem 1rem;
+  margin: 0 auto;
+  {% if section.settings.full_width %}
+    max-width: 100%;
+    padding: 0;
+  {% else %}
+    max-width: 1200px;
+  {% endif %}
+  position: relative;
+}
+
+.video-banner-content {
+  position: absolute;
+  z-index: 2;
+  width: {{ section.settings.content_width }}%;
+  padding: {{ section.settings.content_padding }}px;
+  margin: {{ section.settings.content_margin }}px;
+  border-radius: {{ section.settings.content_border_radius }}px;
+  background-color: {{ section.settings.content_bg_color }};  
+  /* Position the content based on selection */
+  {% case section.settings.content_position %}
+    {% when 'top-left' %}
+      top: 0;
+      left: 0;
+      transform: translate(0, 0);
+      text-align: left;
+    {% when 'top-center' %}
+      top: 0;
+      left: 50%;
+      transform: translate(-50%, 0);
+      text-align: center;
+    {% when 'top-right' %}
+      top: 0;
+      right: 0;
+      transform: translate(0, 0);
+      text-align: right;
+    {% when 'center-left' %}
+      top: 50%;
+      left: 0;
+      transform: translate(0, -50%);
+      text-align: left;
+    {% when 'center' %}
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+    {% when 'center-right' %}
+      top: 50%;
+      right: 0;
+      transform: translate(0, -50%);
+      text-align: right;
+    {% when 'bottom-left' %}
+      bottom: 0;
+      left: 0;
+      transform: translate(0, 0);
+      text-align: left;
+    {% when 'bottom-center' %}
+      bottom: 0;
+      left: 50%;
+      transform: translate(-50%, 0);
+      text-align: center;
+    {% when 'bottom-right' %}
+      bottom: 0;
+      right: 0;
+      transform: translate(0, 0);
+      text-align: right;
+  {% endcase %}
+}
+
+.video-banner-content-inner {
+  position: relative;
+  z-index: 3;
+}
+
+.video-banner-heading {
+  margin-bottom: {{ section.settings.heading_margin_bottom }}px;
+  color: {{ section.settings.heading_color }};
+  font-weight: {{ section.settings.heading_weight }};
+  
+  {% case section.settings.heading_size %}
+    {% when 'small' %}
+      font-size: 1.5rem;
+    {% when 'medium' %}
+      font-size: 2rem;
+    {% when 'large' %}
+      font-size: 2.5rem;
+    {% when 'x-large' %}
+      font-size: 3.5rem;
+  {% endcase %}
+}
+
+.video-banner-description {
+  margin-bottom: {{ section.settings.description_margin_bottom }}px;
+  color: {{ section.settings.description_color }};
+  
+  {% case section.settings.description_size %}
+    {% when 'small' %}
+      font-size: 0.9rem;
+    {% when 'medium' %}
+      font-size: 1.1rem;
+    {% when 'large' %}
+      font-size: 1.3rem;
+  {% endcase %}
+}
+
+.video-banner-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  
+  {% case section.settings.content_position %}
+    {% when 'top-left' or 'center-left' or 'bottom-left' %}
+      justify-content: flex-start;
+    {% when 'top-center' or 'center' or 'bottom-center' %}
+      justify-content: center;
+    {% when 'top-right' or 'center-right' or 'bottom-right' %}
+      justify-content: flex-end;
+  {% endcase %}
+}
+
+.video-banner-button {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.video-banner-button-1 {
+  padding: {{ section.settings.button_1_padding }}px;
+  border-radius: {{ section.settings.button_1_border_radius }}px;
+  
+  {% if section.settings.button_1_style == 'solid' %}
+    background-color: {{ section.settings.button_1_bg_color }};
+    color: {{ section.settings.button_1_text_color }};
+    border: 2px solid {{ section.settings.button_1_border_color }};
+  {% elsif section.settings.button_1_style == 'outline' %}
+    background-color: transparent;
+    color: {{ section.settings.button_1_border_color }};
+    border: 2px solid {{ section.settings.button_1_border_color }};
+  {% else %}
+    background-color: transparent;
+    color: {{ section.settings.button_1_border_color }};
+    border: 2px solid transparent;
+  {% endif %}
+}
+
+.video-banner-button-2 {
+  padding: {{ section.settings.button_2_padding }}px;
+  border-radius: {{ section.settings.button_2_border_radius }}px;
+  
+  {% if section.settings.button_2_style == 'solid' %}
+    background-color: {{ section.settings.button_2_bg_color }};
+    color: {{ section.settings.button_2_text_color }};
+    border: 2px solid {{ section.settings.button_2_border_color }};
+  {% elsif section.settings.button_2_style == 'outline' %}
+    background-color: transparent;
+    color: {{ section.settings.button_2_border_color }};
+    border: 2px solid {{ section.settings.button_2_border_color }};
+  {% else %}
+    background-color: transparent;
+    color: {{ section.settings.button_2_border_color }};
+    border: 2px solid transparent;
+  {% endif %}
+}
+
+.video-banner-button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.video-container {
+  position: relative;
+  overflow: hidden;
+  max-width: 100%;
+  {% unless section.settings.full_width %}
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  {% endunless %}
+}
+
+.video-container iframe,
+.video-container video {
+  width: 100%;
+  height: auto;
+  display: block;
+  min-height: 500px;
+  {% unless section.settings.full_width %}
+    border-radius: 8px;
+  {% endunless %}
+}
+
+/* Full width specific styles */
+.video-banner-fullwidth {
+  width: 100%;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .video-banner-content {
+    width: 90%;
+    position: static;
+    transform: none;
+    margin: 20px auto;
+    text-align: center;
+  }
+  
+  .video-banner-heading {
+    font-size: 1.8rem;
+  }
+  
+  .video-banner-description {
+    font-size: 1rem;
+  }
+  
+  .video-container iframe,
+  .video-container video {
+    min-height: 300px;
+  }
+  
+  .video-banner-buttons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .video-banner-heading {
+    font-size: 1.5rem;
+  }
+  
+  .video-banner-description {
+    font-size: 0.9rem;
+  }
+  
+  .video-container iframe,
+  .video-container video {
+    min-height: 250px;
+  }
+  
+  .video-banner-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .video-banner-button {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+/* Add a play button overlay for better UX */
+.video-container {
+  position: relative;
+}
+
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.3);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.video-container:hover .video-overlay {
+  opacity: 1;
+}
+
+.play-button {
+  width: 70px;
+  height: 70px;
+  background: rgba(255,255,255,0.8);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.play-button:hover {
+  transform: scale(1.1);
+}
+
+.play-button::after {
+  content: '';
+  border-style: solid;
+  border-width: 12px 0 12px 20px;
+  border-color: transparent transparent transparent #333;
+  margin-left: 4px;
+}
+{% endstyle %}
+
+{% liquid
+  # Extract YouTube video ID from URL
+  if section.settings.youtube_url != blank
+    assign youtube_url = section.settings.youtube_url
+    assign video_id = null
+    
+    # Handle different YouTube URL formats
+    if youtube_url contains 'youtube.com/watch?v='
+      assign video_id = youtube_url | split: 'v=' | last | split: '&' | first
+    elsif youtube_url contains 'youtu.be/'
+      assign video_id = youtube_url | split: '/' | last | split: '?' | first
+    elsif youtube_url contains 'youtube.com/embed/'
+      assign video_id = youtube_url | split: '/' | last | split: '?' | first
+    endif
+  endif
+%}
+
+<div class="{% if section.settings.full_width %}video-banner-fullwidth{% endif %}">
+  <section class="video-banner">
+    <div class="video-banner-content">
+      <div class="video-banner-content-inner">
+        {% if section.settings.heading != blank %}
+          {%- assign heading_tag = section.settings.heading_tag | default: 'h2' -%}
+          <{{ heading_tag }} class="video-banner-heading">{{ section.settings.heading }}</{{ heading_tag }}>
+        {% endif %}
+        
+        {% if section.settings.description != blank %}
+          <div class="video-banner-description">{{ section.settings.description }}</div>
+        {% endif %}
+        
+        {% if section.settings.button_1_text != blank or section.settings.button_2_text != blank %}
+          <div class="video-banner-buttons">
+            {% if section.settings.button_1_text != blank %}
+              <a href="{{ section.settings.button_1_link }}" class="video-banner-button video-banner-button-1">
+                {{ section.settings.button_1_text }}
+              </a>
+            {% endif %}
+            
+            {% if section.settings.button_2_text != blank %}
+              <a href="{{ section.settings.button_2_link }}" class="video-banner-button video-banner-button-2">
+                {{ section.settings.button_2_text }}
+              </a>
+            {% endif %}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if video_id != blank %}
+      <!-- YouTube Video Embed with HD parameters -->
+      <div class="video-container">
+        <iframe
+          width="100%"
+          height="500"
+          src="https://www.youtube.com/embed/{{ video_id }}?autoplay={% if section.settings.autoplay %}1{% else %}0{% endif %}&mute={% if section.settings.mute %}1{% else %}0{% endif %}&loop={% if section.settings.loop %}1{% else %}0{% endif %}&playlist={{ video_id }}{% if section.settings.autoplay %}&autohide=1{% endif %}&rel=0&modestbranding=1&vq=hd1080"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+    {% elsif section.settings.uploaded_video != blank %}
+      <!-- Uploaded Video -->
+      <div class="video-container">
+        <video
+          width="100%"
+          height="auto"
+          {% if section.settings.autoplay %}autoplay{% endif %}
+          {% if section.settings.mute %}muted{% endif %}
+          {% if section.settings.loop %}loop{% endif %}
+          {% if section.settings.show_controls %}controls{% endif %}
+          playsinline
+          preload="metadata">
+          {% comment %} Shopify returns a video object, not just a URL {% endcomment %}
+          {% if section.settings.uploaded_video.sources %}
+            {% for source in section.settings.uploaded_video.sources %}
+              <source src="{{ source.url }}" type="{{ source.mime_type }}">
+            {% endfor %}
+          {% else %}
+            {% comment %} Fallback for direct URL if needed {% endcomment %}
+            <source src="{{ section.settings.uploaded_video }}" type="video/mp4">
+          {% endif %}
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    {% else %}
+      <p>No video selected.</p>
+    {% endif %}
+  </section>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Add click to play functionality for uploaded videos
+  const videoContainers = document.querySelectorAll('.video-container');
+  
+  videoContainers.forEach(container => {
+    const video = container.querySelector('video');
+    if (!video) return;
+    
+    const overlay = document.createElement('div');
+    overlay.className = 'video-overlay';
+    overlay.innerHTML = '<div class="play-button"></div>';
+    
+    overlay.addEventListener('click', function() {
+      if (video.paused) {
+        video.play();
+        overlay.style.display = 'none';
+      } else {
+        video.pause();
+        overlay.style.display = 'flex';
+      }
+    });
+    
+    video.addEventListener('play', function() {
+      overlay.style.display = 'none';
+    });
+    
+    video.addEventListener('pause', function() {
+      overlay.style.display = 'flex';
+    });
+    
+    container.appendChild(overlay);
+  });
+  
+  // Force YouTube to use highest available quality
+  const iframes = document.querySelectorAll('iframe[src*="youtube.com"]');
+  iframes.forEach(iframe => {
+    // This will reload the iframe with quality parameters
+    iframe.src = iframe.src + '&vq=hd1080';
+  });
+});
+</script>

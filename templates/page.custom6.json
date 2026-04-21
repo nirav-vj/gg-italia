@@ -1,0 +1,599 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "settings": {
+        "enable": false,
+        "bgimage": false,
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "left"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "enable": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "featured_background_image_3xtmQz": {
+      "type": "featured-background-image",
+      "blocks": {
+        "sub_title_Vfm4kT": {
+          "type": "sub_title",
+          "settings": {
+            "title": "EXTERIOR PROJECTS",
+            "color": "#ffffff",
+            "font_size": 12,
+            "line_height": 20,
+            "letter_spacing": 10,
+            "font_weight": "600",
+            "margin": "0px 0px 50px 200px",
+            "align": "left",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 12,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 10,
+            "margin_mobi": "0px 0px 50px 0px",
+            "align_mobi": "left"
+          }
+        },
+        "title_rKAmFc": {
+          "type": "title",
+          "settings": {
+            "title": "Villa Padierna",
+            "color": "#ffffff",
+            "font_size": 63,
+            "line_height": 35,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "0px 0px 50px 200px",
+            "align": "left",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 39,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 50px 0px",
+            "align_mobi": "left"
+          }
+        },
+        "sub_title_YxC4Gp": {
+          "type": "sub_title",
+          "settings": {
+            "title": "Located in Los Flamingos, Marbella, Spain.",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "0px 0px 50px 200px",
+            "align": "left",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 16,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 50px 0px",
+            "align_mobi": "left"
+          }
+        },
+        "button_aYUc8U": {
+          "type": "button",
+          "settings": {
+            "title": "",
+            "button_link": "",
+            "border": false,
+            "border_radius": "0px 0px 0px 0px",
+            "border_width": 0,
+            "color": "#000000",
+            "background": "#ffffff",
+            "border_color": "#ffffff",
+            "color_hover": "#ffffff",
+            "background_hover": "#ed5d43",
+            "border_color_hover": "#ffffff",
+            "font_size": 15,
+            "line_height": 45,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "0px 0px 0px 200px",
+            "padding": "0px 0px 0px 0px",
+            "align": "left",
+            "font_size_mobi": 15,
+            "line_height_mobi": 15,
+            "letter_spacing_mobi": 0,
+            "border_mobi": false,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "color_mobi": "#000000",
+            "background_mobi": "#ffffff",
+            "border_color_mobi": "#ffffff",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#ed5d43",
+            "border_color_hover_mobi": "#ffffff",
+            "margin_mobi": "0px 0px 0px 0px",
+            "padding_mobi": "0px 0px 0px 0px",
+            "align_mobi": "left",
+            "bg_transparent": true,
+            "bg_hover": true,
+            "btn_icon": "shopify://shop_images/Untitled_design.png",
+            "icon_width": 35,
+            "icon_height": 35,
+            "icon_spacing": 8,
+            "icon_position": "right",
+            "icon_width_mobi": 35,
+            "icon_height_mobi": 35,
+            "icon_spacing_mobi": 6
+          }
+        }
+      },
+      "block_order": [
+        "sub_title_Vfm4kT",
+        "title_rKAmFc",
+        "sub_title_YxC4Gp",
+        "button_aYUc8U"
+      ],
+      "name": "Background Image",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "bg_color": "rgba(0,0,0,0)",
+        "padding": "300px 0",
+        "margin": "0 0 80px 0",
+        "bg_image": "shopify://shop_images/Villa-Padierna-16_d75c71ab-9974-4321-b0c4-0cb986b3ce46.jpg",
+        "width_bg": "full",
+        "border_radius": "0px 0px 0px 0px",
+        "padding_bg": "",
+        "background_fixed": false,
+        "background_size": "cover",
+        "background_pos": "center center",
+        "align_content": "left",
+        "show_overlay": true,
+        "overlay_color": "#000000",
+        "overlay_opacity": 35
+      }
+    },
+    "featured_instagram_shop_cAXtGD": {
+      "type": "featured-instagram-shop",
+      "blocks": {
+        "image_CBwV6y": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/Villa-Padierna-Los-Flamingos-Project1-qn0txzy4bnul5hy29urrzgee2ny5l3iyr5cpe3srws_07a47e90-d007-4c01-a1ce-23d213df06cd.jpg",
+            "url_lookbook": "#"
+          }
+        },
+        "image_6iPCi8": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/Kaoli-dining-chairs-qn0twcqad3liu2c2vn6a4dccne2145zvj0945o8kss_071a9233-eb46-4eed-a2f9-49cb08689ee9.jpg",
+            "url_lookbook": "#"
+          }
+        },
+        "image_TRN3dK": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/Kaoli-Zen-Tivoli-qn0txub36nmv7u696sc0khtmicpyawwkqdfsig14y4_399d4218-01c2-49c9-a2b6-805fa0d8c7a3.jpg",
+            "url_lookbook": "#"
+          }
+        },
+        "image_wW7T7K": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/Villa-Padierna-12-qn0tw813exf380iwn3559wj1ogp71oh7uczorafjnw.jpg",
+            "url_lookbook": "#"
+          }
+        },
+        "image_Lgp834": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/Villa-Padierna-13-qn0twaulzfiy6uet6md0zdtfgmbaorseuqy574bd58_46cd6b35-b7e4-4da0-b222-abb06119ae04.jpg",
+            "url_lookbook": "#"
+          }
+        },
+        "image_ECYD8j": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/Villa-Padierna-15-qn0twtnds48on1ni4uhkd92ncbqmypv1lbzusnjhos.jpg",
+            "url_lookbook": "#"
+          }
+        },
+        "image_PFQyqj": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/Villa-Padierna-16-qn0tx23xhmk9jjb7rg57hoxsoskxvzsmmhv8456y4s.jpg",
+            "url_lookbook": "#"
+          }
+        },
+        "image_gGnMXW": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/Villa-Padierna-65-qn0tv992e23hafxfa63y7nazp7gm4vn5dkuq01v424_7c5aaf33-e4fe-491c-9b17-e7a12a33e622.jpg",
+            "url_lookbook": "#"
+          }
+        }
+      },
+      "block_order": [
+        "image_CBwV6y",
+        "image_6iPCi8",
+        "image_TRN3dK",
+        "image_wW7T7K",
+        "image_Lgp834",
+        "image_ECYD8j",
+        "image_PFQyqj",
+        "image_gGnMXW"
+      ],
+      "name": "Instagram Shop",
+      "settings": {
+        "max_width": "",
+        "fullwidth": true,
+        "padding": "",
+        "margin": "100px 20px 0 20px",
+        "margin_content": "0 -4px 0 -4px",
+        "padding_item": "0 4px 0 4px",
+        "margin_item": "0 0 8px 0",
+        "navigation": true,
+        "pagination": true,
+        "infinite": true,
+        "autoplay": false,
+        "autoplay_speed": "10000",
+        "rows": 1,
+        "columns": 3,
+        "column1440": 3,
+        "column1": 3,
+        "column2": 3,
+        "column3": 1,
+        "column4": 1
+      }
+    },
+    "featured_title_i3kKKL": {
+      "type": "featured-title",
+      "blocks": {
+        "title_7zjWGz": {
+          "type": "title",
+          "settings": {
+            "title": "Villa Padierna - Los Flamingos",
+            "font": "",
+            "color": "#000000",
+            "font_size": 51,
+            "line_height": 45,
+            "letter_spacing": 1,
+            "font_weight": "600",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 32,
+            "line_height_mobi": 40,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_7zjWGz"
+      ],
+      "name": "Title",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "60px 0 22px 0",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_title_ckAHPx": {
+      "type": "featured-title",
+      "blocks": {
+        "title_rEYLm3": {
+          "type": "title",
+          "settings": {
+            "title": "Exterior design with outdoor Furniture",
+            "font": "",
+            "color": "#000000",
+            "font_size": 16,
+            "line_height": 35,
+            "letter_spacing": 0.4,
+            "font_weight": "500",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 16,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_rEYLm3"
+      ],
+      "name": "Title",
+      "settings": {
+        "max_width": "780px",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "16px 0 60px 0",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "collections_used_L9w8Dg": {
+      "type": "collections-used",
+      "blocks": {
+        "collection_mfcLAM": {
+          "type": "collection",
+          "settings": {
+            "collection": "zen",
+            "label": "Zen"
+          }
+        },
+        "collection_3HyhpJ": {
+          "type": "collection",
+          "settings": {
+            "collection": "tivoli",
+            "label": "Tivoli"
+          }
+        },
+        "collection_GEekKn": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "label": "Kaoli"
+          }
+        }
+      },
+      "block_order": [
+        "collection_mfcLAM",
+        "collection_3HyhpJ",
+        "collection_GEekKn"
+      ],
+      "name": "Collections Used",
+      "settings": {
+        "heading": "Collections Used",
+        "heading_font_size": 20,
+        "heading_font_weight": "700",
+        "section_margin": "40px 0",
+        "section_padding": "20px 15px",
+        "image": "shopify://shop_images/Villa-Padierna-Los-Flamingos-Project1-qn0txzy1isman93cg64naw31r50cnqihd37wa7f4ve.jpg",
+        "image_margin": "0",
+        "image_padding": "0",
+        "image_width": 1000,
+        "image_height": 600,
+        "collection_font_size": 18,
+        "collection_font_weight": "500",
+        "collection_text_color": "#868787",
+        "collection_gap": 18
+      }
+    },
+    "featured_collections_image_YDz3tP": {
+      "type": "featured-collections-image",
+      "blocks": {
+        "collection_VTzVmy": {
+          "type": "collection",
+          "settings": {
+            "collection": "outdoor-dining-chairs",
+            "image": "shopify://shop_images/Kaoli-dining-chair.jpg"
+          }
+        },
+        "collection_dqxbPX": {
+          "type": "collection",
+          "settings": {
+            "collection": "outdoor-sofas",
+            "image": "shopify://shop_images/Zen-sofa-3-seat-beije_2.jpg"
+          }
+        },
+        "collection_xfTM9z": {
+          "type": "collection",
+          "settings": {
+            "collection": "outdoor-coffee-tables",
+            "image": "shopify://shop_images/Zen-coffee-table-150cm_2.jpg"
+          }
+        },
+        "collection_QWbCaY": {
+          "type": "collection",
+          "settings": {
+            "collection": "outdoor-armchairs",
+            "image": "shopify://shop_images/tivoli-armchair-1.jpg"
+          }
+        },
+        "css_rdheAw": {
+          "type": "css",
+          "settings": {
+            "border_image": "50%",
+            "text_align": "center",
+            "color": "#000000",
+            "color_hover": "#000000",
+            "font_size": 16,
+            "line_height": 22,
+            "letter_spacing": 0,
+            "font_weight": "500",
+            "text_transform": "uppercase",
+            "color_mobi": "#000000",
+            "color_hover_mobi": "#000000",
+            "font_size_mobi": 16,
+            "line_height_mobi": 22,
+            "letter_spacing_mobi": 0,
+            "font_weight_mobi": "500"
+          }
+        }
+      },
+      "block_order": [
+        "collection_VTzVmy",
+        "collection_dqxbPX",
+        "collection_xfTM9z",
+        "collection_QWbCaY",
+        "css_rdheAw"
+      ],
+      "name": "Collection image",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "",
+        "navigation": true,
+        "infinite": true,
+        "autoplay": false,
+        "autoplay_speed": "10000",
+        "columns": 4,
+        "column1440": 4,
+        "column1": 4,
+        "column2": 3,
+        "column3": 1,
+        "column4": 1,
+        "effects": "none"
+      }
+    },
+    "featured_background_image_FCFagH": {
+      "type": "featured-background-image",
+      "blocks": {
+        "title_qftjgC": {
+          "type": "title",
+          "settings": {
+            "title": "Your Next Project",
+            "color": "#ffffff",
+            "font_size": 45,
+            "line_height": 35,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 25,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center"
+          }
+        },
+        "sub_title_Ec7677": {
+          "type": "sub_title",
+          "settings": {
+            "title": "Our Project Team can deliver turn key projects includinginterior design, project management and supply of indoor and outdoor furniture, fixtures, fittings and accessories.",
+            "color": "#ffffff",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "500",
+            "margin": "30px 200px",
+            "align": "center",
+            "color_mobi": "#ffffff",
+            "font_size_mobi": 16,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "25px 10px",
+            "align_mobi": "center"
+          }
+        },
+        "button_4DkfHE": {
+          "type": "button",
+          "settings": {
+            "title": "CONTACT US FOR YOUR NEXT PROJECT",
+            "button_link": "",
+            "border": false,
+            "border_radius": "0px 0px 0px 0px",
+            "border_width": 0,
+            "color": "#000000",
+            "background": "#ffffff",
+            "border_color": "#ffffff",
+            "color_hover": "#ffffff",
+            "background_hover": "#000000",
+            "border_color_hover": "#ffffff",
+            "font_size": 15,
+            "line_height": 45,
+            "letter_spacing": 1,
+            "font_weight": "600",
+            "margin": "0px 0px 0px 0px",
+            "padding": "0 50px",
+            "align": "center",
+            "font_size_mobi": 15,
+            "line_height_mobi": 15,
+            "letter_spacing_mobi": 0,
+            "border_mobi": false,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "color_mobi": "#000000",
+            "background_mobi": "#ffffff",
+            "border_color_mobi": "#ffffff",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#000000",
+            "border_color_hover_mobi": "#ffffff",
+            "margin_mobi": "0px 0px 0px 0px",
+            "padding_mobi": "10px 20px",
+            "align_mobi": "center",
+            "bg_transparent": false,
+            "bg_hover": false,
+            "icon_width": 20,
+            "icon_height": 20,
+            "icon_spacing": 8,
+            "icon_position": "right",
+            "icon_width_mobi": 16,
+            "icon_height_mobi": 16,
+            "icon_spacing_mobi": 6
+          }
+        }
+      },
+      "block_order": [
+        "title_qftjgC",
+        "sub_title_Ec7677",
+        "button_4DkfHE"
+      ],
+      "name": "Background Image",
+      "settings": {
+        "max_width": "",
+        "fullwidth": true,
+        "bg_color": "#ffffff",
+        "padding": "300px 0",
+        "margin": "100PX 0 0 0",
+        "bg_image": "shopify://shop_images/Villa-Padierna-65-qn0tv992e23hafxfa63y7nazp7gm4vn5dkuq01v424_7c5aaf33-e4fe-491c-9b17-e7a12a33e622.jpg",
+        "width_bg": "full",
+        "border_radius": "0px 0px 0px 0px",
+        "padding_bg": "",
+        "background_fixed": false,
+        "background_size": "cover",
+        "background_pos": "center center",
+        "align_content": "center",
+        "show_overlay": true,
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "featured_background_image_3xtmQz",
+    "featured_instagram_shop_cAXtGD",
+    "featured_title_i3kKKL",
+    "featured_title_ckAHPx",
+    "collections_used_L9w8Dg",
+    "featured_collections_image_YDz3tP",
+    "featured_background_image_FCFagH"
+  ]
+}

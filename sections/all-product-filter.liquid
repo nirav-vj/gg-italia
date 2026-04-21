@@ -1,0 +1,865 @@
+<section class="cf-all is-loading">
+  <style>
+    {% assign dropdown_spacing = section.settings.spacing | split: '|' %}
+    {% assign title_spacing = section.settings.title_margin | split: '|' %}
+    {% assign description_spacing = section.settings.description_margin | split: '|' %}
+
+    /* Loading state & Skeleton */
+    .cf-all.is-loading .cf-collection,
+    .cf-all.is-loading .cf-header {
+      display: none !important;
+    }
+
+    .cf-skeleton-body {
+      display: none;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+
+    .cf-all.is-loading .cf-skeleton-body {
+      display: grid;
+    }
+
+    .cf-skeleton-card {
+      background: #f0f0f0;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .cf-skeleton-image {
+      aspect-ratio: {{ section.settings.image_aspect_ratio | default: '1 / 1' }};
+      background: linear-gradient(90deg, #f0f0f0 25%, #f8f8f8 50%, #f0f0f0 75%);
+      background-size: 200% 100%;
+      animation: cf-skeleton-pulse 1.5s infinite;
+    }
+
+    .cf-skeleton-text {
+      height: 20px;
+      width: 70%;
+      margin: 15px 0;
+      background: #e0e0e0;
+      border-radius: 4px;
+    }
+
+    @keyframes cf-skeleton-pulse {
+      0% {
+        background-position: 200% 0;
+      }
+      100% {
+        background-position: -200% 0;
+      }
+    }
+
+    .cf-card {
+      overflow: hidden;
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .cf-header {
+      display: none;
+      /* JS will show this if not on a specific collection page */
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      margin-top: {{ dropdown_spacing[0] | default: '10px' }};
+      margin-bottom: {{ dropdown_spacing[1] | default: '10px' }};
+    }
+
+    /* Decoupled show_header logic */ 
+    .cf-all:not(.is-loading) .cf-header.show-header {
+      display: flex;
+    }
+
+    .cf-body {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .cf-col-title {
+      margin-top: {{ title_spacing[0] | default: '40px' }};
+      margin-bottom: {{ title_spacing[1] | default: '40px' }};
+      font-size: 25px;
+      font-weight: 600;
+      line-height: 25px;
+      font-family: Montserrat;
+      text-transform: uppercase;
+      color: #36383A;
+    }
+
+    .cf-select-description {
+      margin-top: {{ description_spacing[0] | default: '10px' }};
+      margin-bottom: {{ description_spacing[1] | default: '30px' }};
+      font-size: 16px;
+      font-family: Montserrat;
+      color: #444;
+    }
+
+    .cf-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+
+    .cf-card img {
+      width: 100%;
+      display: block;
+      background: #f7f7f7;
+    }
+
+    .cf-name {
+      margin-top: 12px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: normal;
+      font-weight: 500;
+      font-family: Montserrat;
+      color: #848990;
+      line-height:19px
+    }
+    .cf-meta {
+      font-weight: 600;
+      color: #35383A;
+    }
+
+    .cf-select-label {
+      font-family: Montserrat;
+      font-weight: bold;
+      font-size: 32px;
+      text-transform: uppercase;
+      color: #36383A;
+      padding-bottom: 20px !important;
+    }
+
+    .cf-filter {
+      max-width: 500px;
+      width: 100%;
+    }
+
+    .cf-select {
+      display: none;
+    }
+
+    .cf-custom-select {
+      position: relative;
+      border: 2px solid #35383A;
+      border-radius: 12px;
+      background: #fff;
+      font-family: inherit;
+    }
+
+    .cf-selected {
+      padding: 14px 16px;
+      font-size: 16px;
+      font-weight: 600;
+      text-transform: uppercase;
+      cursor: pointer;
+      position: relative;
+      color: #36383A;
+    }
+
+    .cf-options {
+      list-style: none !important;
+      margin: -2px;
+      padding: 0;
+      position: absolute;
+      top: 84%;
+      left: 0;
+      right: 0;
+      max-height: 380px;
+      overflow-y: auto;
+      background: #fff;
+      border: 2px solid #35383A;
+      border-top: none;
+      border-radius: 0 0 12px 12px;
+      display: none;
+      z-index: 50;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .cf-custom-select.open .cf-options {
+      display: block;
+    }
+.cf-options::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+.cf-options {
+  scrollbar-width: thin;
+  scrollbar-color: #999 transparent;
+}
+
+/* Chrome, Edge, Safari */
+.cf-options::-webkit-scrollbar {
+  width: 6px;
+}
+
+.cf-options::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cf-options::-webkit-scrollbar-thumb {
+  background-color: #999;
+  border-radius: 10px;
+}
+
+.cf-options::-webkit-scrollbar-thumb:hover {
+  background-color: #666;
+}
+
+
+    .cf-selected::after {
+      content: "";
+      position: absolute;
+      right: 16px;
+      top: 21px;
+      width: 8px;
+      height: 8px;
+      border-right: 2px solid #000;
+      border-bottom: 2px solid #000;
+      transform: rotate(45deg);
+    }
+
+    .cf-options li {
+      list-style: none !important;
+      padding: 12px 16px;
+      font-size: 16px;
+      text-transform: uppercase;
+      color: #848990 !important;
+      border-bottom: 1px solid #eee;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .cf-options li:hover {
+      background: #f5f5f5;
+      color: #000;
+    }
+
+    .cf-options .cf-reset {
+      font-weight: 600;
+      padding: 12px 16px;
+      color: #36383A !important;
+      cursor: pointer;
+    }
+
+    .cf-product-count {
+      margin-top: 8px;
+      font-size: 16px;
+      font-family: Montserrat;
+      font-weight: 500;
+      color: #666;
+      text-align: left;
+      text-transform: uppercase;
+      letter-spacing: normal;
+      margin-bottom: 20px;
+    }
+
+    .cf-image-wrap {
+      position: relative;
+      overflow: hidden;
+      border-radius: 8px;
+      aspect-ratio: {{ section.settings.image_aspect_ratio | default: '1 / 1' }};
+    }
+
+    .cf-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      padding: 30px 10px;
+    }
+
+    .cf-image-hover {
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+    }
+
+    .cf-card:hover .cf-image-wrap.has-hover .cf-image-main {
+      opacity: 0;
+    }
+    .cf-card:hover .cf-image-wrap.has-hover .cf-image-hover {
+      opacity: 1;
+    }
+
+    @media (max-width: 480px) {
+      .cf-grid,
+      .cf-skeleton-body {
+        {% if section.settings.apply_two_column_mobile %}
+        grid-template-columns: repeat(2, 1fr);
+        {% else %}
+        grid-template-columns: repeat(1, 1fr);
+        {% endif %}
+        gap: 15px;
+      }
+      .cf-image-wrap img {
+        {% if section.settings.apply_two_column_mobile %}
+        padding: 5px;
+        {% else %}
+        padding: 15px;
+        {% endif %}
+      }
+      .cf-image-wrap {
+        {% if section.settings.apply_two_column_mobile %}
+        aspect-ratio: {{ section.settings.image_aspect_ratio | default: '1 / 1' }};
+        {% else %}
+        aspect-ratio: 1.55 / 1;
+        {% endif %}
+        border-radius: 8px;
+        background: #F8F8F8;
+      }
+      .cf-skeleton-image {
+        {% if section.settings.apply_two_column_mobile %}
+        aspect-ratio: {{ section.settings.image_aspect_ratio | default: '1 / 1' }};
+        {% else %}
+        aspect-ratio: 1.55 / 1;
+        {% endif %}
+      }
+      .cf-select-label {
+        font-size: 24px;
+        padding-bottom: 0 !important;
+        padding-top: 0 !important;
+        text-align: center;
+      }
+      .cf-header {
+        padding-bottom: 0 !important;
+      }
+      .cf-col-title {
+        font-size: 20px;
+        margin: 30px 0 20px;
+        text-align: center !important;
+      }
+      .cf-name {
+        {% if section.settings.apply_two_column_mobile %}
+        letter-spacing: normal;
+        margin-top: 8px;
+        color: #848990 !important;
+        {% else %}
+        letter-spacing: normal;
+        margin-top: 15px;
+        color: #848990 !important;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 6px;
+        {% endif %}
+      }
+      .cf-meta {
+        {% if section.settings.apply_two_column_mobile %}
+        display: block;
+        font-size: 16px;
+        font-weight: 600;
+        color: #35383A;
+        margin-bottom: 2px;
+        {% else %}
+        display: block;
+        font-weight: 600;
+        color: #35383A;
+        margin-bottom: 0;
+        {% endif %}
+      }
+    }
+
+    /* Custom Draggable Scroller (Mobile Only) */
+    @media (max-width: 768px) {
+      .cf-scroller-track {
+        position: fixed;
+        right: 2px;
+        top: 0;
+        width: 12px;
+        height: 100vh;
+        background: transparent;
+        z-index: 10000;
+        display: none;
+        transition: opacity 0.3s ease;
+        touch-action: none;
+      }
+
+      .cf-scroller-track::before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 10px;
+        bottom: 10px;
+        width: 2px;
+        background: rgba(0,0,0,0.05);
+        border-radius: 10px;
+        transform: translateX(-50%);
+      }
+
+      body:not(.menu-mobile--open) .cf-all:not(.is-loading) .cf-scroller-track {
+        display: block;
+      }
+
+      .cf-scroller-handle {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 10px;
+        height: 34px;
+        background: #35383A;
+        border-radius: 3px;
+        cursor: grab;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background 0.25s;
+      }
+
+      .cf-scroller-handle:active {
+        cursor: grabbing;
+        background: #000;
+        height: 40px;
+      }
+
+      .cf-scroller-handle::after {
+        content: "";
+        width: 2px;
+        height: 12px;
+        background: rgba(255, 255, 255, 0.4);
+        border-radius: 1px;
+      }
+    }
+  </style>
+
+  <div class="cf-header container py-5 dropdown-header-{{ section.id }}">
+    <h1 class="cf-select-label py-5">
+      {{ 'sections.collection_filter.discover_text' | t }}
+    </h1>
+    <div class="cf-filter">
+      <!-- Custom UI -->
+      <div class="cf-custom-select">
+        <div class="cf-selected">ALL PRODUCTS</div>
+        <ul class="cf-options">
+          <li class="cf-reset" data-value="all">
+            RESET FILTERS
+          </li>
+          {% for c in section.settings.collections %}
+            {% if section.settings.show_empty_collection or c.products.size > 0 %}
+              <li data-value="collection-{{ c.id }}">
+                {{ c.title | replace: 'Outdoor', ' ' }}
+              </li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </div>
+      <!-- Real select (hidden, used for logic) -->
+      <select id="cf-select-{{ section.id }}" class="cf-select">
+        <option value="all">ALL PRODUCTS</option>
+        {% for c in section.settings.collections %}
+          {% if section.settings.show_empty_collection or c.products.size > 0 %}
+            <option value="collection-{{ c.id }}">{{ c.title }}</option>
+          {% endif %}
+        {% endfor %}
+      </select>
+    </div>
+  </div>
+
+  <!-- Draggable Scroller -->
+  <div class="cf-scroller-track" id="cf-scroller-track-{{ section.id }}">
+    <div class="cf-scroller-handle" id="cf-scroller-handle-{{ section.id }}"></div>
+  </div>
+
+  <div class="cf-body container">
+    <!-- Skeleton Loader -->
+    <div class="cf-skeleton-body">
+      {% for i in (1..8) %}
+        <div class="cf-skeleton-card">
+          <div class="cf-skeleton-image"></div>
+          <div class="cf-skeleton-text"></div>
+        </div>
+      {% endfor %}
+    </div>
+
+    <!-- Actual Content -->
+    {% for c in section.settings.collections %}
+      {% if section.settings.show_empty_collection or c.products.size > 0 %}
+        <div class="cf-collection collection-{{ c.id }}" data-collection="{{ c.id }}">
+          {% if section.settings.show_heading %}
+            <h1 class="cf-col-title" style="text-align: {{ section.settings.title_alignment }};">
+              {{ c.title }}
+            </h1>
+          {% endif %}
+          {% if section.settings.show_description %}
+            <p class="cf-select-description" style="text-align: {{ section.settings.description_alignment }};">
+              {{ section.settings.seo_description }}
+            </p>
+          {% endif %}
+
+          {% if section.settings.show_product_conter %}
+            {% if c.products.size > 0 %}
+              <div class="cf-product-count">
+                {{ c.products.size }} products
+              </div>
+            {% endif %}
+          {% endif %}
+
+          <div class="cf-grid">
+            {% if c.products.size > 0 %}
+              {% for product in c.products %}
+                <div class="cf-card">
+                  <a href="{{ product.url }}">
+                    {% if product.featured_image %}
+                      {% assign has_second_image = false %}
+                      {% if product.images.size > 1 %}
+                        {% assign has_second_image = true %}
+                      {% endif %}
+
+                      <div class="cf-image-wrap {% if has_second_image %}has-hover{% endif %}">
+                        <img
+                          class="cf-image-main"
+                          src="{{ product.featured_image | image_url: width: 600 }}"
+                          alt="{{ product.title }}"
+                          loading="lazy"
+                          decoding="async"
+                          width="100%"
+                          height="100%">
+                        {% if has_second_image %}
+                          <img
+                            class="cf-image-hover"
+                            src="{{ product.images[1] | image_url: width: 600 }}"
+                            alt="{{ product.title }}"
+                            loading="lazy"
+                            decoding="async"
+                            width="100%"
+                            height="100%">
+                        {% endif %}
+                      </div>
+                    {% endif %}
+
+                    <div class="cf-name {% if section.settings.stack_product_titles %}stacked-titles{% endif %}">
+                      {% if section.settings.show_collection_name %}
+                        <span class="cf-meta">{{ product.metafields.custom.collection_name | upcase }}</span>
+                      {% endif %}
+                      {% if section.settings.stack_product_titles %}
+                      <span class="cf-title-text">{{ product.title | replace: product.metafields.custom.collection_name, "" | capitalize }}</span>
+                      {% else %}
+                      <span class="cf-title-text">{{ product.title | replace: product.metafields.custom.collection_name, "" }}</span>
+                      {% endif %}
+                    </div>
+                  </a>
+                </div>
+              {% endfor %}
+            {% else %}
+              <div class="cf-name text-center">Not found products.</div>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const root = document.querySelector('.cf-all');
+        const dropdown = document.querySelector("#cf-select-{{ section.id }}");
+        const dropdownHeader = document.querySelector(".dropdown-header-{{ section.id }}");
+        const blocks = document.querySelectorAll('.cf-collection');
+        const customSelect = document.querySelector('.cf-custom-select');
+
+        if (!dropdown) {
+             root.classList.remove('is-loading');
+             return;
+        }
+
+        // Custom selector logic
+        if (customSelect) {
+            const selected = customSelect.querySelector('.cf-selected');
+            const items = customSelect.querySelectorAll('.cf-options li[data-value]');
+
+            selected.addEventListener('click', (e) => {
+                e.stopPropagation();
+                customSelect.classList.toggle('open');
+            });
+
+            items.forEach(item => {
+                item.addEventListener('click', () => {
+                    const value = item.dataset.value;
+                    selected.textContent = item.classList.contains('cf-reset') ? 'ALL PRODUCTS' : item.textContent.trim();
+                    dropdown.value = value;
+                    dropdown.dispatchEvent(new Event('change'));
+                    customSelect.classList.remove('open');
+                });
+            });
+
+            document.addEventListener('click', () => customSelect.classList.remove('open'));
+        }
+
+        function filterCollections(val) {
+            blocks.forEach(b => {
+                if (val === 'all') {
+                    b.style.display = ''; 
+                } else {
+                    b.style.display = b.classList.contains(val) ? '' : 'none';
+                }
+            });
+        }
+
+        const pathSegments = window.location.pathname.split('/').filter(Boolean);
+        const lastSegment = pathSegments[pathSegments.length - 1];
+        let found = false;
+
+        for (let opt of dropdown.options) {
+            const formattedText = opt.textContent.toLowerCase().trim().replace(/\s+/g, '-');
+            if (opt.value === `collection-${lastSegment}` || formattedText === lastSegment) {
+                dropdown.value = opt.value;
+                if (customSelect) {
+                    customSelect.querySelector('.cf-selected').textContent = opt.textContent.trim().toUpperCase();
+                }
+                filterCollections(opt.value);
+                found = true;
+                break;
+            }
+        }
+
+        if (!found) {
+            dropdown.value = 'all';
+            filterCollections('all');
+            if (dropdownHeader) dropdownHeader.classList.add('show-header');
+        } else if (dropdownHeader) {
+            dropdownHeader.classList.remove('show-header');
+        }
+
+        dropdown.addEventListener('change', e => filterCollections(e.target.value));
+        
+        // Final reveal to prevent FOUC / transition from skeleton
+        setTimeout(() => {
+            root.classList.remove('is-loading');
+        }, 300);
+
+        // --- Custom Draggable Scroller Logic (Mobile Only) ---
+        const track = document.getElementById('cf-scroller-track-{{ section.id }}');
+        const handle = document.getElementById('cf-scroller-handle-{{ section.id }}');
+
+        if (track && handle && window.innerWidth <= 768) {
+            let isDragging = false;
+            let startY = 0;
+            let startHandleTop = 0;
+
+            const updateHandlePos = () => {
+                if (isDragging) return;
+                const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+                if (totalHeight <= 0) {
+                    track.style.opacity = '0';
+                    track.style.pointerEvents = 'none';
+                    return;
+                }
+                track.style.opacity = '1';
+                track.style.pointerEvents = 'auto';
+                
+                const scrollPercent = window.scrollY / totalHeight;
+                const maxTop = track.clientHeight - handle.clientHeight;
+                handle.style.top = (scrollPercent * maxTop) + 'px';
+            };
+
+            // Sync on scroll
+            window.addEventListener('scroll', () => {
+                window.requestAnimationFrame(updateHandlePos);
+            }, { passive: true });
+
+            // Initial sync
+            setTimeout(updateHandlePos, 1000);
+
+            const move = (e) => {
+                if (!isDragging) return;
+                e.preventDefault();
+                const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+                const deltaY = clientY - startY;
+                const maxTop = track.clientHeight - handle.clientHeight;
+                let newTop = startHandleTop + deltaY;
+                newTop = Math.max(0, Math.min(newTop, maxTop));
+                handle.style.top = newTop + 'px';
+
+                const scrollPercent = newTop / maxTop;
+                const targetScroll = scrollPercent * (document.documentElement.scrollHeight - window.innerHeight);
+                window.scrollTo(0, targetScroll);
+            };
+
+            const end = () => {
+                isDragging = false;
+                document.body.style.userSelect = '';
+                document.body.style.overflow = '';
+            };
+
+            const start = (e) => {
+                isDragging = true;
+                startY = e.touches ? e.touches[0].clientY : e.clientY;
+                startHandleTop = handle.offsetTop;
+                document.body.style.userSelect = 'none';
+                // Prevent scrolling page while dragging handle on mobile
+                if (e.touches) {
+                    // document.body.style.overflow = 'hidden';
+                }
+            };
+
+            handle.addEventListener('mousedown', start);
+            handle.addEventListener('touchstart', start, { passive: false });
+
+            document.addEventListener('mousemove', move);
+            document.addEventListener('touchmove', move, { passive: false });
+
+            document.addEventListener('mouseup', end);
+            document.addEventListener('touchend', end);
+            
+            // Re-sync on resize or content change
+            window.addEventListener('resize', updateHandlePos);
+            const observer = new MutationObserver(updateHandlePos);
+            observer.observe(document.querySelector('.cf-body'), { childList: true, subtree: true });
+        }
+    });
+  </script>
+
+  <style>
+    .cf-name.stacked-titles {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 0 !important;
+    }
+    .cf-name.stacked-titles .cf-title-text{
+      text-transform: capitalize !important;
+    }
+  </style>
+
+  {% schema %}
+    {
+      "name": "Collection Filter",
+      "settings": [
+        {
+          "type": "collection_list",
+          "id": "collections",
+          "label": "Collections to show"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_collection_name",
+          "label": "Show Collection Name",
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "show_empty_collection",
+          "label": "Show Empty Collection",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "show_heading",
+          "label": "Show Heading",
+          "default": true
+        }, {
+          "type": "checkbox",
+          "id": "show_description",
+          "label": "Show SEO Description",
+          "default": false
+        }, {
+          "type": "checkbox",
+          "id": "show_product_conter",
+          "label": "Show Product Counter",
+          "default": true
+        }, {
+          "type": "checkbox",
+          "id": "apply_two_column_mobile",
+          "label": "Apply Two Column Layout (Mobile)",
+          "default": false
+        }, {
+          "type": "text",
+          "id": "spacing",
+          "label": "Adjust Spacing(Top|Bottom)",
+          "default": "10px | 10px"
+        }, {
+          "type": "text",
+          "id": "seo_description",
+          "label": "SEO description",
+          "default": "Dining chairs where aesthetics and modern design is combined with high quality and excellent comfort."
+        }, {
+          "type": "select",
+          "id": "title_alignment",
+          "label": "Collection Title Alignment",
+          "default": "center",
+          "options": [
+            {
+              "value": "left",
+              "label": "Left"
+            }, {
+              "value": "center",
+              "label": "Center"
+            }, {
+              "value": "right",
+              "label": "Right"
+            }
+          ]
+        }, {
+          "type": "select",
+          "id": "description_alignment",
+          "label": "Description Alignment",
+          "default": "center",
+          "options": [
+            {
+              "value": "left",
+              "label": "Left"
+            }, {
+              "value": "center",
+              "label": "Center"
+            }, {
+              "value": "right",
+              "label": "Right"
+            }
+          ]
+        }, {
+          "type": "text",
+          "id": "title_margin",
+          "label": "Collection Title Margin (Top | Bottom)",
+          "default": "40px | 40px"
+        }, {
+          "type": "text",
+          "id": "description_margin",
+          "label": "Description Margin (Top | Bottom)",
+          "default": "10px | 30px"
+        }, {
+          "type": "select",
+          "id": "dropdown_alignment",
+          "label": "Dropdwon Alignment",
+          "default": "start",
+          "options": [
+            {
+              "value": "start",
+              "label": "Start"
+            }, {
+              "value": "center",
+              "label": "Center"
+            }, {
+              "value": "end",
+              "label": "End"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "image_aspect_ratio",
+          "label": "Image Aspect Ratio",
+          "default": "1 / 1"        
+        },
+        {
+          "type": "checkbox",
+          "id": "stack_product_titles",
+          "label": "Stack Product Titles & Capitalize",
+          "default": true
+        }
+      ],
+      "presets": [
+        {
+          "name": "Collection Filter"
+        }
+      ]
+    }
+  {% endschema %}
+</section>

@@ -1,0 +1,68 @@
+
+.wpbingo-section--three-banner .group-banner {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+.wpbingo-section--three-banner .group-banner .banner-left {
+  width: 55.783%;
+}
+.wpbingo-section--three-banner .group-banner .banner-right {
+  width: 44.217%;
+}
+.wpbingo-section--three-banner .featured-banner{
+  padding: 15px;
+}
+.wpbingo-section--three-banner .featured-banner img{
+  border-radius: 10px;
+}
+.wpbingo-section--three-banner .featured-banner .banner-wrapper-infor{
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  padding: 0 90px 60px;
+}
+.wpbingo-section--three-banner .banner-1 .banner-wrapper-infor {
+  padding: 0 30px 140px;
+  text-align: center;
+}
+.wpbingo-section--three-banner .bwp-button {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+  border: 0;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+.wpbingo-section--three-banner .bwp-button:before {
+  position: absolute;
+  right: 0;
+  content: "";
+  height: 100%;
+  width: 0;
+  top: 0;
+  z-index: -1;
+}
+.wpbingo-section--three-banner .bwp-button:hover:before {
+  width: 100%;
+}
+@media (max-width: 1199px) {
+  .wpbingo-section--three-banner .featured-banner .banner-wrapper-infor {
+    padding: 30px 20px;
+  }
+  .wpbingo-section--three-banner .group-banner {
+    margin: 0 -7.5px;
+  }
+  .wpbingo-section--three-banner .featured-banner{
+    padding: 7.5px;
+  }
+}
+@media (max-width: 767px) {
+	.wpbingo-section--three-banner .group-banner .banner-left {
+    width: 100%;
+  }
+  .wpbingo-section--three-banner .group-banner .banner-right {
+    width: 100%;
+  }
+}

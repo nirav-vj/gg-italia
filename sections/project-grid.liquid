@@ -1,0 +1,514 @@
+<section class="project-grid-container {% if section.settings.full_width %}full-width{% else %}container{% endif %}">
+  <div class="project-grid">
+    {% for block in section.blocks %}
+      <div class="project-grid-item image-parent" {{ block.shopify_attributes }}>
+        {% if block.settings.link != blank %}
+          <a href="{{ block.settings.link }}" class="project-grid-link">
+        {% endif %}
+        {% if section.settings.text_position == 'top' %}
+          <div class="project-grid-text {% if block.settings.text != blank %}not-available-text{% endif %}" style="
+                                 margin: {{ section.settings.text_margin }};
+                                 padding: {{ section.settings.text_padding }};
+                                 font-size: {{ section.settings.text_size }}px;
+                                 font-weight: {{ section.settings.text_weight }};
+                                 color: {{ section.settings.text_color }};
+                                 ">
+            {% if block.settings.text != blank %}
+              {{ block.settings.text }}
+            {% endif %}
+          </div>
+        {% endif %}
+
+        <div class="project-grid-image bwp-effect-{{ section.settings.effects }}">
+          {% if block.settings.image != blank %}
+            <img
+              src="{{ block.settings.image | image_url: width: block.settings.image_width, height: block.settings.image_height }}"
+              alt="{{ block.settings.text | strip_html | escape }}"
+              class="image"
+              {% if section.settings.use_block_image_dimensions %}
+                style="width: {{ block.settings.image_width }}px; height: {{ block.settings.image_height }}px; object-fit: cover;"
+              {% else %}
+                style="object-fit: cover; height: 100% !important;"
+              {% endif %}
+              height="100%"
+              width="100%">
+          {% endif %}
+        </div>
+
+        {% if section.settings.show_project_name %}
+          <div class="project-grid-title {% if section.settings.stack_titles %}stacked-titles{% endif %}" style="
+            margin: {{ section.settings.text_margin }};
+            padding: {{ section.settings.text_padding }};
+            font-size: {{ section.settings.text_size }}px;
+            font-weight: {{ section.settings.text_weight }};
+            color: {{ section.settings.text_color }};
+            ">
+            <span style="font-weight: 600;">{{ block.settings.project_name }}</span>
+            <span style="font-weight: 600;" class="project-grid-location ">{{ block.settings.project_location }}</span>
+          </div>
+        {% else %}
+          {% if section.settings.text_position == 'bottom' %}
+            <div class="project-grid-text {% if block.settings.text != blank %}not-available-text{% endif %}" style="
+                                 margin: {{ section.settings.text_margin }};
+                                 padding: {{ section.settings.text_padding }};
+                                 font-size: {{ section.settings.text_size }}px;
+                                 font-weight: {{ section.settings.text_weight }};
+                                 color: {{ section.settings.text_color }};
+                                 ">
+              {% if block.settings.text != blank %}
+                {{ block.settings.text }}
+              {% endif %}
+            </div>
+          {% endif %}
+        {% endif %}
+        {% if block.settings.link != blank %}
+          </a>{% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+  {
+    "name": "Project Grid",
+    "settings": [
+      {
+        "type": "text",
+        "id": "max_width",
+        "label": "Max Width",
+        "default": "1200px"
+      },
+      {
+        "type": "text",
+        "id": "padding",
+        "label": "Padding",
+        "default": "40px 15px"
+      },
+      {
+        "type": "checkbox",
+        "id": "full_width",
+        "label": "Full width section",
+        "default": false
+      },
+      {
+        "type": "select",
+        "id": "effects",
+        "label": "Effects",
+        "options": [
+          {
+            "value": "none",
+            "label": "None"
+          },
+          {
+            "value": "grow",
+            "label": "Grow"
+          },
+          {
+            "value": "shrink",
+            "label": "Shrink"
+          },
+          {
+            "value": "pulse",
+            "label": "Pulse"
+          }, {
+            "value": "pulse-grow",
+            "label": "Pulse Grow"
+          }, {
+            "value": "pulse-shrink",
+            "label": "Pulse Shrink"
+          }, {
+            "value": "push",
+            "label": "Push"
+          }, {
+            "value": "pop",
+            "label": "Pop"
+          }, {
+            "value": "bounce-in",
+            "label": "Bounce In"
+          }, {
+            "value": "bounce-out",
+            "label": "Bounce Out"
+          }, {
+            "value": "rotate",
+            "label": "Rotate"
+          }, {
+            "value": "grow-rotate",
+            "label": "Grow Rotate"
+          }, {
+            "value": "float",
+            "label": "Float"
+          }, {
+            "value": "sink",
+            "label": "Sink"
+          }, {
+            "value": "bob",
+            "label": "Bob"
+          }, {
+            "value": "hang",
+            "label": "Hang"
+          }, {
+            "value": "skew",
+            "label": "Skew"
+          }, {
+            "value": "skew-forward",
+            "label": "Skew Forward"
+          }, {
+            "value": "skew-backward",
+            "label": "Skew Backward"
+          }, {
+            "value": "wobble-vertical",
+            "label": "Wobble Vertical"
+          }, {
+            "value": "wobble-horizontal",
+            "label": "Wobble Horizontal"
+          }, {
+            "value": "wobble-to-bottom-right",
+            "label": "Wobble To Bottom Right"
+          }, {
+            "value": "wobble-to-top-right",
+            "label": "Wobble To Top Right"
+          }, {
+            "value": "wobble-top",
+            "label": "Wobble Top"
+          }, {
+            "value": "wobble-bottom",
+            "label": "Wobble Bottom"
+          }, {
+            "value": "wobble-skew",
+            "label": "Wobble Skew"
+          }, {
+            "value": "buzz",
+            "label": "Buzz"
+          }, {
+            "value": "buzz-out",
+            "label": "Buzz Out"
+          }
+        ],
+        "default": "none"
+      }, {
+        "type": "checkbox",
+        "id": "show_project_name",
+        "label": "Show Project Name",
+        "default": false
+      }, {
+        "type": "text",
+        "id": "aspect_ratio",
+        "label": "Aspect Ratio",
+        "placeholder": "3/2 | 3/2 | 2/2 | 1/1",
+        "default": "3/2",
+        "info": "Screen: desktop | 1200px | 991px | 767px"
+      }, {
+        "type": "checkbox",
+        "id": "use_block_image_dimensions",
+        "label": "Use block image width/height",
+        "default": false
+      }, {
+        "type": "checkbox",
+        "id": "use_grid",
+        "label": "Use Grid Layout",
+        "default": false
+      }, {
+        "type": "text",
+        "id": "grid_columns",
+        "label": "Grid Columns",
+        "placeholder": "3 | 3 | 2 | 1",
+        "default": "3",
+        "info": "Screen: desktop | 1200px | 991px | 767px"
+      },
+      {
+        "type": "checkbox",
+        "id": "stack_titles",
+        "label": "Stack Titles & Capitalize",
+        "default": false
+      }, {
+        "type": "select",
+        "id": "text_position",
+        "label": "Text Position",
+        "options": [
+          {
+            "value": "top",
+            "label": "Top"
+          }, {
+            "value": "bottom",
+            "label": "Bottom"
+          }
+        ],
+        "default": "bottom"
+      }, {
+        "type": "range",
+        "id": "text_size",
+        "label": "Text Font Size (px)",
+        "min": 10,
+        "max": 60,
+        "step": 1,
+        "default": 16
+      }, {
+        "type": "select",
+        "id": "text_weight",
+        "label": "Text Font Weight",
+        "options": [
+          {
+            "value": "normal",
+            "label": "Normal"
+          }, {
+            "value": "bold",
+            "label": "Bold"
+          }, {
+            "value": "lighter",
+            "label": "Light"
+          }, {
+            "value": "600",
+            "label": "Semi Bold"
+          }
+        ],
+        "default": "normal"
+      }, {
+        "type": "color",
+        "id": "text_color",
+        "label": "Text Color",
+        "default": "#000000"
+      }, {
+        "type": "text",
+        "id": "text_margin",
+        "label": "Text Margin (CSS)",
+        "default": "10px 0"
+      }, {
+        "type": "text",
+        "id": "text_padding",
+        "label": "Text Padding (CSS)",
+        "default": "0"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "project",
+        "name": "Project Item",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Project Image"
+          },
+          {
+            "type": "range",
+            "id": "image_width",
+            "label": "Image Width (px)",
+            "min": 100,
+            "max": 1000,
+            "step": 20,
+            "default": 600
+          },
+          {
+            "type": "url",
+            "id": "link",
+            "label": "Project Link"
+          },
+          {
+            "type": "range",
+            "id": "image_height",
+            "label": "Image Height (px)",
+            "min": 100,
+            "max": 1000,
+            "step": 20,
+            "default": 400
+          }, {
+            "type": "richtext",
+            "id": "text",
+            "label": "Project Text",
+            "default": "<p>Your text here</p>"
+          }, {
+            "type": "text",
+            "id": "project_name",
+            "label": "Project Name",
+            "default": "Project Name"
+          }, {
+            "type": "text",
+            "id": "project_location",
+            "label": "Project Location",
+            "default": "Project Location"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Project Grid",
+        "category": "Custom"
+      }
+    ]
+  }
+{% endschema %}
+
+{% stylesheet %}
+  .project-grid-container.full-width {
+    width: 100%;
+    padding: 40px 20px;
+  }
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  .project-grid-item {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .project-grid-image img {
+    display: block;
+    max-width: 100%;
+    transition: all 0.3s ease-in-out;
+    border-radius: 10px;
+  }
+  .project-grid-image img {
+    display: block;
+    max-width: 100%;
+    transition: all 0.3s ease-in-out;
+  }
+  .project-grid-image {
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 12px;
+  }
+
+  .project-grid-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transform: scale(1);
+    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform;
+    backface-visibility: hidden;
+  }
+  .project-grid-item:hover .project-grid-image img {
+    transform: scale(1.08);
+  }
+
+  @media (max-width: 768px) {
+    .project-grid-item {
+      display: block;
+    }
+
+    .project-grid-image img {
+      width: 100% !important;
+    }
+
+  }
+
+{% endstylesheet %}
+
+<style>
+  {% assign aspect_ratio_settings = section.settings.aspect_ratio | split: "|" %}
+  
+  {%- if aspect_ratio_settings[0] != blank -%}
+    #shopify-section-{{ section.id }} .project-grid-image {
+      aspect-ratio: {{ aspect_ratio_settings[0] }};
+    }
+  {%- endif -%}
+  
+  {%- if aspect_ratio_settings[1] != blank -%}
+    @media (max-width: 1200px) {
+      #shopify-section-{{ section.id }} .project-grid-image {
+        aspect-ratio: {{ aspect_ratio_settings[1] }};
+      }
+    }
+  {%- endif -%}
+  
+  {%- if aspect_ratio_settings[2] != blank -%}
+    @media (max-width: 991px) {
+      #shopify-section-{{ section.id }} .project-grid-image {
+        aspect-ratio: {{ aspect_ratio_settings[2] }};
+      }
+    }
+  {%- endif -%}
+  
+  {%- if aspect_ratio_settings[3] != blank -%}
+    @media (max-width: 767px) {
+      #shopify-section-{{ section.id }} .project-grid-image {
+        aspect-ratio: {{ aspect_ratio_settings[3] }};
+      }
+    }
+  {%- endif -%}
+
+  {%- if section.settings.use_grid -%}
+    {% assign grid_columns = section.settings.grid_columns | split: "|" %}
+    
+    #shopify-section-{{ section.id }} .project-grid {
+      display: grid;
+      grid-template-columns: repeat({{ grid_columns[0] | default: 3 | strip }}, 1fr);
+    }
+
+    {% if grid_columns[1] != blank %}
+      @media (max-width: 1200px) {
+        #shopify-section-{{ section.id }} .project-grid {
+          grid-template-columns: repeat({{ grid_columns[1] | strip }}, 1fr);
+        }
+      }
+    {% endif %}
+
+    {% if grid_columns[2] != blank %}
+      @media (max-width: 991px) {
+        #shopify-section-{{ section.id }} .project-grid {
+          grid-template-columns: repeat({{ grid_columns[2] | strip }}, 1fr);
+        }
+      }
+    {% endif %}
+
+    {% if grid_columns[3] != blank %}
+      @media (max-width: 767px) {
+        #shopify-section-{{ section.id }} .project-grid {
+          grid-template-columns: repeat({{ grid_columns[3] | strip }}, 1fr);
+        }
+      }
+    {% endif %}
+  {%- endif -%}
+
+  #shopify-section-{{ section.id }} .project-grid-text.not-available-text {
+    padding: 0 !important;
+  }
+  #shopify-section-{{ section.id }}
+  .project-grid-text {
+    padding: 54px !important;
+  }
+  #shopify-section-{{ section.id }}
+  .project-grid-container.container {
+    max-width: {{ section.settings.max_width }};
+    margin: 0 auto;
+    padding: {{ section.settings.padding }};
+  }
+  #shopify-section-{{ section.id }}
+  .project-grid-title {
+    padding: 1.image-wrapper2px 0 !important;
+    font-size: 16px !important; 
+    text-transform: uppercase;
+    text-align: start;
+    width: 100%;
+    color: #000;
+    line-height: 19px;
+    letter-spacing: normal
+    margin: 0 !important;
+  }
+    #shopify-section-{{ section.id }} .project-grid-title.stacked-titles {
+    display: flex;
+    flex-direction: column;
+  }
+   #shopify-section-{{ section.id }} .project-grid-title.stacked-titles .project-grid-location{
+  text-transform: capitalize;
+}
+  #shopify-section-{{ section.id }}
+  .project-grid-title .project-grid-location {
+    color: #848990;
+  }
+
+      @media (max-width: 768px) {
+    .project-grid-image img {
+      width: 100% !important;
+      aspect-ratio: 1 / 1;
+      height: auto !important;
+      margin: auto;
+    }
+  }
+</style>

@@ -1,0 +1,12 @@
+{%- assign categories_enable 	= section.settings.categories_enable -%}
+{%- assign categories_title 	= section.settings.categories_title -%}
+{%- assign show_count		 	= section.settings.show_count -%}
+{%- if categories_enable -%}
+	<div class="sidebar-categories js-filter filter-list">
+		<h4 class="block-sidebar__title">{{ categories_title }}</h4>
+		{%- render 'collection-categories' -%}
+	</div>
+{%- endif -%}
+{%- if section.settings.enable_filtering -%}
+	{% render 'filter-sidebar', results: collection, enable_filtering: section.settings.enable_filtering %}
+{%- endif -%}

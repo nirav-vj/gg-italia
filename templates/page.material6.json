@@ -1,0 +1,519 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "page-breadcrumb",
+      "settings": {
+        "enable": true,
+        "bgimage": true,
+        "image": "shopify://shop_images/bg-breadcrumb_2d6b0309-5c33-4c5e-b6ce-76160d129203.webp",
+        "show_pagetitle": true,
+        "show_breadcrumb": true,
+        "color_breadcrumb": "#000000",
+        "align_breadcrumb": "center"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "featured_video_QNFKqB": {
+      "type": "featured-video",
+      "name": "Video",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "full_height": false,
+        "hide_if_no_video": false,
+        "padding": "",
+        "margin": "",
+        "image": "shopify://shop_images/maxresdefault_2b423aeb-d0a3-4d5c-b3a7-193e3229b6e6.webp",
+        "enable_overlay": false,
+        "overlay_opacity": 30,
+        "video_url": "https://youtu.be/qVfA7Pc62fY",
+        "title_button": "Play"
+      }
+    },
+    "featured_title_tnEXRt": {
+      "type": "featured-title",
+      "blocks": {
+        "title_AFPf8m": {
+          "type": "title",
+          "settings": {
+            "title": "FABRIC",
+            "heading_tag": "h2",
+            "font": "",
+            "color": "#000000",
+            "font_size": 36,
+            "line_height": 35,
+            "letter_spacing": 0,
+            "font_weight": "200",
+            "margin": "60px 0 50px 0",
+            "align": "left",
+            "width": 100,
+            "color_mobi": "#000000",
+            "font_size_mobi": 22,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "30px 0 30px 0",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_AFPf8m"
+      ],
+      "name": "Title",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "",
+        "color_bg": "",
+        "width_bg": "full",
+        "padding_bg": ""
+      }
+    },
+    "featured_banner_zYAkmn": {
+      "type": "featured-banner",
+      "blocks": {
+        "image_ka4btQ": {
+          "type": "image",
+          "settings": {
+            "title": "SOUTHEND 020",
+            "image": "shopify://shop_images/Synthetic-Rattan-V06A628A250100RL24-Twisted-Hyacinth-Black-OD-5.jpg",
+            "url": "",
+            "content_position": "unset",
+            "vertical_position": "middle",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px | 0 15px | 0 15px |0 15px",
+            "width_image": "33.33% | 33.33% | 33.33% | 50%",
+            "rounded_corner": false
+          }
+        },
+        "image_84pA43": {
+          "type": "image",
+          "settings": {
+            "title": "SOUTHEND 020",
+            "image": "shopify://shop_images/Synthetic-Rattan-V06I968A251000RL24-Twisted-Hyacinth-Brown-Oak-OD-5.jpg",
+            "url": "",
+            "content_position": "unset",
+            "vertical_position": "middle",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px | 0 15px | 0 15px |0 15px",
+            "width_image": "33.33% | 33.33% | 33.33% | 50%",
+            "rounded_corner": false
+          }
+        },
+        "image_3UD6K9": {
+          "type": "image",
+          "settings": {
+            "title": "SOUTHEND 020",
+            "image": "shopify://shop_images/Synthetic-Rattan-V06S748A250100RL24-Twisted-Hyacinth-Off-White-OD-5.jpg",
+            "url": "",
+            "content_position": "unset",
+            "vertical_position": "middle",
+            "horizontal_position": "center",
+            "text_align": "center",
+            "border_radius_content": "0px 0px 0px 0px",
+            "padding_content": "0 15px",
+            "padding_image": "0 40px | 0 15px | 0 15px |0 15px",
+            "width_image": "33.33% | 33.33% | 33.33% | 50%",
+            "rounded_corner": false
+          }
+        }
+      },
+      "block_order": [
+        "image_ka4btQ",
+        "image_84pA43",
+        "image_3UD6K9"
+      ],
+      "name": "Banner",
+      "settings": {
+        "max_width": "1200px",
+        "horizontal_container": "center",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "",
+        "effect": "none"
+      }
+    },
+    "featured_content_zceC8a": {
+      "type": "featured-content",
+      "blocks": {
+        "css_zDyedA": {
+          "type": "css",
+          "settings": {
+            "color_title": "#000000",
+            "font_size_title": 29,
+            "line_height_title": 30,
+            "letter_spacing_title": 2,
+            "font_weight_title": "300",
+            "margin_title": "0px 0px 20px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 23,
+            "margin_desc": "0px 0px 0px 0px",
+            "font_icon": 14,
+            "pos_icon": 0,
+            "margin_icon": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 29,
+            "line_height_title_mobi": 30,
+            "margin_title_mobi": "0px 0px 20px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 30,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_zDyedA"
+      ],
+      "name": "Content",
+      "settings": {
+        "bg_fixed": false,
+        "bg_position": "center",
+        "bg_size": "cover",
+        "bg_width": "full",
+        "max_width": "1200px",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "0",
+        "title": "",
+        "heading_tag": "h2",
+        "desc": "Synthetic fibers are used by the leading outdoor furniture brands worldwide for manufacturing quality outdoor furniture. Natural rattan by contrast, although very strong and durable, does not survive well in outdoor settings. Natural rattan is very susceptible to moisture and ultra violet light. Even with protective finishes it deteriorates relatively quickly in the outdoor elements.",
+        "button": "",
+        "icon_title": "",
+        "button_link": "",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_content_PNETUG": {
+      "type": "featured-content",
+      "blocks": {
+        "css_HAJ9J3": {
+          "type": "css",
+          "settings": {
+            "color_title": "#000000",
+            "font_size_title": 29,
+            "line_height_title": 30,
+            "letter_spacing_title": 2,
+            "font_weight_title": "300",
+            "margin_title": "0px 0px 20px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 23,
+            "margin_desc": "0px 0px 0px 0px",
+            "font_icon": 14,
+            "pos_icon": 0,
+            "margin_icon": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 29,
+            "line_height_title_mobi": 30,
+            "margin_title_mobi": "0px 0px 20px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 30,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_HAJ9J3"
+      ],
+      "name": "Content",
+      "settings": {
+        "bg_fixed": false,
+        "bg_position": "center",
+        "bg_size": "cover",
+        "bg_width": "full",
+        "max_width": "1200px",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "0",
+        "title": "",
+        "heading_tag": "h2",
+        "desc": "We use Viro® synthetic fibers for our outdoor range. Viro® is 100% HDPE (High Density Polyethylene) which means that it is non-toxic and 100% recyclable. Viro® is used by top global designers and furniture makers throughout the world for their outdoor furniture applications and is regarded as one of the top 3 high end fiber brands. HDPE is a more closely packed structure than Low Density Polyethylene (“LDPE”) and consequently has a higher density and strength as well as excellent chemical resistance properties.",
+        "button": "",
+        "icon_title": "",
+        "button_link": "",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "image_text_section_Ed6WMP": {
+      "type": "image-text-section",
+      "name": "Image and Text Section",
+      "settings": {
+        "image": "shopify://shop_images/Baoli-Ratten.jpg",
+        "full_width": true,
+        "image_width": 50,
+        "image_position": "left",
+        "heading": "",
+        "heading_tag": "h2",
+        "text": "<p>The key characteristics of the HDPE synthetic weave are:</p><ul><li>UV Resistant</li><li>Resistant to chlorine, salt, suntan creams and oils•Colour-fast and will not fade</li><li>Weatherproof, will not stain from water or dirt and is not vulnerable to rot, mould or mildew</li><li>Extremely durable, will not warp or crack</li><li>Ease of maintenance</li><li>100% recyclable</li></ul>",
+        "link": "",
+        "link_text": "READ MORE"
+      }
+    },
+    "featured_image_with_text_Lj3nJi": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_bB3dJ3": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#ffffff",
+            "bg_radius": "20px",
+            "bg_radius_mobile": "20px",
+            "container_bg_radius": "20px",
+            "container_bg_radius_mobile": "20px",
+            "color_title": "#000000",
+            "font_size_title": 36,
+            "line_height_title": 40,
+            "letter_spacing_title": 0,
+            "font_weight_title": "200",
+            "margin_title": "0px 0px 40px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 24,
+            "margin_desc": "0px 0px 0px 0px",
+            "margin_desc_laptop": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "border_2": false,
+            "border_width_2": 0,
+            "bg_button_2": "",
+            "color_button_2": "#000000",
+            "border_color_button_2": "#dddddd",
+            "bg_hover_button_2": "",
+            "color_hover_button_2": "#000000",
+            "border_color_hover_button_2": "#dddddd",
+            "border_radius_2": "0px 0px 0px 0px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 22,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "0px 0px 0px 0px",
+            "font_size_title_mobi": 30,
+            "line_height_title_mobi": 40,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 25,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px",
+            "border_radius_2_mobi": "0px 0px 0px 0px",
+            "border_width_2_mobi": 0,
+            "font_size_button_2_mobi": 16,
+            "line_height_button_2_mobi": 22,
+            "padding_button_2_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_bB3dJ3"
+      ],
+      "disabled": true,
+      "name": "Image with text",
+      "settings": {
+        "max_width": "1200px",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "left",
+        "vertical_alignment": "center",
+        "image_position": "left",
+        "padding": "",
+        "margin": "80px 0 |50px 0 |50px 0 | 30px 0",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "",
+        "heading_tag": "h2",
+        "desc": "<p>The key characteristics of the HDPE synthetic weave are:</p><ul><li>UV Resistant</li><li>Resistant to chlorine, salt, suntan creams and oils•Colour-fast and will not fade</li><li>Weatherproof, will not stain from water or dirt and is not vulnerable to rot, mould or mildew</li><li>Extremely durable, will not warp or crack•Ease of maintenance</li><li>100% recyclable</li></ul>",
+        "content_font_weight": "300",
+        "button_margin": "0",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "",
+        "button_link": "",
+        "image": "shopify://shop_images/Baoli-Ratten.jpg",
+        "button_2_check": false,
+        "button_2": "Learn more",
+        "button_2_link": "",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": false,
+        "download_catalogue_label": "DOWNLOAD CATALOGUE",
+        "download_catalogue_link": "",
+        "download_catalogue_desc": "<p>Explore our catalogue by clicking the download button below.</p>",
+        "download_catalogue_fullwidth": false
+      }
+    },
+    "featured_content_dt88zg": {
+      "type": "featured-content",
+      "blocks": {
+        "css_XzFRyw": {
+          "type": "css",
+          "settings": {
+            "color_title": "#000000",
+            "font_size_title": 29,
+            "line_height_title": 30,
+            "letter_spacing_title": 0,
+            "font_weight_title": "300",
+            "margin_title": "0px 0px 20px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 23,
+            "margin_desc": "0px 0px 0px 0px",
+            "font_icon": 14,
+            "pos_icon": 0,
+            "margin_icon": "0px 0px 0px 0px",
+            "border": false,
+            "border_width": 0,
+            "bg_button": "",
+            "color_button": "#000000",
+            "border_color_button": "#dddddd",
+            "bg_hover_button": "",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#dddddd",
+            "border_radius": "0px 0px 0px 0px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "0px 0px 0px 0px",
+            "font_size_title_mobi": 29,
+            "line_height_title_mobi": 30,
+            "margin_title_mobi": "0px 0px 20px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 30,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "border_radius_mobi": "0px 0px 0px 0px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_XzFRyw"
+      ],
+      "name": "Content",
+      "settings": {
+        "bg_fixed": false,
+        "bg_position": "center",
+        "bg_size": "cover",
+        "bg_width": "full",
+        "max_width": "1200px",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "50px 0 40px 0 | 0 0 40px 0 | 0 0 40px 0 | 0",
+        "title": "Care",
+        "heading_tag": "h2",
+        "desc": "Clean with a soft brush and warm mild soapy water to remove any dust and dirt and then rinse with clean cold water from a bucket or garden hose. Take care not to damage the fiber with sharp objects.\nWe recommend you do not use water blasters or other pressure washers.",
+        "button": "",
+        "icon_title": "",
+        "button_link": "",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "featured_video_QNFKqB",
+    "featured_title_tnEXRt",
+    "featured_banner_zYAkmn",
+    "featured_content_zceC8a",
+    "featured_content_PNETUG",
+    "image_text_section_Ed6WMP",
+    "featured_image_with_text_Lj3nJi",
+    "featured_content_dt88zg"
+  ]
+}

@@ -1,0 +1,1884 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "video_banner_3gcGYX": {
+      "type": "video-banner",
+      "disabled": true,
+      "custom_css": [
+        "@media (max-width: 768px) {.video-banner-content {display: none; }}",
+        "@media (max-width: 470px) {.video-container iframe, .video-container video {min-height: auto; }}"
+      ],
+      "name": "Video Banner",
+      "settings": {
+        "full_width": true,
+        "content_position": "bottom-left",
+        "content_width": 40,
+        "content_bg_color": "rgba(0,0,0,0)",
+        "content_padding": 30,
+        "content_margin": 50,
+        "content_border_radius": 0,
+        "heading": "Welcome to G&G ITALIA",
+        "heading_tag": "h2",
+        "heading_color": "#ffffff",
+        "heading_size": "large",
+        "heading_weight": "bold",
+        "heading_margin_bottom": 20,
+        "description": "Furniture that blends durability with everyday elegance.",
+        "description_color": "#ffffff",
+        "description_size": "medium",
+        "description_margin_bottom": 30,
+        "button_1_text": "Explore Now",
+        "button_1_link": "shopify://collections/sienna",
+        "button_1_bg_color": "#ffffff",
+        "button_1_text_color": "#000000",
+        "button_1_border_color": "#ffffff",
+        "button_1_style": "solid",
+        "button_1_border_radius": 0,
+        "button_1_padding": 10,
+        "button_2_text": "",
+        "button_2_link": "",
+        "button_2_bg_color": "rgba(0,0,0,0)",
+        "button_2_text_color": "#ffffff",
+        "button_2_border_color": "#ffffff",
+        "button_2_style": "outline",
+        "button_2_border_radius": 0,
+        "button_2_padding": 10,
+        "uploaded_video": "shopify://files/videos/11294-229221031.mp4",
+        "youtube_url": "",
+        "autoplay": true,
+        "mute": true,
+        "loop": true,
+        "show_controls": false,
+        "video_quality": "maxresdefault"
+      }
+    },
+    "video_with_image_hncKLq": {
+      "type": "video-with-image",
+      "name": "Video / Image Section",
+      "settings": {
+        "video": "shopify://files/videos/Website-Hero-Video-02.mp4",
+        "full_width": true,
+        "video_text": false,
+        "max_width": 1200,
+        "height_desktop": "91vh",
+        "height_laptop": "80vh",
+        "height_tablet": "60vh",
+        "height_mobile": "30vh",
+        "desktop_margin": "",
+        "mobile_margin": "",
+        "overlay_text": "",
+        "overlay_opacity": 0,
+        "text_font_size": 64,
+        "text_font_size_mobile": 32,
+        "text_font_weight": "700",
+        "text_transform": "uppercase",
+        "text_line_height": 1.3,
+        "text_letter_spacing": 5,
+        "text_align": "center"
+      }
+    },
+    "custom_slideshow_rJBNUH": {
+      "type": "custom-slideshow",
+      "blocks": {
+        "image_MbxRVQ": {
+          "type": "image",
+          "settings": {
+            "block_image": "shopify://shop_images/banner.jpg"
+          }
+        },
+        "image_BXLJiK": {
+          "type": "image",
+          "settings": {
+            "block_image": "shopify://shop_images/GG-ITALIA_outdoor-furniture-qn0tsfqt3f0yggbxbidfdd06tu72ghdc66v45virfi_6fdc900e-b8ee-49a0-84ef-b48d1fda6495.jpg"
+          }
+        },
+        "image_AbJ4aw": {
+          "type": "image",
+          "settings": {
+            "block_image": "shopify://shop_images/GG-ITALIA_material-qn0t9cmsbiwcpi1zrrd58oe8l69r5qljvpz6cltjry.jpg"
+          }
+        },
+        "image_RKmdxW": {
+          "type": "image",
+          "settings": {
+            "block_image": "shopify://shop_images/luxury-outdoor-furniture-by-GG-Italia-qn0u1kqbjfjbbz21ygkum1ziqp5jajne3f724pyyxq.jpg"
+          }
+        },
+        "image_gpPmgY": {
+          "type": "image",
+          "settings": {
+            "block_image": "shopify://shop_images/luxury-outdoor-furniture-by-GG-Italia2-qn0u5c32vkolrtlg0334l3twa6me2ykqm14z8kea1q.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MbxRVQ",
+        "image_BXLJiK",
+        "image_AbJ4aw",
+        "image_RKmdxW",
+        "image_gpPmgY"
+      ],
+      "disabled": true,
+      "name": "Fullscreen Slideshow",
+      "settings": {
+        "background_color": "",
+        "custom_class": "custom-slideshow",
+        "custom_max_width": "100%",
+        "height_desktop": "800px",
+        "height_laptop_sm": "650px",
+        "height_laptop": "580px",
+        "height_tablet": "500px",
+        "height_mobile": "300px",
+        "progress_bar_line_width": "200px",
+        "custom_padding": "",
+        "container_margin": "0px",
+        "show_arrows": true,
+        "show_pagination": false,
+        "show_progress_line": true,
+        "use_collection_images_on_products": false,
+        "use_collection_images_on_collection": false,
+        "progress_line_color": "#ffffff",
+        "autoplay_delay": 5000
+      }
+    },
+    "slideshow_rDLwAF": {
+      "type": "slideshow",
+      "blocks": {
+        "image_NGEnKq": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/banner.jpg",
+            "size_img": "fill",
+            "pos_img": "center_center",
+            "caption_width": "",
+            "vertical_align": "middle",
+            "horizontal_align": "left",
+            "align": "left",
+            "padding": "0% 0% 0% 0%",
+            "size_img_mobi": "cover",
+            "pos_img_mobi": "center_center",
+            "disable_absolute": true,
+            "vertical_align_mobi": "middle",
+            "horizontal_align_mobi": "left",
+            "align_mobi": "left",
+            "padding_mobi": "0% 0% 0% 0%"
+          }
+        },
+        "image_WxRM3T": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/GG-ITALIA_outdoor-furniture-qn0tsfqt3f0yggbxbidfdd06tu72ghdc66v45virfi_6fdc900e-b8ee-49a0-84ef-b48d1fda6495.jpg",
+            "size_img": "cover",
+            "pos_img": "center_center",
+            "caption_width": "",
+            "vertical_align": "middle",
+            "horizontal_align": "left",
+            "align": "left",
+            "padding": "0% 0% 0% 0%",
+            "size_img_mobi": "cover",
+            "pos_img_mobi": "center_center",
+            "disable_absolute": true,
+            "vertical_align_mobi": "middle",
+            "horizontal_align_mobi": "left",
+            "align_mobi": "left",
+            "padding_mobi": "0% 0% 0% 0%"
+          }
+        },
+        "image_NdNAAy": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/GG-ITALIA_material-qn0t9cmsbiwcpi1zrrd58oe8l69r5qljvpz6cltjry.jpg",
+            "size_img": "cover",
+            "pos_img": "center_center",
+            "caption_width": "",
+            "vertical_align": "middle",
+            "horizontal_align": "left",
+            "align": "left",
+            "padding": "0% 0% 0% 0%",
+            "size_img_mobi": "cover",
+            "pos_img_mobi": "center_center",
+            "disable_absolute": true,
+            "vertical_align_mobi": "middle",
+            "horizontal_align_mobi": "left",
+            "align_mobi": "left",
+            "padding_mobi": "0% 0% 0% 0%"
+          }
+        },
+        "image_66TwaP": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/luxury-outdoor-furniture-by-GG-Italia-qn0u1kqbjfjbbz21ygkum1ziqp5jajne3f724pyyxq.jpg",
+            "size_img": "cover",
+            "pos_img": "center_center",
+            "caption_width": "",
+            "vertical_align": "middle",
+            "horizontal_align": "left",
+            "align": "left",
+            "padding": "0% 0% 0% 0%",
+            "size_img_mobi": "cover",
+            "pos_img_mobi": "center_center",
+            "disable_absolute": true,
+            "vertical_align_mobi": "middle",
+            "horizontal_align_mobi": "left",
+            "align_mobi": "left",
+            "padding_mobi": "0% 0% 0% 0%"
+          }
+        },
+        "image_eMX6J7": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/luxury-outdoor-furniture-by-GG-Italia2-qn0u5c32vkolrtlg0334l3twa6me2ykqm14z8kea1q.jpg",
+            "size_img": "cover",
+            "pos_img": "center_center",
+            "caption_width": "",
+            "vertical_align": "middle",
+            "horizontal_align": "left",
+            "align": "left",
+            "padding": "0% 0% 0% 0%",
+            "size_img_mobi": "cover",
+            "pos_img_mobi": "center_center",
+            "disable_absolute": true,
+            "vertical_align_mobi": "middle",
+            "horizontal_align_mobi": "left",
+            "align_mobi": "left",
+            "padding_mobi": "0% 0% 0% 0%"
+          }
+        }
+      },
+      "block_order": [
+        "image_NGEnKq",
+        "image_WxRM3T",
+        "image_NdNAAy",
+        "image_66TwaP",
+        "image_eMX6J7"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "name": "Slideshow",
+      "settings": {
+        "max_width": "",
+        "container_margin": "",
+        "fullwidth": true,
+        "navigation": true,
+        "navigation_bg_transparent": false,
+        "pagination": true,
+        "fade": true,
+        "autoplay": true,
+        "show_line_progress": true,
+        "caption_hide": true,
+        "autoplay_speed": "5000",
+        "min_height_slider": "800px",
+        "border_arrow": "0px 0px 0px 0px",
+        "border_radius_arrow": "0px 0px 0px 0px",
+        "bg_arrow": "rgba(0,0,0,0)",
+        "border_color_arrow": "#ffffff",
+        "color_arrow": "#ffffff",
+        "bg_arrow_hover": "rgba(0,0,0,0)",
+        "border_color_arrow_hover": "rgba(0,0,0,0)",
+        "color_arrow_hover": "#ffffff",
+        "border_dots": "0px 0px 0px 0px",
+        "border_radius_dots": "0px 0px 0px 0px",
+        "bg_dots": "#000000",
+        "border_color_dots": "#000000",
+        "bg_dots_hover": "#000000",
+        "border_color_dots_hover": "#000000"
+      }
+    },
+    "rich_text_ff6e3E": {
+      "type": "rich-text",
+      "custom_css": [
+        "section {background: #f9f9f9;}",
+        ".richtext-section h2 {line-height: 35px !important;}"
+      ],
+      "name": "Rich Text Only",
+      "settings": {
+        "container_width": "1290px",
+        "container_padding": "20px",
+        "use_collection_metafields": false,
+        "make_collection_name_capitialize_in_content": false,
+        "container_padding_mobile": "15px 10px",
+        "container_padding_tablet": "18px 15px",
+        "heading": "INSPIRED BY THE OUTDOORS, DESIGNED FOR LIVING",
+        "heading_tag": "h1",
+        "heading_font_weight": "700",
+        "heading_font_size": "32px",
+        "heading_line_height": "25px",
+        "heading_letter_spacing": "3.2px",
+        "heading_color": "#36383a",
+        "heading_padding": "41px 0 0 0",
+        "heading_alignment": "center",
+        "heading_font_size_mobile": "24px",
+        "heading_font_size_tablet": "28px",
+        "heading_line_height_mobile": "1.3",
+        "heading_line_height_tablet": "1.25",
+        "heading_letter_spacing_mobile": "0px",
+        "heading_letter_spacing_tablet": "0px",
+        "heading_padding_mobile": "8px 0",
+        "heading_padding_tablet": "9px 0",
+        "heading_alignment_mobile": "center",
+        "heading_alignment_tablet": "center",
+        "content": "<p>At G&G Italia, outdoor living becomes an experience of beauty and balance. Our handcrafted collections, made from sustainable materials, blend refined design with exceptional comfort to create spaces that feel both luxurious and natural. Discover furniture that reflects timeless elegance and a deep connection to the outdoors.</p>",
+        "content_font_size": "16px",
+        "content_font_weight": "400",
+        "content_line_height": "36px",
+        "content_letter_spacing": "0px",
+        "content_color": "#35383a",
+        "content_alignment": "center",
+        "content_padding": "10px 0 21px",
+        "content_font_size_mobile": "14px",
+        "content_font_size_tablet": "15px",
+        "content_line_height_mobile": "1.6",
+        "content_line_height_tablet": "1.55",
+        "content_letter_spacing_mobile": "0px",
+        "content_letter_spacing_tablet": "0px",
+        "content_alignment_mobile": "center",
+        "content_alignment_tablet": "center",
+        "content_padding_mobile": "8px 0",
+        "content_padding_tablet": "9px 0"
+      }
+    },
+    "featured_title_pYQzBJ": {
+      "type": "featured-title",
+      "blocks": {
+        "title_P9fjXd": {
+          "type": "title",
+          "settings": {
+            "title": "OUTDOOR COLLECTIONS",
+            "heading_tag": "h2",
+            "font": "Montserrat , sans-serif",
+            "color": "#36383a",
+            "font_size": 25,
+            "line_height": 25,
+            "letter_spacing": 2.4,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#36383a",
+            "font_size_mobi": 20,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 2.4,
+            "margin_mobi": "0px 0px 10px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        },
+        "title_JhWKMT": {
+          "type": "title",
+          "settings": {
+            "title": "Enhance your outdoor space with style, quality & comfort",
+            "heading_tag": "h2",
+            "font": "Montserrat, sans-serif",
+            "color": "#35383a",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "10px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#35383a",
+            "font_size_mobi": 14,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_P9fjXd",
+        "title_JhWKMT"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "50px 0 40px | 50px 0 40px | 50px 0 40px | 20px 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "new_collection_M7zRzr": {
+      "type": "new-collection",
+      "blocks": {
+        "card_hpBm96": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Collections_Page_-_Sienna_-_Header_Image_1.png",
+            "bold_title": "SIENNA",
+            "title": "Collection",
+            "link": "shopify://collections/sienna"
+          }
+        },
+        "card_kYKV4U": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Product_Info_Page_-_Rhea_-_Carousel_Image_1_1.png",
+            "bold_title": "RHEA",
+            "title": "Collection",
+            "link": "shopify://collections/rhea"
+          }
+        },
+        "card_kga9XW": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Collections_Page_-_Como_-_Header_Image_1.png",
+            "bold_title": "COMO",
+            "title": "Collection",
+            "link": "shopify://collections/como"
+          }
+        }
+      },
+      "block_order": [
+        "card_hpBm96",
+        "card_kYKV4U",
+        "card_kga9XW"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.collections-grid {justify-content: center; }}"
+      ],
+      "name": "New Collections Grid",
+      "settings": {
+        "desktop_columns": 3,
+        "tablet_columns": 2,
+        "mobile_columns": 1,
+        "aspect_ratio": "3/2",
+        "card_image_bg": "#ffffff",
+        "shrink_card_in_mobile": false,
+        "text_overlay": false,
+        "enable_figma_mobile": false,
+        "stack_titles": true
+      }
+    },
+    "featured_title_dhmmkd": {
+      "type": "featured-title",
+      "blocks": {
+        "button_kp8DaU": {
+          "type": "button",
+          "settings": {
+            "title": "DISCOVER ALL OUR COLLECTIONS",
+            "icon_title": "",
+            "font_icon": 0,
+            "margin_icon": 0,
+            "button_link": "shopify://collections",
+            "link_target": "_self",
+            "border_radius": "50px",
+            "border": true,
+            "border_width": "2px",
+            "color": "#35383a",
+            "background": "rgba(0,0,0,0)",
+            "border_color": "#35383a",
+            "color_hover": "#ffffff",
+            "background_hover": "#35383a",
+            "border_color_hover": "#35383a",
+            "font_size": 16,
+            "line_height": 18,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "padding": "12px 30px",
+            "margin": "0",
+            "align": "center",
+            "width": 100,
+            "font_size_mobi": 14,
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "border_radius_mobi": "100px",
+            "border_mobi": true,
+            "border_width_mobi": "1px",
+            "color_mobi": "#36383a",
+            "background_mobi": "rgba(0,0,0,0)",
+            "border_color_mobi": "#36383a",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#000000",
+            "border_color_hover_mobi": "#000000",
+            "padding_mobi": "12px 30px",
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "button_kp8DaU"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "0 0 80px | 0 0 80px | 0 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_image_with_text_HwKDgB": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_ENLhmE": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#cfbc7b",
+            "bg_radius": "10px 0 0 10px",
+            "bg_radius_mobile": "10px 10px 0 0",
+            "container_bg_radius": "10px",
+            "container_bg_radius_mobile": "10px 10px 0 0",
+            "color_title": "#35383a",
+            "font_size_title": 25,
+            "line_height_title": 40,
+            "letter_spacing_title": 4,
+            "font_weight_title": "700",
+            "margin_title": "0 0 0 50px",
+            "color_desc": "#35383a",
+            "font_size_desc": 16,
+            "line_height_desc": 28,
+            "margin_desc": "48px 0 48px 50px",
+            "margin_desc_laptop": "15px 0",
+            "border": true,
+            "border_width": 2,
+            "bg_button": "#35383a",
+            "color_button": "#ffffff",
+            "border_color_button": "#35383a",
+            "bg_hover_button": "#ffffff",
+            "color_hover_button": "#35383a",
+            "border_color_hover_button": "#35383a",
+            "border_radius": "50px",
+            "font_size_button": 16,
+            "line_height_button": 25,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "12px 65px",
+            "border_2": false,
+            "border_width_2": 2,
+            "bg_button_2": "#35383a",
+            "color_button_2": "#ffffff",
+            "border_color_button_2": "#35383a",
+            "bg_hover_button_2": "#ffffff",
+            "color_hover_button_2": "#35383a",
+            "border_color_hover_button_2": "#35383a",
+            "border_radius_2": "50px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 25,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "12px 65px",
+            "font_size_title_mobi": 20,
+            "line_height_title_mobi": 22,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 20,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "50px",
+            "border_width_mobi": 2,
+            "font_size_button_mobi": 14,
+            "line_height_button_mobi": 13,
+            "padding_button_mobi": "10px 20px",
+            "border_radius_2_mobi": "50px",
+            "border_width_2_mobi": 2,
+            "font_size_button_2_mobi": 14,
+            "line_height_button_2_mobi": 13,
+            "padding_button_2_mobi": "10px 20px"
+          }
+        }
+      },
+      "block_order": [
+        "css_ENLhmE"
+      ],
+      "custom_css": [
+        ".wpbingo-section--image-text .wpbingo-section__inner {background: #f9f9f9;}",
+        "@media (max-width: 768px) {.title-banner, .wpbingo-section--image-text p, .button_container {text-align: center; }}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "center",
+        "image_position": "left",
+        "padding": "",
+        "margin": "50px 0 0 0 | 50px 0 0 0 | 50px 0 0 0 | 20px 0 0 0",
+        "font_family": "",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "GET INSPIRED!",
+        "heading_tag": "h2",
+        "desc": "<p>Request our catalogue and explore our newest collections and designs.</p>",
+        "content_font_weight": "300",
+        "button_margin": "0 0 0 50px",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "REQUEST OUR CATALOGUE",
+        "button_link": "shopify://pages/catalogue",
+        "enable_video": false,
+        "image": "shopify://shop_images/front-banner2.png",
+        "button_2_check": false,
+        "button_2": "",
+        "button_2_link": "",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": false,
+        "download_catalogue_label": "",
+        "download_catalogue_link": "",
+        "download_catalogue_desc": "",
+        "download_catalogue_fullwidth": false
+      }
+    },
+    "featured_title_XdNW7Y": {
+      "type": "featured-title",
+      "blocks": {
+        "title_C6eQpV": {
+          "type": "title",
+          "settings": {
+            "title": "DESIGNER OUTDOOR FURNITURE",
+            "heading_tag": "h2",
+            "font": "Montserrat , sans-serif",
+            "color": "#36383a",
+            "font_size": 25,
+            "line_height": 31,
+            "letter_spacing": 2.4,
+            "font_weight": "700",
+            "margin": "0px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#36383a",
+            "font_size_mobi": 20,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 2.4,
+            "margin_mobi": "0px 0px 10px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        },
+        "title_gEaLwW": {
+          "type": "title",
+          "settings": {
+            "title": "Innovation tailored to your outdoor lifestyle",
+            "heading_tag": "h2",
+            "font": "Montserrat, sans-serif",
+            "color": "#35383a",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "10px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#35383a",
+            "font_size_mobi": 16,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_C6eQpV",
+        "title_gEaLwW"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "100px 0 40px | 100px 0 40px | 50px 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "new_collection_xM64f3": {
+      "type": "new-collection",
+      "blocks": {
+        "card_e87aLa": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/SIENNA-CANASTA_3-Seat-Sofa_Beige-WF_Side.png",
+            "image_2": "shopify://shop_images/SIENNA-CANASTA_3-Seat-Sofa_Beige-WF_Front.png",
+            "bold_title": "",
+            "title": "SOFAS",
+            "link": "shopify://collections/outdoor-sofas"
+          }
+        },
+        "card_VLPteb": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/ZEN_Armchair_Ivory_Side.png",
+            "image_2": "shopify://shop_images/ZEN_Armchair_Ivory_Front.png",
+            "bold_title": "",
+            "title": "ARMCHAIRS",
+            "link": "shopify://collections/outdoor-armchairs"
+          }
+        },
+        "card_rRg9jj": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/COMO_Coffee-Table_Beige_Side.png",
+            "image_2": "shopify://shop_images/COMO_Coffee-Table_Beige_Front.png",
+            "bold_title": "",
+            "title": "COFFEE TABLES",
+            "link": "shopify://collections/outdoor-coffee-tables"
+          }
+        },
+        "card_bjtJbd": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/SIENNA-CANASTA_Sunbed_Beige-WF_Side.png",
+            "image_2": "shopify://shop_images/SIENNA-CANASTA_Sunbed_Beige-WF_Front.png",
+            "bold_title": "",
+            "title": "SUNBED",
+            "link": "shopify://collections/outdoor-sunbeds"
+          }
+        },
+        "card_JiT6cN": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/SIENNA_Side-Table-Round-1_WF_Side.png",
+            "image_2": "shopify://shop_images/SIENNA_Side-Table-Round-1_WF_Front.png",
+            "bold_title": "",
+            "title": "SIDE TABLES",
+            "link": "shopify://collections/outdoor-side-tables"
+          }
+        },
+        "card_3PgDyr": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/AMALFI_Dining-Chair_Ivory_Side.png",
+            "image_2": "shopify://shop_images/AMALFI_Dining-Chair_Ivory_Front.png",
+            "bold_title": "",
+            "title": "DINING CHAIRS",
+            "link": "shopify://collections/outdoor-dining-chairs"
+          }
+        },
+        "card_PCVNMG": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/SIENNA_Dining-Table-200cm_WF_Side.png",
+            "image_2": "shopify://shop_images/SIENNA_Dining-Table-200cm_WF_Front.png",
+            "bold_title": "",
+            "title": "DINING TABLES",
+            "link": "shopify://collections/outdoor-dining-tables"
+          }
+        },
+        "card_ii9Q4x": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/TIVOLI_Barstool_Beige_Side.png",
+            "image_2": "shopify://shop_images/TIVOLI_Barstool_Beige_Front.png",
+            "bold_title": "",
+            "title": "BARSTOOLS",
+            "link": "shopify://collections/outdoor-barstools"
+          }
+        }
+      },
+      "block_order": [
+        "card_e87aLa",
+        "card_VLPteb",
+        "card_rRg9jj",
+        "card_bjtJbd",
+        "card_JiT6cN",
+        "card_3PgDyr",
+        "card_PCVNMG",
+        "card_ii9Q4x"
+      ],
+      "custom_css": [
+        "section {padding-bottom: 1.5rem;}",
+        ".collection-card {background: #f1f2f3;}",
+        ".collection-title {padding-left: 20px; font-size: 16px;}",
+        ".collections-grid {gap: 25px; justify-content: flex-start;}",
+        "@media (max-width: 767px) {section {padding-bottom: 0px; } .collections-grid {gap: 15px; justify-content: center; }}"
+      ],
+      "name": "Flexible Collections Grid",
+      "settings": {
+        "desktop_columns": 4,
+        "tablet_columns": 3,
+        "mobile_columns": 1,
+        "aspect_ratio": "3/2",
+        "card_image_bg": "#f1f2f3",
+        "shrink_card_in_mobile": true,
+        "text_overlay": true,
+        "enable_figma_mobile": true,
+        "stack_titles": false
+      }
+    },
+    "featured_title_kHj3Fw": {
+      "type": "featured-title",
+      "blocks": {
+        "button_kKY48d": {
+          "type": "button",
+          "settings": {
+            "title": "EXPLORE ALL OUR PRODUCTS",
+            "icon_title": "",
+            "font_icon": 0,
+            "margin_icon": 0,
+            "button_link": "shopify://collections",
+            "link_target": "_self",
+            "border_radius": "50px",
+            "border": true,
+            "border_width": "2px",
+            "color": "#35383a",
+            "background": "rgba(0,0,0,0)",
+            "border_color": "#35383a",
+            "color_hover": "#ffffff",
+            "background_hover": "#35383a",
+            "border_color_hover": "#35383a",
+            "font_size": 16,
+            "line_height": 18,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "padding": "12px 30px",
+            "margin": "0",
+            "align": "center",
+            "width": 100,
+            "font_size_mobi": 14,
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "border_radius_mobi": "100px",
+            "border_mobi": true,
+            "border_width_mobi": "1px",
+            "color_mobi": "#36383a",
+            "background_mobi": "rgba(0,0,0,0)",
+            "border_color_mobi": "#36383a",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#000000",
+            "border_color_hover_mobi": "#000000",
+            "padding_mobi": "12px 30px",
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "button_kKY48d"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_image_with_text_aURWFW": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_Tqcafq": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#cfbc7b",
+            "bg_radius": "0 10px 10px 0",
+            "bg_radius_mobile": "10px 10px 0 0",
+            "container_bg_radius": "10px",
+            "container_bg_radius_mobile": "10px 10px 0 0",
+            "color_title": "#35383a",
+            "font_size_title": 25,
+            "line_height_title": 40,
+            "letter_spacing_title": 4,
+            "font_weight_title": "700",
+            "margin_title": "30px  0 0 50px",
+            "color_desc": "#35383a",
+            "font_size_desc": 16,
+            "line_height_desc": 28,
+            "margin_desc": "48px 0 48px 50px",
+            "margin_desc_laptop": "15px 0",
+            "border": true,
+            "border_width": 2,
+            "bg_button": "#35383a",
+            "color_button": "#ffffff",
+            "border_color_button": "#35383a",
+            "bg_hover_button": "#ffffff",
+            "color_hover_button": "#35383a",
+            "border_color_hover_button": "#35383a",
+            "border_radius": "50px",
+            "font_size_button": 16,
+            "line_height_button": 25,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "12px 65px",
+            "border_2": true,
+            "border_width_2": 0,
+            "bg_button_2": "rgba(0,0,0,0)",
+            "color_button_2": "rgba(0,0,0,0)",
+            "border_color_button_2": "rgba(0,0,0,0)",
+            "bg_hover_button_2": "rgba(0,0,0,0)",
+            "color_hover_button_2": "rgba(0,0,0,0)",
+            "border_color_hover_button_2": "rgba(0,0,0,0)",
+            "border_radius_2": "50px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 25,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "12px 25px",
+            "font_size_title_mobi": 20,
+            "line_height_title_mobi": 22,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 20,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "50px",
+            "border_width_mobi": 2,
+            "font_size_button_mobi": 14,
+            "line_height_button_mobi": 13,
+            "padding_button_mobi": "10px 20px",
+            "border_radius_2_mobi": "50px",
+            "border_width_2_mobi": 0,
+            "font_size_button_2_mobi": 14,
+            "line_height_button_2_mobi": 13,
+            "padding_button_2_mobi": "10px 20px"
+          }
+        }
+      },
+      "block_order": [
+        "css_Tqcafq"
+      ],
+      "custom_css": [
+        ".wpbingo-section--image-text .wpbingo-section__inner {background: #f9f9f9;}",
+        "@media (max-width: 768px) {.title-banner, .wpbingo-section--image-text p, .button_container {text-align: center; }}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "center",
+        "image_position": "right",
+        "padding": "",
+        "margin": "50px 0 0 0 | 50px 0 0 0 | 50px 0 0 0 | 20px 0 0 0",
+        "font_family": "",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "QUICK-SHIP DELIVERY",
+        "heading_tag": "h2",
+        "desc": "<p>Fast, reliable & hassle-free delivery. Order today and enjoy a seamless experience!</p><p>Stock items dispatched within 7 days. </p><p>Special orders delivered in approx. 12–14 weeks.</p>",
+        "content_font_weight": "300",
+        "button_margin": "0 0 0 50px",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "CONTACT US",
+        "button_link": "shopify://pages/contact",
+        "enable_video": false,
+        "image": "shopify://shop_images/4cda3560a6da6a400ef8e90b426031ea71ae2d07.jpg",
+        "button_2_check": false,
+        "button_2": "",
+        "button_2_link": "",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": false,
+        "download_catalogue_label": "DOWNLOAD CATALOGUE",
+        "download_catalogue_link": "",
+        "download_catalogue_desc": "<p>Explore our catalogue by clicking the download button below.</p>",
+        "download_catalogue_fullwidth": false
+      }
+    },
+    "featured_three_banner_i8PW3J": {
+      "type": "featured-three-banner",
+      "blocks": {
+        "css_Kryyjx": {
+          "type": "css",
+          "settings": {
+            "color_title": "#ffffff",
+            "font_size_title": 35,
+            "line_height_title": 35,
+            "letter_spacing_title": 0,
+            "font_weight_title": "600",
+            "margin_title": "0px 0px 20px 0px",
+            "color_desc": "#000000",
+            "font_size_desc": 16,
+            "line_height_desc": 20,
+            "font_weight_desc": "500",
+            "margin_desc": "0px 0px 0px 0px",
+            "border": true,
+            "border_width": 1,
+            "bg_button": "#ffffff",
+            "color_button": "#000000",
+            "border_color_button": "#ffffff",
+            "bg_hover_button": "#ffffff",
+            "color_hover_button": "#000000",
+            "border_color_hover_button": "#ffffff",
+            "border_radius": "100px",
+            "font_size_button": 16,
+            "line_height_button": 22,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "5px 20px",
+            "font_size_title_mobi": 16,
+            "line_height_title_mobi": 22,
+            "margin_title_mobi": "0px 0px 28px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 20,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "100px",
+            "border_width_mobi": 0,
+            "font_size_button_mobi": 16,
+            "line_height_button_mobi": 22,
+            "padding_button_mobi": "5px 20px"
+          }
+        }
+      },
+      "block_order": [
+        "css_Kryyjx"
+      ],
+      "disabled": true,
+      "name": "Three Banner",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "50px 0 0 0",
+        "image1": "shopify://shop_images/front-banner1_8b2eb8d4-2bda-48a8-a67f-39272e47f57e.png",
+        "title1": "Quick-Ship Delivery",
+        "desc1": "",
+        "button1": "Contact us",
+        "url1": "/",
+        "overlay_text1": "<p>Fast, reliable & hassle-free delivery. We handle everything, from installation to packaging removal, so you can relax.</p><ul><li>Stock items dispatched within 7 days.</li><li>Special orders delivered in approx. 12–14 weeks.</li></ul><p></p><p>Order today and enjoy a seamless experience!</p>",
+        "overlay_padding1": "20px 40px 0px 30px",
+        "overlay_position1": "middle-center",
+        "overlay_padding_contant1": "0 30px 140px",
+        "button_align1": "center",
+        "image2": "shopify://shop_images/front-banner2.png",
+        "title2": "Download our catalogue",
+        "desc2": "",
+        "button2": "Sign in",
+        "url2": "/",
+        "button4": "Register",
+        "url4": "/",
+        "overlay_text2": "<p>Explore our 2025 catalogue by signing in or registering a new account.</p>",
+        "overlay_padding2": "20px 40px 0px 30px",
+        "overlay_position2": "middle-center",
+        "overlay_padding_contant2": "0 0px 60px",
+        "button_align2": "center",
+        "image3": "shopify://shop_images/front-banner3.png",
+        "title3": "Are you a professional?",
+        "desc3": "",
+        "button3": "Register now",
+        "url3": "/",
+        "overlay_text3": "<p>Register as a professional and unlock exclusive trade benefits with G&G Italia, tailored to support your outdoor projects wherever they are.</p>",
+        "overlay_padding3": "20px 40px 0px 30px",
+        "overlay_position3": "middle-center",
+        "overlay_padding_contant3": "0 0px 60px",
+        "button_align3": "center",
+        "effect": "none"
+      }
+    },
+    "featured_testimonials_kjwFMx": {
+      "type": "featured-testimonials",
+      "blocks": {
+        "testimonial_77nwKK": {
+          "type": "testimonial",
+          "settings": {
+            "show_image": false,
+            "show_name": true,
+            "name": "John Doe",
+            "show_title": true,
+            "title": "Heading",
+            "show_review": true,
+            "review": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur non mattis dui, sit amet hendrerit nibh. Duis congue volutpat urna ut accumsan.",
+            "show_rating": false,
+            "rating": "5"
+          }
+        },
+        "testimonial_fFTEKL": {
+          "type": "testimonial",
+          "settings": {
+            "show_image": false,
+            "show_name": true,
+            "name": "John Doe",
+            "show_title": true,
+            "title": "Heading",
+            "show_review": true,
+            "review": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur non mattis dui, sit amet hendrerit nibh. Duis congue volutpat urna ut accumsan.",
+            "show_rating": false,
+            "rating": "5"
+          }
+        },
+        "css_Uw3EgU": {
+          "type": "css",
+          "settings": {
+            "text_align": "center",
+            "color_heading": "#ffffff",
+            "font_size_heading": 25,
+            "line_height_heading": 22,
+            "font_weight_heading": "500",
+            "margin_heading": "0px 0px 40px 0px",
+            "color_review": "#ffffff",
+            "font_size_review": 20,
+            "line_height_review": 30,
+            "font_weight_review": "500",
+            "margin_review": "0px 0px 30px 0px",
+            "color_title": "#ffffff",
+            "font_size_title": 16,
+            "line_height_title": 22,
+            "font_weight_title": "500",
+            "letter_spacing_title": 0,
+            "margin_title": "0px 0px 0px 0px",
+            "color_name": "#ffffff",
+            "font_size_name": 16,
+            "line_height_name": 22,
+            "font_weight_name": "500",
+            "letter_spacing_name": 0,
+            "width_avatar": 80,
+            "border_avatar": "0px 0px 0px 0px",
+            "text_align_mobi": "center",
+            "font_size_heading_mobi": 16,
+            "line_height_heading_mobi": 22,
+            "margin_heading_mobi": "0px 0px 0px 0px",
+            "font_size_review_mobi": 16,
+            "line_height_review_mobi": 22,
+            "font_size_title_mobi": 16,
+            "line_height_title_mobi": 22,
+            "font_size_name_mobi": 16,
+            "line_height_name_mobi": 22,
+            "width_avatar_mobi": 80
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_77nwKK",
+        "testimonial_fFTEKL",
+        "css_Uw3EgU"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "name": "Testimonials",
+      "settings": {
+        "background": "#000000",
+        "bg_fixed": false,
+        "bg_position": "",
+        "bg_size": "",
+        "bg_width": "content",
+        "max_width": "600px",
+        "fullwidth": false,
+        "padding": "70px 0",
+        "margin": "0",
+        "heading": "Testimonial",
+        "navigation": true,
+        "pagination": true,
+        "infinite": true,
+        "autoplay": false,
+        "autoplay_speed": "10000",
+        "columns": 1,
+        "column1440": 1,
+        "column1": 1,
+        "column2": 1,
+        "column3": 1,
+        "column4": 1
+      }
+    },
+    "featured_instagram_shop_Pe4dWw": {
+      "type": "featured-instagram-shop",
+      "blocks": {
+        "image_BdCC9y": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/instagram-2.webp",
+            "url_lookbook": "#"
+          }
+        },
+        "image_E9rBU6": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/instagram-3.webp",
+            "url_lookbook": "#"
+          }
+        },
+        "image_hGDdf3": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/instagram-4.webp",
+            "url_lookbook": "#"
+          }
+        },
+        "image_P3tBFE": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/instagram-5.webp",
+            "url_lookbook": "#"
+          }
+        },
+        "image_XF9fzh": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/instagram-6.webp",
+            "url_lookbook": "#"
+          }
+        },
+        "image_rgyRmV": {
+          "type": "image",
+          "settings": {
+            "name": "",
+            "image": "shopify://shop_images/instagram-6.webp",
+            "url_lookbook": "#"
+          }
+        }
+      },
+      "block_order": [
+        "image_BdCC9y",
+        "image_E9rBU6",
+        "image_hGDdf3",
+        "image_P3tBFE",
+        "image_XF9fzh",
+        "image_rgyRmV"
+      ],
+      "disabled": true,
+      "name": "Instagram Shop",
+      "settings": {
+        "max_width": "",
+        "fullwidth": true,
+        "padding": "",
+        "margin": "",
+        "margin_content": "0 0 0 0",
+        "padding_item": "0 4px 0 4px",
+        "margin_item": "",
+        "navigation": false,
+        "pagination": true,
+        "infinite": true,
+        "autoplay": false,
+        "autoplay_speed": "10000",
+        "rows": 1,
+        "columns": 5,
+        "column1440": 5,
+        "column1": 4,
+        "column2": 3,
+        "column3": 2,
+        "column4": 2
+      }
+    },
+    "featured_title_T7FkWi": {
+      "type": "featured-title",
+      "blocks": {
+        "title_JTfz6i": {
+          "type": "title",
+          "settings": {
+            "title": "FEATURED PROJECTS",
+            "heading_tag": "h2",
+            "font": "Montserrat , sans-serif",
+            "color": "#36383a",
+            "font_size": 25,
+            "line_height": 25,
+            "letter_spacing": 2.4,
+            "font_weight": "700",
+            "margin": "40px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#36383a",
+            "font_size_mobi": 20,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 2.4,
+            "margin_mobi": "0px 0px 10px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        },
+        "title_rUreAY": {
+          "type": "title",
+          "settings": {
+            "title": "Discover our furniture in the most desirable locations",
+            "heading_tag": "h2",
+            "font": "Montserrat, sans-serif",
+            "color": "#35383a",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "10px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#35383a",
+            "font_size_mobi": 16,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_JTfz6i",
+        "title_rUreAY"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "50px 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "project_grid_JB4bYz": {
+      "type": "project-grid",
+      "blocks": {
+        "project_epfXA8": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/Villa-Lunara-Footer-Image.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/villa-lunara",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Lunara</p>",
+            "project_name": "Villa Lunara",
+            "project_location": "Marbella, Spain"
+          }
+        },
+        "project_aMQmjA": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/4040-Header-Image.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/4040-island-estates-dr",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>4040 Island Estates Dr</p>",
+            "project_name": "4040 Island Estates Dr",
+            "project_location": "Miami, USA"
+          }
+        },
+        "project_NWAaAT": {
+          "type": "project",
+          "settings": {
+            "image": "shopify://shop_images/Villa-Herrojo21-Hero-Image_688b31fa-0506-4619-95e1-318cf45558f5.jpg",
+            "image_width": 600,
+            "link": "shopify://pages/villa-herrojo-21",
+            "image_height": 400,
+            "text": "<p>Exterior Project </p><p>Villa Lunara</p>",
+            "project_name": "Villa Herrojo 21",
+            "project_location": "Marbella, Spain"
+          }
+        }
+      },
+      "block_order": [
+        "project_epfXA8",
+        "project_aMQmjA",
+        "project_NWAaAT"
+      ],
+      "custom_css": [
+        ".project-grid-text {width: 100%; text-align: start;}",
+        ".project-grid-text.not-available-text {padding: 20px 0 5px !important;}"
+      ],
+      "name": "Project Grid",
+      "settings": {
+        "max_width": "1440px",
+        "padding": "0 15px",
+        "full_width": false,
+        "effects": "none",
+        "show_project_name": true,
+        "aspect_ratio": "3/2",
+        "use_block_image_dimensions": false,
+        "use_grid": false,
+        "grid_columns": "3",
+        "stack_titles": true,
+        "text_position": "bottom",
+        "text_size": 16,
+        "text_weight": "normal",
+        "text_color": "#000000",
+        "text_margin": "10px 0",
+        "text_padding": "0"
+      }
+    },
+    "featured_title_kVwTRM": {
+      "type": "featured-title",
+      "blocks": {
+        "button_VrgqxQ": {
+          "type": "button",
+          "settings": {
+            "title": "CHECKOUT OUR OUTDOOR PROJECTS",
+            "icon_title": "",
+            "font_icon": 0,
+            "margin_icon": 0,
+            "button_link": "shopify://pages/project-page",
+            "link_target": "_self",
+            "border_radius": "50px",
+            "border": true,
+            "border_width": "2px",
+            "color": "#35383a",
+            "background": "rgba(0,0,0,0)",
+            "border_color": "#35383a",
+            "color_hover": "#ffffff",
+            "background_hover": "#35383a",
+            "border_color_hover": "#35383a",
+            "font_size": 16,
+            "line_height": 18,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "padding": "12px 30px",
+            "margin": "0",
+            "align": "center",
+            "width": 100,
+            "font_size_mobi": 14,
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "border_radius_mobi": "100px",
+            "border_mobi": true,
+            "border_width_mobi": "1px",
+            "color_mobi": "#36383a",
+            "background_mobi": "rgba(0,0,0,0)",
+            "border_color_mobi": "#36383a",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#000000",
+            "border_color_hover_mobi": "#000000",
+            "padding_mobi": "12px 30px",
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "button_VrgqxQ"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "20px 0 80px | 20px 0 80px | 20px 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "featured_brands_TUWwXX": {
+      "type": "featured-brands",
+      "blocks": {
+        "brand_Kpnj7G": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/brand-1.webp",
+            "name": "Brand",
+            "url": "/no_action"
+          }
+        },
+        "brand_QHpU4M": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/brand-2.webp",
+            "name": "Brand",
+            "url": "/no_action"
+          }
+        },
+        "brand_ADArzx": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/brand-3.webp",
+            "name": "Brand",
+            "url": "/no_action"
+          }
+        },
+        "brand_nrKQRt": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/brand-4.png",
+            "name": "Brand",
+            "url": "/no_action"
+          }
+        },
+        "brand_eTGDPe": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/brand-5.webp",
+            "name": "Brand",
+            "url": "/no_action"
+          }
+        }
+      },
+      "block_order": [
+        "brand_Kpnj7G",
+        "brand_QHpU4M",
+        "brand_ADArzx",
+        "brand_nrKQRt",
+        "brand_eTGDPe"
+      ],
+      "disabled": true,
+      "name": "Brands",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "padding": "",
+        "margin": "50px 0 40px",
+        "title": "",
+        "navigation": true,
+        "infinite": true,
+        "autoplay": false,
+        "autoplay_speed": "10000",
+        "columns": 4,
+        "column1440": 4,
+        "column1": 4,
+        "column2": 3,
+        "column3": 1,
+        "column4": 1,
+        "effect": "wobble-horizontal"
+      }
+    },
+    "featured_image_with_text_JKYpj4": {
+      "type": "featured-image-with-text",
+      "blocks": {
+        "css_Bbk7LK": {
+          "type": "css",
+          "settings": {
+            "bg_content": "#cfbc7b",
+            "bg_radius": "10px 0 0 10px",
+            "bg_radius_mobile": "10px 10px 0 0",
+            "container_bg_radius": "10px",
+            "container_bg_radius_mobile": "10px 10px 0 0",
+            "color_title": "#35383a",
+            "font_size_title": 24,
+            "line_height_title": 40,
+            "letter_spacing_title": 4,
+            "font_weight_title": "700",
+            "margin_title": "30px  0 0 50px",
+            "color_desc": "#35383a",
+            "font_size_desc": 16,
+            "line_height_desc": 28,
+            "margin_desc": "48px 20px 48px 50px",
+            "margin_desc_laptop": "15px 0",
+            "border": true,
+            "border_width": 2,
+            "bg_button": "#35383a",
+            "color_button": "#ffffff",
+            "border_color_button": "#35383a",
+            "bg_hover_button": "#ffffff",
+            "color_hover_button": "#35383a",
+            "border_color_hover_button": "#35383a",
+            "border_radius": "50px",
+            "font_size_button": 16,
+            "line_height_button": 25,
+            "letter_spacing_button": 0,
+            "font_weight_button": "500",
+            "padding_button": "12px 35px",
+            "border_2": true,
+            "border_width_2": 0,
+            "bg_button_2": "rgba(0,0,0,0)",
+            "color_button_2": "rgba(0,0,0,0)",
+            "border_color_button_2": "rgba(0,0,0,0)",
+            "bg_hover_button_2": "rgba(0,0,0,0)",
+            "color_hover_button_2": "rgba(0,0,0,0)",
+            "border_color_hover_button_2": "rgba(0,0,0,0)",
+            "border_radius_2": "50px",
+            "font_size_button_2": 16,
+            "line_height_button_2": 25,
+            "letter_spacing_button_2": 0,
+            "font_weight_button_2": "500",
+            "padding_button_2": "12px 65px",
+            "font_size_title_mobi": 20,
+            "line_height_title_mobi": 22,
+            "letter_spacing_title_mobile": 0,
+            "margin_title_mobi": "0px 0px 0px 0px",
+            "margin_title_laptop": "0px 0px 0px 0px",
+            "font_size_desc_mobi": 16,
+            "line_height_desc_mobi": 20,
+            "margin_desc_mobi": "0px 0px 0px 0px",
+            "border_radius_mobi": "50px",
+            "border_width_mobi": 2,
+            "font_size_button_mobi": 14,
+            "line_height_button_mobi": 13,
+            "padding_button_mobi": "10px 20px",
+            "border_radius_2_mobi": "50px",
+            "border_width_2_mobi": 0,
+            "font_size_button_2_mobi": 16,
+            "line_height_button_2_mobi": 22,
+            "padding_button_2_mobi": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "block_order": [
+        "css_Bbk7LK"
+      ],
+      "custom_css": [
+        ".wpbingo-section--image-text .wpbingo-section__inner {background: #f9f9f9;}",
+        "@media (max-width: 768px) {.title-banner, .wpbingo-section--image-text p, .button_container {text-align: center; }}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "content_max_width": "600px",
+        "button_fullwidth": false,
+        "content_alignment": "left",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "center",
+        "image_position": "left",
+        "padding": "",
+        "margin": "50px 0 0 0",
+        "font_family": "",
+        "show_container_heading": false,
+        "container_heading": "Heading",
+        "title": "ARE YOU A PROFESSIONAL?",
+        "heading_tag": "h2",
+        "desc": "<p>Register to get access to our professional library of 3D models, technical sheets and high-resolution imagery.</p>",
+        "content_font_weight": "300",
+        "button_margin": "0 0 0 50px",
+        "button_margin_laptop": "0",
+        "button_margin_mobile": "0",
+        "button": "REGISTER NOW",
+        "button_link": "shopify://pages/professionals-form",
+        "enable_video": false,
+        "image": "shopify://shop_images/front-banner3.png",
+        "button_2_check": false,
+        "button_2": "",
+        "button_2_link": "",
+        "button_2_fullwidth": false,
+        "enable_download_catalogue": false,
+        "download_catalogue_label": "DOWNLOAD CATALOGUE",
+        "download_catalogue_link": "",
+        "download_catalogue_desc": "<p>Explore our catalogue by clicking the download button below.</p>",
+        "download_catalogue_fullwidth": false
+      }
+    },
+    "featured_title_Lm8PxC": {
+      "type": "featured-title",
+      "blocks": {
+        "title_hd83kE": {
+          "type": "title",
+          "settings": {
+            "title": "@ggitaliafurniture",
+            "heading_tag": "h2",
+            "font": "Montserrat , sans-serif",
+            "color": "#36383a",
+            "font_size": 25,
+            "line_height": 31,
+            "letter_spacing": 0,
+            "font_weight": "700",
+            "margin": "40px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#36383a",
+            "font_size_mobi": 20,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 10px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        },
+        "title_yhcW6y": {
+          "type": "title",
+          "settings": {
+            "title": "Our passion comes to life in every experience we share",
+            "heading_tag": "h2",
+            "font": "Montserrat, sans-serif",
+            "color": "#35383a",
+            "font_size": 16,
+            "line_height": 25,
+            "letter_spacing": 0,
+            "font_weight": "400",
+            "margin": "10px 0px 0px 0px",
+            "align": "center",
+            "width": 100,
+            "color_mobi": "#35383a",
+            "font_size_mobi": 16,
+            "line_height_mobi": 25,
+            "letter_spacing_mobi": 0,
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "title_hd83kE",
+        "title_yhcW6y"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "50px 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "1758198642c8ca526d": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_PhBWbX": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "",
+            "title_color": "rgba(0,0,0,0)",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 40,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": "<style>\n        #insta-feed h2 {\n            display: none;\n        }\ndiv.shopify-section:has(> [id*=\"instafeed_app_block\"]){\n   width: 100%;\nmargin:0 auto;\nmax-width: 1440px;\n}\n.instafeed-new-layout-container{\n     width: 100% !important;\n}\n@media (max-width:767px){\n div.shopify-section:has(> [id*=\"instafeed_app_block\"]){\n   padding-left: 10px;\n   padding-right: 10px;\n}\n}\n</style>"
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_PhBWbX"
+      ],
+      "custom_css": [],
+      "settings": {}
+    },
+    "featured_title_BUMjY7": {
+      "type": "featured-title",
+      "blocks": {
+        "button_7kmxUz": {
+          "type": "button",
+          "settings": {
+            "title": "FOLLOW US ON INSTAGRAM",
+            "icon_title": "",
+            "font_icon": 0,
+            "margin_icon": 0,
+            "button_link": "https://www.instagram.com/ggitaliafurniture/",
+            "link_target": "_blank",
+            "border_radius": "50px",
+            "border": true,
+            "border_width": "2px",
+            "color": "#35383a",
+            "background": "rgba(0,0,0,0)",
+            "border_color": "#35383a",
+            "color_hover": "#ffffff",
+            "background_hover": "#35383a",
+            "border_color_hover": "#000000",
+            "font_size": 16,
+            "line_height": 18,
+            "letter_spacing": 0,
+            "font_weight": "600",
+            "padding": "12px 30px",
+            "margin": "0",
+            "align": "center",
+            "width": 100,
+            "font_size_mobi": 14,
+            "font_icon_mobi": 14,
+            "margin_icon_mobi": 0,
+            "line_height_mobi": 20,
+            "letter_spacing_mobi": 0,
+            "border_radius_mobi": "100px",
+            "border_mobi": true,
+            "border_width_mobi": "1px",
+            "color_mobi": "#36383a",
+            "background_mobi": "rgba(0,0,0,0)",
+            "border_color_mobi": "#36383a",
+            "color_hover_mobi": "#ffffff",
+            "background_hover_mobi": "#000000",
+            "border_color_hover_mobi": "#000000",
+            "padding_mobi": "12px 30px",
+            "margin_mobi": "0px 0px 0px 0px",
+            "align_mobi": "center",
+            "width_mobi": 100
+          }
+        }
+      },
+      "block_order": [
+        "button_7kmxUz"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.bwp-button {text-align: center; }}"
+      ],
+      "settings": {
+        "max_width": "",
+        "fullwidth": false,
+        "background_color": "#ffffff",
+        "padding": "",
+        "margin": "0 0 50px | 0 0 50px | 0 0 40px",
+        "color_bg": "",
+        "width_bg": "container",
+        "padding_bg": ""
+      }
+    },
+    "17704519115078fda7": {
+      "type": "apps",
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "video_banner_3gcGYX",
+    "video_with_image_hncKLq",
+    "custom_slideshow_rJBNUH",
+    "slideshow_rDLwAF",
+    "rich_text_ff6e3E",
+    "featured_title_pYQzBJ",
+    "new_collection_M7zRzr",
+    "featured_title_dhmmkd",
+    "featured_image_with_text_HwKDgB",
+    "featured_title_XdNW7Y",
+    "new_collection_xM64f3",
+    "featured_title_kHj3Fw",
+    "featured_image_with_text_aURWFW",
+    "featured_three_banner_i8PW3J",
+    "featured_testimonials_kjwFMx",
+    "featured_instagram_shop_Pe4dWw",
+    "featured_title_T7FkWi",
+    "project_grid_JB4bYz",
+    "featured_title_kVwTRM",
+    "featured_brands_TUWwXX",
+    "featured_image_with_text_JKYpj4",
+    "featured_title_Lm8PxC",
+    "1758198642c8ca526d",
+    "featured_title_BUMjY7",
+    "17704519115078fda7"
+  ]
+}
